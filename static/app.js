@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s);
 const SUBJ={B:'Biology',P:'Physics',C:'Chemistry',GK:'General Knowledge',E:'English'};
 const CSUBJ={...SUBJ,general:'General'};
 const SL=SUBJ;
-const CO={U:'UNMESH / MAP',R:'RETINA'};
+const CO={U:'UNMESH',R:'RETINA'};
 const MODE={ON:'Online',OFF:'Offline'};
 const P=Object.assign({theme:'light',ui:'neu',gl:'full',accent:'#16315f',font:'Nunito',size:16},JSON.parse(localStorage.ui||'{}'));
 let FONT_LIST=[];
@@ -16,7 +16,7 @@ function applyUI(){
  r.style.fontSize=P.size+'px';localStorage.ui=JSON.stringify(P)}
 applyUI();
 
-let FILES=[],IDX=[],F={co:'all',mo:'all',sb:new Set(),part:'all'},sv='new';
+let FILES=[],IDX=[],F={co:'all',mo:'all',sb:new Set()},sv='new';
 let practiceScope=null,previousFilters=null;
 let queue=[],cur=0,curQ=null,answered=false,sess={c:0,i:0,s:0},timer=null,tok=0;
 const QC=new Map(),key=r=>r.f+'#'+r.n,ST={c:'correct',i:'incorrect',s:'skipped','':''};
@@ -157,7 +157,7 @@ function dash(){
  $('#gostar').onclick=()=>{
   if(!starredCount()){toast('Star a question first — tap the star on any question');return}
   clearPracticeScope();
-  F={co:'all',mo:'all',sb:new Set(),part:'all'};fUI();
+  F={co:'all',mo:'all',sb:new Set()};fUI();
   sv='starred';stc();tab('questions');build();
  };
  $('#sb').innerHTML=Object.keys(SL).map(k=>{
@@ -166,7 +166,7 @@ function dash(){
  loadOpenPRs();
  $('#sb').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{
   const k=b.dataset.k;clearPracticeScope();
-  F={co:'all',mo:'all',sb:new Set([k]),part:'all'};fUI();
+  F={co:'all',mo:'all',sb:new Set([k])};fUI();
   // A subject whose questions have all been answered would otherwise open an
   // empty round: fall back to every question in it and say why.
   if(sv!=='all'&&!IDX.some(q=>okq(q))){sv='all';toast(`All ${SL[k]} questions are already attempted — practising all`,1)}
@@ -217,9 +217,8 @@ function seg(id,opts,curv,fn){
  $(id).innerHTML=opts.map(([k,v])=>`<button type="button" class="chip${curv===k?' on':''}" data-k="${k}" aria-pressed="${curv===k}">${v}</button>`).join('');
  $(id).querySelectorAll('.chip').forEach(b=>b.onclick=()=>fn(b.dataset.k))}
 function fUI(){
- seg('#f-co',[['all','All coaching'],['U','UNMESH / MAP'],['R','RETINA']],F.co,k=>{F.co=k;fUI();build()});
+ seg('#f-co',[['all','All coaching'],['U','UNMESH'],['R','RETINA']],F.co,k=>{F.co=k;fUI();build()});
  seg('#f-mo',[['all','All modes'],['ON','Online'],['OFF','Offline']],F.mo,k=>{F.mo=k;fUI();build()});
- seg('#f-part',[['all','All parts'],['1','Part 1'],['2','Part 2']],F.part,k=>{F.part=k;fUI();build()});
  $('#chips').innerHTML=Object.entries(SUBJ).map(([k,v])=>`<button type="button" class="chip${F.sb.has(k)?' on':''}" data-k="${k}" aria-pressed="${F.sb.has(k)}">${v}</button>`).join('');
  $('#chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{F.sb.has(b.dataset.k)?F.sb.delete(b.dataset.k):F.sb.add(b.dataset.k);fUI();build()})}
 function stc(){seg('#stc',stfOptions(),sv,k=>{sv=k;stc();build()})}
@@ -252,7 +251,6 @@ function okq(q,status=sv){
  return (!practiceScope||(q.f===practiceScope.file&&(practiceScope.number===null||q.n===practiceScope.number)))
   &&(F.co==='all'||q.co===F.co)&&(F.mo==='all'||q.mo===F.mo)
   &&(!F.sb.size||F.sb.has(q.sb))
-  &&(F.part==='all'||String(q.part||'')===F.part)
   &&(status==='all'||(status==='new'?!q.st:status==='starred'?q.star:q.st===status));
 }
 function build(){queue=shuf(IDX.filter(q=>okq(q)));cur=0;sess={c:0,i:0,s:0};show()}
@@ -288,7 +286,7 @@ function practiceFile(file,number=null,status='all'){
  if(!practiceScope)previousFilters={filter:{...F,sb:new Set(F.sb)},status:sv};
  practiceScope={file,number,status};
  // A direct practice action ignores the filters from the Questions tab.
- F={co:'all',mo:'all',sb:new Set(),part:'all'};sv=status;
+ F={co:'all',mo:'all',sb:new Set()};sv=status;
  updatePracticeScope();fUI();stc();tab('questions');build();
 }
 $('#scope-clear').onclick=()=>{clearPracticeScope();fUI();stc();build()};
