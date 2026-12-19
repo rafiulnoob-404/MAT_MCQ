@@ -58,7 +58,7 @@ example: [`question_template.md`](question_template.md).
 
 Question files are grouped by coaching, online/offline mode, subject and part.
 The data branch uses names such as `U_ON_B_01_P1.md` and `U_ON_B_01_P2.md`:
-`U` is UNMESH/MAP (`R` is RETINA), `ON`/`OFF` is online/offline, `B` is
+`U` is UNMESH (`R` is RETINA), `ON`/`OFF` is online/offline, `B` is
 Biology, `01` is the set number, and trailing `P1`/`P2` means Part 1/Part 2.
 Chemistry, Physics, General Knowledge, and English use `C`, `P`, `GK`, and `E`.
 Some older files do not have a part suffix; those remain available but are not
