@@ -5,9 +5,10 @@ from collections import OrderedDict
 
 from flask import Blueprint, jsonify, request
 
-# [Coaching]_[Mode]_[Phase]_[Subject]_[Number].md
-FN = re.compile(r"(U|R)_(ON|OFF)_(?:(P|S)_(B|C|P|GK|E)|(MT))_(\d+)\.md", re.I)
-PH_ORDER = {"P": 0, "S": 1, "MT": 2}
+# Current data-branch filenames: U_ON_B_01_P1.md (part suffix optional).
+# Also accept older subject files so existing question sets remain readable.
+FN = re.compile(r"(U|R)_(ON|OFF)_(B|C|P|GK|E)_(\d+)(?:_P([12]))?\.md", re.I)
+LEGACY_FN = re.compile(r"(U|R)_(ON|OFF)_(?:P|S)_(B|C|P|GK|E)_(\d+)\.md", re.I)
 ST_CODE = {"correct": "c", "incorrect": "i", "skipped": "s", "": ""}
 # File-view ordering/filtering: status groups sort incorrect -> correct ->
 # skipped -> unattempted, keeping question-number order inside each group.
@@ -106,16 +107,21 @@ Is-763; (9.7-স্থির তরঙ্গ); স্থির তরঙ্গ�
 
 def parse_name(name):
     m = FN.fullmatch(name or "")
-    if not m:
-        return None
-    co, mo, ph, sb, mt, no = m.groups()
-    return {"co": co.upper(), "mo": mo.upper(), "ph": (mt or ph).upper(),
-            "sb": (sb or "").upper(), "no": int(no)}
+    if m:
+        coaching, mode, subject, number, part = m.groups()
+        return {"co": coaching.upper(), "mo": mode.upper(), "sb": subject.upper(),
+                "no": int(number), "part": int(part) if part else 0}
+    legacy = LEGACY_FN.fullmatch(name or "")
+    if legacy:
+        coaching, mode, subject, number = legacy.groups()
+        return {"co": coaching.upper(), "mo": mode.upper(), "sb": subject.upper(),
+                "no": int(number), "part": 0}
+    return None
 
 
 def name_key(name):
     m = parse_name(name)
-    return (m["co"], m["mo"], PH_ORDER[m["ph"]], m["sb"], m["no"])
+    return (m["sb"], m["no"], m["part"])
 
 
 def parse(text):
@@ -283,7 +289,7 @@ def create_blueprint(service, save_new=None, warm=None):
         name = body.get("name")
         text = body.get("text")
         if not isinstance(name, str) or not parse_name(name.strip()):
-            return jsonify(error="Invalid question filename. Use a name such as U_OFF_P_B_1.md."), 400
+            return jsonify(error="Invalid question filename. Use a name such as U_ON_B_01_P1.md."), 400
         name = name.strip()
         if not isinstance(text, str) or not text.strip():
             return jsonify(error="Question text is empty. Start from the template."), 400

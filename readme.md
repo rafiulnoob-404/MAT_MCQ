@@ -1,4 +1,4 @@
-# MAT Final Practice Hub
+# MAT MCQ Practice Hub
 
 A Flask app for admission-test practice with question files, KaTeX Markdown,
 flashcards, optional Gemini AI, local TTF fonts, and optional GitHub-backed data.
@@ -56,17 +56,21 @@ Use **Files → Template** to view/copy the template, or **New question file**
 to create a Markdown file. Existing files are not overwritten. Full blank
 example: [`question_template.md`](question_template.md).
 
-File names are `[Coaching]_[Mode]_[Phase]_[Subject]_[Number].md`, for example
-`U_OFF_P_B_3.md` (UNMESH/MAP, Offline, Paper Final, Biology, file 3) or
-`U_ON_MT_1.md` (UNMESH/MAP, Online, Model Test, file 1).
+Question files are grouped by coaching, online/offline mode, subject and part.
+The data branch uses names such as `U_ON_B_01_P1.md` and `U_ON_B_01_P2.md`:
+`U` is UNMESH/MAP (`R` is RETINA), `ON`/`OFF` is online/offline, `B` is
+Biology, `01` is the set number, and trailing `P1`/`P2` means Part 1/Part 2.
+Chemistry, Physics, General Knowledge, and English use `C`, `P`, `GK`, and `E`.
+Some older files do not have a part suffix; those remain available but are not
+included when a specific part is selected.
 
 ### Finding and practising files
 
 The **Files** tab lists every question file with its progress and can narrow a
 large library quickly:
 
-- **Search files…** matches the readable title (coaching, mode, phase, subject
-  and file number) or the raw filename.
+- **Search files…** matches the readable subject, file number and part label,
+  or the raw filename.
 - **Status** chips filter by *Not started*, *In progress* and *Completed* — a
   file is complete once every question has been answered, right or wrong — and
   the chip counts follow the current search.

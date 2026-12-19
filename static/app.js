@@ -1,10 +1,9 @@
 const $=s=>document.querySelector(s);
-const SUBJ={B:'Biology',C:'Chemistry',P:'Physics',GK:'General Knowledge',E:'English'};
+const SUBJ={B:'Biology',P:'Physics',C:'Chemistry',GK:'General Knowledge',E:'English'};
 const CSUBJ={...SUBJ,general:'General'};
-const SL={...SUBJ,MT:'Model Test'};
-const CO={U:'UNMESH',R:'RETINA'};
+const SL=SUBJ;
+const CO={U:'UNMESH / MAP',R:'RETINA'};
 const MODE={ON:'Online',OFF:'Offline'};
-const PHASE_NAME={P:'Paper Final',S:'Subject Final',MT:'Model Test'};
 const P=Object.assign({theme:'light',ui:'neu',gl:'full',accent:'#16315f',font:'Nunito',size:16},JSON.parse(localStorage.ui||'{}'));
 let FONT_LIST=[];
 function applyUI(){
@@ -17,7 +16,7 @@ function applyUI(){
  r.style.fontSize=P.size+'px';localStorage.ui=JSON.stringify(P)}
 applyUI();
 
-let FILES=[],IDX=[],F={co:'all',mo:'all',ph:'all',sb:new Set()},sv='new';
+let FILES=[],IDX=[],F={co:'all',mo:'all',sb:new Set(),part:'all'},sv='new';
 let practiceScope=null,previousFilters=null;
 let queue=[],cur=0,curQ=null,answered=false,sess={c:0,i:0,s:0},timer=null,tok=0;
 const QC=new Map(),key=r=>r.f+'#'+r.n,ST={c:'correct',i:'incorrect',s:'skipped','':''};
@@ -41,13 +40,13 @@ const sc=s=>s==='correct'?'up':s==='incorrect'?'dn':s==='skipped'?'sk':'';
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const one=s=>(s||'').replace(/\s*\n\s*/g,' ').trim();
 
-// The storage filename remains unchanged; the interface shows descriptive names.
+// Keep the data-branch filename IDs, and show the available coaching/mode/subject/part labels.
 function fileLabel(name){
- const match=(name||'').match(/^(U|R)_(ON|OFF)_(?:(P|S)_(B|C|P|GK|E)|(MT))_(\d+)\.md$/i);
- if(!match)return (name||'Question file').replace(/\.md$/i,'');
- const [,co,mode,phase,subject,model,number]=match;
- return [CO[co.toUpperCase()],MODE[mode.toUpperCase()],PHASE_NAME[(model||phase).toUpperCase()],
-  subject?SUBJ[subject.toUpperCase()]:'',`File ${number}`].filter(Boolean).join(' · ');
+ const m=(name||'').match(/^(U|R)_(ON|OFF)_((?:B|C|P|GK|E))_(\d+)(?:_P([12]))?\.md$/i)
+  ||(name||'').match(/^(U|R)_(ON|OFF)_(?:P|S)_((?:B|C|P|GK|E))_(\d+)\.md$/i);
+ if(!m)return (name||'Question file').replace(/\.md$/i,'');
+ const [,co,mode,subject,number,part]=m;
+ return [CO[co.toUpperCase()],MODE[mode.toUpperCase()],SUBJ[subject.toUpperCase()],`File ${number}`,part?`Part ${part}`:''].filter(Boolean).join(' · ');
 }
 
 function md(s,inline,br){
@@ -84,7 +83,7 @@ function stats(L){let c=0,i=0,s=0;L.forEach(q=>{q.st==='correct'?c++:q.st==='inc
 function ring(p,size=92){
  const r=size*.4,c=2*Math.PI*r,s=size/2;
  return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${s}" cy="${s}" r="${r}" fill="none" style="stroke:var(--track)" stroke-width="8"/>${p>0?`<circle class="rp" data-c="${c}" data-p="${p}" cx="${s}" cy="${s}" r="${r}" fill="none" style="stroke:var(--ac)" stroke-width="8" stroke-linecap="round" stroke-dasharray="0 ${c}" transform="rotate(-90 ${s} ${s})"/>`:''}<text x="${s}" y="${s}" text-anchor="middle" dominant-baseline="central" class="rt">0%</text></svg>`}
-const sbk=q=>q.ph==='MT'?'MT':q.sb;
+const sbk=q=>q.sb;
 
 let dashRaf=0;
 let dashStop=false;
@@ -137,13 +136,10 @@ function dash(){
  const arc=(n,v)=>{const l=a.t?n/a.t*C:0,o=off;off+=l;return l>0?`<circle class="da" data-l="${l}" data-o="${o}" data-c="${C}" r="${R}" cx="62" cy="62" fill="none" style="stroke:var(${v})" stroke-width="14" stroke-dasharray="0 ${C}" stroke-dashoffset="0" transform="rotate(-90 62 62)"/>`:''};
  $('#meta').textContent=`${files} files · ${a.t} questions`;
  const cnt=n=>`<span class="cnt-n" data-n="${n}">0</span>`;
- const coach=['U','R'].map(k=>{const L=IDX.filter(q=>q.co===k),s=stats(L),f=FILES.filter(x=>x.co===k).length;
-  return `<div class="card rc"><span class="rwrap">${ring(pc(s.c,s.c+s.i),84)}</span><div><b>${CO[k]}</b><div class="mut">${cnt(s.t)} Q · ${cnt(f)} files</div><div class="mut">${cnt(s.a)}/${cnt(s.t)} attempted</div><div class="mut"><span class="up">${cnt(s.c)}</span> / <span class="dn">${cnt(s.i)}</span> / <span class="sk">${cnt(s.s)}</span></div></div></div>`}).join('');
  $('#ov').innerHTML=`
   <div class="g2"><div class="card"><div class="big">${cnt(a.t)}</div><div class="mut">Total questions</div></div><div class="card click" id="gofiles"><div class="big">${cnt(files)}</div><div class="mut">Total files ›</div></div></div>
   <div class="g2"><div class="card rc"><span class="rwrap">${ring(acc)}</span><div><div class="mut">Accuracy</div><div class="mut">${cnt(a.c)} / ${cnt(a.c+a.i)}</div></div></div>
   <div class="card rc"><span class="rwrap">${ring(att)}</span><div><div class="mut">Attempted</div><div class="mut">${cnt(a.a)} / ${cnt(a.t)}</div></div></div></div>
-  <div class="g2">${coach}</div>
   <div class="card click" id="gostar"><b>${starSVG(15)}<span>Practice starred</span></b><div class="mut">${cnt(starredCount())} starred question${starredCount()===1?'':'s'} across every file · practise just those</div></div>
   <div class="card click" id="goprs"><b>Pull requests</b><div class="pr-body" id="goprs-n">Checking GitHub…</div></div>
   <div class="card donut"><span class="rwrap" style="padding:12px"><svg width="124" height="124" viewBox="0 0 124 124"><circle r="${R}" cx="62" cy="62" fill="none" style="stroke:var(--track)" stroke-width="14"/>${arc(a.c,'--ok')}${arc(a.i,'--bad')}${arc(a.s,'--amb')}</svg></span>
@@ -161,7 +157,7 @@ function dash(){
  $('#gostar').onclick=()=>{
   if(!starredCount()){toast('Star a question first — tap the star on any question');return}
   clearPracticeScope();
-  F={co:'all',mo:'all',ph:'all',sb:new Set()};fUI();
+  F={co:'all',mo:'all',sb:new Set(),part:'all'};fUI();
   sv='starred';stc();tab('questions');build();
  };
  $('#sb').innerHTML=Object.keys(SL).map(k=>{
@@ -170,7 +166,7 @@ function dash(){
  loadOpenPRs();
  $('#sb').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{
   const k=b.dataset.k;clearPracticeScope();
-  F={co:'all',mo:'all',ph:k==='MT'?'MT':'all',sb:new Set(k==='MT'?[]:[k])};fUI();
+  F={co:'all',mo:'all',sb:new Set([k]),part:'all'};fUI();
   // A subject whose questions have all been answered would otherwise open an
   // empty round: fall back to every question in it and say why.
   if(sv!=='all'&&!IDX.some(q=>okq(q))){sv='all';toast(`All ${SL[k]} questions are already attempted — practising all`,1)}
@@ -213,20 +209,17 @@ function dash(){
  };
  next()}
 
-/* Question filters. The default includes both finals and model tests. */
+/* Question filters: subject and optional part, plus progress status. */
 const starredCount=()=>IDX.reduce((n,q)=>n+(q.star?1:0),0);
 const stfOptions=()=>{const n=starredCount();return [['starred',`${starSVG(13)}Starred${n?` (${n})`:''}`],
  ['new','Unattempted'],['all','All questions'],['incorrect','Incorrect'],['skipped','Skipped'],['correct','Correct']]};
-const PHASES=[['P','Paper Final (P)'],['S','Subject Final (S)'],['MT','Model Test (MT)'],['all','All']];
 function seg(id,opts,curv,fn){
  $(id).innerHTML=opts.map(([k,v])=>`<button type="button" class="chip${curv===k?' on':''}" data-k="${k}" aria-pressed="${curv===k}">${v}</button>`).join('');
  $(id).querySelectorAll('.chip').forEach(b=>b.onclick=()=>fn(b.dataset.k))}
 function fUI(){
- seg('#f-co',[['all','Both'],['U','UNMESH'],['R','RETINA']],F.co,k=>{F.co=k;fUI();build()});
- seg('#f-mo',[['all','Both'],['ON','Online'],['OFF','Offline']],F.mo,k=>{F.mo=k;fUI();build()});
- seg('#f-ph',PHASES,F.ph,k=>{F.ph=k;if(k==='MT')F.sb.clear();fUI();build()});
- $('#f-sbw').hidden=F.ph==='MT';
- $('#subject-note').hidden=F.ph!=='all'||!F.sb.size;
+ seg('#f-co',[['all','All coaching'],['U','UNMESH / MAP'],['R','RETINA']],F.co,k=>{F.co=k;fUI();build()});
+ seg('#f-mo',[['all','All modes'],['ON','Online'],['OFF','Offline']],F.mo,k=>{F.mo=k;fUI();build()});
+ seg('#f-part',[['all','All parts'],['1','Part 1'],['2','Part 2']],F.part,k=>{F.part=k;fUI();build()});
  $('#chips').innerHTML=Object.entries(SUBJ).map(([k,v])=>`<button type="button" class="chip${F.sb.has(k)?' on':''}" data-k="${k}" aria-pressed="${F.sb.has(k)}">${v}</button>`).join('');
  $('#chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{F.sb.has(b.dataset.k)?F.sb.delete(b.dataset.k):F.sb.add(b.dataset.k);fUI();build()})}
 function stc(){seg('#stc',stfOptions(),sv,k=>{sv=k;stc();build()})}
@@ -255,14 +248,11 @@ $('#filter-toggle').onclick=()=>{
  button.textContent=wrap.hidden?'Filters ▸':'Filters ▾';
  $('#filter-sum').textContent=wrap.hidden?'Filters hidden':'Filters open — tap to hide';
 };
-function phaseMatches(phase){
- return F.ph==='all'||F.ph===phase;
-}
 function okq(q,status=sv){
- // Model tests do not have a single subject, so a subject selection excludes them.
  return (!practiceScope||(q.f===practiceScope.file&&(practiceScope.number===null||q.n===practiceScope.number)))
-  &&(F.co==='all'||q.co===F.co)&&(F.mo==='all'||q.mo===F.mo)&&phaseMatches(q.ph)
-  &&(!F.sb.size||(q.ph!=='MT'&&F.sb.has(q.sb)))
+  &&(F.co==='all'||q.co===F.co)&&(F.mo==='all'||q.mo===F.mo)
+  &&(!F.sb.size||F.sb.has(q.sb))
+  &&(F.part==='all'||String(q.part||'')===F.part)
   &&(status==='all'||(status==='new'?!q.st:status==='starred'?q.star:q.st===status));
 }
 function build(){queue=shuf(IDX.filter(q=>okq(q)));cur=0;sess={c:0,i:0,s:0};show()}
@@ -298,7 +288,7 @@ function practiceFile(file,number=null,status='all'){
  if(!practiceScope)previousFilters={filter:{...F,sb:new Set(F.sb)},status:sv};
  practiceScope={file,number,status};
  // A direct practice action ignores the filters from the Questions tab.
- F={co:'all',mo:'all',ph:'all',sb:new Set()};sv=status;
+ F={co:'all',mo:'all',sb:new Set(),part:'all'};sv=status;
  updatePracticeScope();fUI();stc();tab('questions');build();
 }
 $('#scope-clear').onclick=()=>{clearPracticeScope();fUI();stc();build()};
@@ -433,7 +423,7 @@ $('#k1').onclick=()=>keep('keep1');$('#k2').onclick=()=>keep('keep2');$('#kb').o
 function qSubj(q){
  const sb=q&&(q.sb||(q.r&&q.r.sb));
  if(sb&&CSUBJ[sb])return sb;
- const m=(q&&q.file||'').match(/^(?:U|R)_(?:ON|OFF)_(?:P|S)_(B|C|P|GK|E)_\d+\.md$/i);
+ const m=(q&&q.file||'').match(/^(?:U|R)_(?:ON|OFF)_(?:P|S)_?(B|C|P|GK|E)_/i)|| (q&&q.file||'').match(/^(?:U|R)_(?:ON|OFF)_(B|C|P|GK|E)_/i);
  return m?m[1].toUpperCase():'general'}
 function cardMd(q,m){
  const line=q.ans>=0&&q.opts[q.ans]?one(q.stem)+' — '+one(q.opts[q.ans]):'';   // exactly 1 line: question + answer
@@ -886,12 +876,10 @@ async function getTemplate(){
  try{TPL=await getJSON('/api/template')}catch(e){toast('Template load failed: '+e.message);TPL={template:'',example:''}}
  return TPL}
 function nqFilename(){
- const phase=$('#nq-phase').value,model=phase==='MT';
- $('#nq-subject-wrap').hidden=model;
- return [$('#nq-co').value,$('#nq-mode').value,phase,...(model?[]:[$('#nq-subject').value]),$('#nq-number').value].join('_')+'.md';
+ return `${$('#nq-coaching').value}_${$('#nq-mode').value}_${$('#nq-subject').value}_${String($('#nq-number').value).padStart(2,'0')}_P${$('#nq-part').value}.md`;
 }
 function updateNqName(){$('#nq-name').textContent=$('#nq-number').value?fileLabel(nqFilename()):'Choose a file number'}
-['nq-co','nq-mode','nq-phase','nq-subject','nq-number'].forEach(id=>$('#'+id).addEventListener('input',updateNqName));
+['nq-coaching','nq-mode','nq-subject','nq-number','nq-part'].forEach(id=>$('#'+id).addEventListener('input',updateNqName));
 updateNqName();
 $('#add-nq').onclick=async()=>{
  $('#files-list').hidden=true;$('#fv').hidden=true;$('#newq-view').hidden=false;
@@ -1088,7 +1076,7 @@ async function loadIndex(){
  if(!Array.isArray(d))throw new Error('Question index returned an invalid format.');
  FILES=d;QC.clear();
  if(!FILES.length)toast('No question files found. Check questions/ or configure DATA_REPO for GitHub storage.');
- IDX=d.flatMap(f=>f.q.map(([n,c,s])=>({f:f.f,n,st:ST[c]||'',star:!!s,co:f.co,mo:f.mo,ph:f.ph,sb:f.sb})));
+ IDX=d.flatMap(f=>f.q.map(([n,c,s])=>({f:f.f,n,st:ST[c]||'',star:!!s,co:f.co,mo:f.mo,sb:f.sb,part:f.part||0})));
  dash();landStats();fUI();stc();build();if(!$('#t-files').hidden && $('#newq-view').hidden)filesUI()}
 
 $('#go').onclick=build;
@@ -1127,7 +1115,7 @@ if(location.hash==='#home'||!sessionStorage.landed)showLanding();else document.d
 /* rotating taglines: type one, hold, erase, next, forever */
 (()=>{const el=document.getElementById('app-tag');if(!el)return;
  const T=[
-  'a web for practicing MAT questions','UNMESH · RETINA MCQs','10k+ solved',
+  'a web for practicing MAT questions','Biology · Physics · Chemistry MCQs','10k+ solved',
   'Practice. Review. Repeat.','One question at a time.','Make every practice count.',
   'Your next mock starts here.','Build confidence, one MCQ at a time.',
   'From questions to understanding.','Small steps. Stronger scores.',
