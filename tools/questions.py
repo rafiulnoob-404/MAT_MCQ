@@ -7,8 +7,8 @@ from flask import Blueprint, jsonify, request
 
 # Current data-branch filenames: U_ON_B_01_P1.md (part suffix optional).
 # Also accept older subject files so existing question sets remain readable.
-FN = re.compile(r"U_(ON|OFF)_(B|C|P|GK|E)_(\d+)(?:_P([12]))?\.md", re.I)
-LEGACY_FN = re.compile(r"(?:U|R)_(?:ON|OFF)_(?:P|S)_(B|C|P|GK|E)_(\d+)\.md", re.I)
+FN = re.compile(r"(U|R)_(ON|OFF)_(B|C|P|GK|E)_(\d+)(?:_P([12]))?\.md", re.I)
+LEGACY_FN = re.compile(r"(U|R)_(ON|OFF)_(?:P|S)_(B|C|P|GK|E)_(\d+)\.md", re.I)
 ST_CODE = {"correct": "c", "incorrect": "i", "skipped": "s", "": ""}
 # File-view ordering/filtering: status groups sort incorrect -> correct ->
 # skipped -> unattempted, keeping question-number order inside each group.
@@ -108,13 +108,14 @@ Is-763; (9.7-স্থির তরঙ্গ); স্থির তরঙ্গ�
 def parse_name(name):
     m = FN.fullmatch(name or "")
     if m:
-        _mode, subject, number, part = m.groups()
-        return {"sb": subject.upper(), "no": int(number),
-                "part": int(part) if part else 0}
+        coaching, mode, subject, number, part = m.groups()
+        return {"co": coaching.upper(), "mo": mode.upper(), "sb": subject.upper(),
+                "no": int(number), "part": int(part) if part else 0}
     legacy = LEGACY_FN.fullmatch(name or "")
     if legacy:
-        subject, number = legacy.groups()
-        return {"sb": subject.upper(), "no": int(number), "part": 0}
+        coaching, mode, subject, number = legacy.groups()
+        return {"co": coaching.upper(), "mo": mode.upper(), "sb": subject.upper(),
+                "no": int(number), "part": 0}
     return None
 
 

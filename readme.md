@@ -56,11 +56,12 @@ Use **Files → Template** to view/copy the template, or **New question file**
 to create a Markdown file. Existing files are not overwritten. Full blank
 example: [`question_template.md`](question_template.md).
 
-Question files are grouped by subject. The data branch uses filenames such as
-`U_ON_B_01_P1.md` and `U_ON_B_01_P2.md`: `B` is Biology, `01` is the set
-number, and the trailing `P1` or `P2` means Part 1 or Part 2. Chemistry, Physics,
-General Knowledge, and English use `C`, `P`, `GK`, and `E`. Some older files do
-not have a part suffix; those remain available under their subject but are not
+Question files are grouped by coaching, online/offline mode, subject and part.
+The data branch uses names such as `U_ON_B_01_P1.md` and `U_ON_B_01_P2.md`:
+`U` is UNMESH/MAP (`R` is RETINA), `ON`/`OFF` is online/offline, `B` is
+Biology, `01` is the set number, and trailing `P1`/`P2` means Part 1/Part 2.
+Chemistry, Physics, General Knowledge, and English use `C`, `P`, `GK`, and `E`.
+Some older files do not have a part suffix; those remain available but are not
 included when a specific part is selected.
 
 ### Finding and practising files

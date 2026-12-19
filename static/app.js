@@ -2,6 +2,8 @@ const $=s=>document.querySelector(s);
 const SUBJ={B:'Biology',P:'Physics',C:'Chemistry',GK:'General Knowledge',E:'English'};
 const CSUBJ={...SUBJ,general:'General'};
 const SL=SUBJ;
+const CO={U:'UNMESH / MAP',R:'RETINA'};
+const MODE={ON:'Online',OFF:'Offline'};
 const P=Object.assign({theme:'light',ui:'neu',gl:'full',accent:'#16315f',font:'Nunito',size:16},JSON.parse(localStorage.ui||'{}'));
 let FONT_LIST=[];
 function applyUI(){
@@ -14,7 +16,7 @@ function applyUI(){
  r.style.fontSize=P.size+'px';localStorage.ui=JSON.stringify(P)}
 applyUI();
 
-let FILES=[],IDX=[],F={sb:new Set(),part:'all'},sv='new';
+let FILES=[],IDX=[],F={co:'all',mo:'all',sb:new Set(),part:'all'},sv='new';
 let practiceScope=null,previousFilters=null;
 let queue=[],cur=0,curQ=null,answered=false,sess={c:0,i:0,s:0},timer=null,tok=0;
 const QC=new Map(),key=r=>r.f+'#'+r.n,ST={c:'correct',i:'incorrect',s:'skipped','':''};
@@ -38,13 +40,13 @@ const sc=s=>s==='correct'?'up':s==='incorrect'?'dn':s==='skipped'?'sk':'';
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const one=s=>(s||'').replace(/\s*\n\s*/g,' ').trim();
 
-// Filenames retain the data branch's stable IDs, but the UI presents only subject, file and part.
+// Keep the data-branch filename IDs, and show the available coaching/mode/subject/part labels.
 function fileLabel(name){
- const m=(name||'').match(/^U_(?:ON|OFF)_((?:B|C|P|GK|E))_(\d+)(?:_P([12]))?\.md$/i)
-  ||(name||'').match(/^(?:U|R)_(?:ON|OFF)_(?:P|S)_((?:B|C|P|GK|E))_(\d+)\.md$/i);
+ const m=(name||'').match(/^(U|R)_(ON|OFF)_((?:B|C|P|GK|E))_(\d+)(?:_P([12]))?\.md$/i)
+  ||(name||'').match(/^(U|R)_(ON|OFF)_(?:P|S)_((?:B|C|P|GK|E))_(\d+)\.md$/i);
  if(!m)return (name||'Question file').replace(/\.md$/i,'');
- const [,subject,number,part]=m;
- return [SUBJ[subject.toUpperCase()],`File ${number}`,part?`Part ${part}`:''].filter(Boolean).join(' · ');
+ const [,co,mode,subject,number,part]=m;
+ return [CO[co.toUpperCase()],MODE[mode.toUpperCase()],SUBJ[subject.toUpperCase()],`File ${number}`,part?`Part ${part}`:''].filter(Boolean).join(' · ');
 }
 
 function md(s,inline,br){
@@ -155,7 +157,7 @@ function dash(){
  $('#gostar').onclick=()=>{
   if(!starredCount()){toast('Star a question first — tap the star on any question');return}
   clearPracticeScope();
-  F={sb:new Set(),part:'all'};fUI();
+  F={co:'all',mo:'all',sb:new Set(),part:'all'};fUI();
   sv='starred';stc();tab('questions');build();
  };
  $('#sb').innerHTML=Object.keys(SL).map(k=>{
@@ -164,7 +166,7 @@ function dash(){
  loadOpenPRs();
  $('#sb').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{
   const k=b.dataset.k;clearPracticeScope();
-  F={sb:new Set([k]),part:'all'};fUI();
+  F={co:'all',mo:'all',sb:new Set([k]),part:'all'};fUI();
   // A subject whose questions have all been answered would otherwise open an
   // empty round: fall back to every question in it and say why.
   if(sv!=='all'&&!IDX.some(q=>okq(q))){sv='all';toast(`All ${SL[k]} questions are already attempted — practising all`,1)}
@@ -215,6 +217,8 @@ function seg(id,opts,curv,fn){
  $(id).innerHTML=opts.map(([k,v])=>`<button type="button" class="chip${curv===k?' on':''}" data-k="${k}" aria-pressed="${curv===k}">${v}</button>`).join('');
  $(id).querySelectorAll('.chip').forEach(b=>b.onclick=()=>fn(b.dataset.k))}
 function fUI(){
+ seg('#f-co',[['all','All coaching'],['U','UNMESH / MAP'],['R','RETINA']],F.co,k=>{F.co=k;fUI();build()});
+ seg('#f-mo',[['all','All modes'],['ON','Online'],['OFF','Offline']],F.mo,k=>{F.mo=k;fUI();build()});
  seg('#f-part',[['all','All parts'],['1','Part 1'],['2','Part 2']],F.part,k=>{F.part=k;fUI();build()});
  $('#chips').innerHTML=Object.entries(SUBJ).map(([k,v])=>`<button type="button" class="chip${F.sb.has(k)?' on':''}" data-k="${k}" aria-pressed="${F.sb.has(k)}">${v}</button>`).join('');
  $('#chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{F.sb.has(b.dataset.k)?F.sb.delete(b.dataset.k):F.sb.add(b.dataset.k);fUI();build()})}
@@ -246,6 +250,7 @@ $('#filter-toggle').onclick=()=>{
 };
 function okq(q,status=sv){
  return (!practiceScope||(q.f===practiceScope.file&&(practiceScope.number===null||q.n===practiceScope.number)))
+  &&(F.co==='all'||q.co===F.co)&&(F.mo==='all'||q.mo===F.mo)
   &&(!F.sb.size||F.sb.has(q.sb))
   &&(F.part==='all'||String(q.part||'')===F.part)
   &&(status==='all'||(status==='new'?!q.st:status==='starred'?q.star:q.st===status));
@@ -283,7 +288,7 @@ function practiceFile(file,number=null,status='all'){
  if(!practiceScope)previousFilters={filter:{...F,sb:new Set(F.sb)},status:sv};
  practiceScope={file,number,status};
  // A direct practice action ignores the filters from the Questions tab.
- F={sb:new Set(),part:'all'};sv=status;
+ F={co:'all',mo:'all',sb:new Set(),part:'all'};sv=status;
  updatePracticeScope();fUI();stc();tab('questions');build();
 }
 $('#scope-clear').onclick=()=>{clearPracticeScope();fUI();stc();build()};
@@ -418,7 +423,7 @@ $('#k1').onclick=()=>keep('keep1');$('#k2').onclick=()=>keep('keep2');$('#kb').o
 function qSubj(q){
  const sb=q&&(q.sb||(q.r&&q.r.sb));
  if(sb&&CSUBJ[sb])return sb;
- const m=(q&&q.file||'').match(/^(?:U_(?:ON|OFF)_|(?:U|R)_(?:ON|OFF)_(?:P|S)_)(B|C|P|GK|E)_/i);
+ const m=(q&&q.file||'').match(/^(?:U|R)_(?:ON|OFF)_(?:P|S)_?(B|C|P|GK|E)_/i)|| (q&&q.file||'').match(/^(?:U|R)_(?:ON|OFF)_(B|C|P|GK|E)_/i);
  return m?m[1].toUpperCase():'general'}
 function cardMd(q,m){
  const line=q.ans>=0&&q.opts[q.ans]?one(q.stem)+' — '+one(q.opts[q.ans]):'';   // exactly 1 line: question + answer
@@ -871,10 +876,10 @@ async function getTemplate(){
  try{TPL=await getJSON('/api/template')}catch(e){toast('Template load failed: '+e.message);TPL={template:'',example:''}}
  return TPL}
 function nqFilename(){
- return `U_ON_${$('#nq-subject').value}_${String($('#nq-number').value).padStart(2,'0')}_P${$('#nq-part').value}.md`;
+ return `${$('#nq-coaching').value}_${$('#nq-mode').value}_${$('#nq-subject').value}_${String($('#nq-number').value).padStart(2,'0')}_P${$('#nq-part').value}.md`;
 }
 function updateNqName(){$('#nq-name').textContent=$('#nq-number').value?fileLabel(nqFilename()):'Choose a file number'}
-['nq-subject','nq-number','nq-part'].forEach(id=>$('#'+id).addEventListener('input',updateNqName));
+['nq-coaching','nq-mode','nq-subject','nq-number','nq-part'].forEach(id=>$('#'+id).addEventListener('input',updateNqName));
 updateNqName();
 $('#add-nq').onclick=async()=>{
  $('#files-list').hidden=true;$('#fv').hidden=true;$('#newq-view').hidden=false;
@@ -1071,7 +1076,7 @@ async function loadIndex(){
  if(!Array.isArray(d))throw new Error('Question index returned an invalid format.');
  FILES=d;QC.clear();
  if(!FILES.length)toast('No question files found. Check questions/ or configure DATA_REPO for GitHub storage.');
- IDX=d.flatMap(f=>f.q.map(([n,c,s])=>({f:f.f,n,st:ST[c]||'',star:!!s,sb:f.sb,part:f.part||0})));
+ IDX=d.flatMap(f=>f.q.map(([n,c,s])=>({f:f.f,n,st:ST[c]||'',star:!!s,co:f.co,mo:f.mo,sb:f.sb,part:f.part||0})));
  dash();landStats();fUI();stc();build();if(!$('#t-files').hidden && $('#newq-view').hidden)filesUI()}
 
 $('#go').onclick=build;
