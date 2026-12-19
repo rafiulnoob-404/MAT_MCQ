@@ -1,4 +1,4 @@
-# MAT Final Practice Hub
+# MAT MCQ Practice Hub
 
 A Flask app for admission-test practice with question files, KaTeX Markdown,
 flashcards, optional Gemini AI, local TTF fonts, and optional GitHub-backed data.
