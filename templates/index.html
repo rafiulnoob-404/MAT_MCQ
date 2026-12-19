@@ -30,7 +30,7 @@
 
  <section class="lp-hero">
   <div class="lp-copy">
-   <span class="chip lp-eyebrow">UNMESH · RETINA · MCQ practice</span>
+   <span class="chip lp-eyebrow">Biology · Physics · Chemistry · MCQ practice</span>
    <h1 class="lp-h1">Practice smarter.<br><span class="lp-grad">Understand every answer.</span></h1>
    <p class="lp-sub">A focused web app for MAT question practice. Shuffle MCQs, review with KaTeX math, turn mistakes into flashcards and work things out on a hand-calculation pad, all in one place.</p>
    <div class="lp-cta">
@@ -45,7 +45,7 @@
   </div>
   <div class="lp-visual" aria-hidden="true">
    <div class="card lp-q">
-    <div class="qh"><span>UNMESH · Physics · Q12</span><span class="sk">new</span></div>
+    <div class="qh"><span>Physics · Part 1 · Q12</span><span class="sk">new</span></div>
     <div class="stem">The dimensional formula of $\frac{1}{2}\varepsilon_0E^2$ is the same as that of:</div>
     <div class="opt"><b>A</b><span>Energy</span></div>
     <div class="opt ok done"><b>B</b><span>Energy per unit volume</span></div>
@@ -60,7 +60,7 @@
   <h2 class="lp-h2">Everything a practice session needs</h2>
   <p class="lp-lead mut">Built for quick daily rounds and long revision weeks alike.</p>
   <div class="lp-grid">
-   <div class="card lp-f"><span class="lp-ic inset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20l17-17M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></span><h3>Shuffle &amp; filter</h3><p class="mut">Mix questions across coaching, mode, phase, subject and status, then start a round in one tap.</p></div>
+   <div class="card lp-f"><span class="lp-ic inset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20l17-17M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></span><h3>Shuffle &amp; filter</h3><p class="mut">Mix questions across Biology, Physics, Chemistry, General Knowledge and English, then start a round in one tap.</p></div>
    <div class="card lp-f"><span class="lp-ic inset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h14"/><path d="M8 3v4M16 10v4M10 17v4"/></svg></span><h3>KaTeX math</h3><p class="mut">Formulas, fractions and chemistry notation render cleanly, in questions and explanations.</p></div>
    <div class="card lp-f"><span class="lp-ic inset"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg></span><h3>Flashcards</h3><p class="mut">Save an MCQ or its explanation as a coloured card, then study the deck shuffled.</p></div>
    <div class="card lp-f"><span class="lp-ic inset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg></span><h3>AI explanations</h3><p class="mut">Ask for an explanation, compare it with the saved one and keep whichever reads best.</p></div>
@@ -72,7 +72,7 @@
  <section class="lp-sec">
   <h2 class="lp-h2">Pick a subject</h2>
   <div class="lp-subj" id="lp-subj">
-   <button class="chip" data-k="B">Biology</button><button class="chip" data-k="C">Chemistry</button><button class="chip" data-k="P">Physics</button><button class="chip" data-k="GK">General Knowledge</button><button class="chip" data-k="E">English</button><button class="chip" data-k="MT">Model Test</button>
+   <button class="chip" data-k="B">Biology</button><button class="chip" data-k="P">Physics</button><button class="chip" data-k="C">Chemistry</button><button class="chip" data-k="GK">General Knowledge</button><button class="chip" data-k="E">English</button>
   </div>
  </section>
 
@@ -133,11 +133,8 @@
  <div class="question-filters">
   <div class="tools"><button class="btn" id="filter-toggle" aria-controls="filter-wrap" aria-expanded="true">Filters ▾</button><span class="mut" id="filter-sum">Filters open — tap to hide</span></div>
   <div id="filter-wrap">
-   <div class="frow"><span class="mut">Coaching</span><div class="chips" id="f-co"></div></div>
-   <div class="frow"><span class="mut">Mode</span><div class="chips" id="f-mo"></div></div>
-   <div class="frow"><span class="mut">Phase</span><div class="chips" id="f-ph"></div></div>
-   <div class="frow" id="f-sbw"><span class="mut">Subject</span><div class="chips" id="chips"></div></div>
-   <p class="mut subject-note" id="subject-note" hidden>Subject filters exclude model tests, which cover multiple subjects.</p>
+   <div class="frow"><span class="mut">Subject</span><div class="chips" id="chips"></div></div>
+   <div class="frow"><span class="mut">Part</span><div class="chips" id="f-part"></div></div>
    <div class="frow"><span class="mut">Status</span><div class="chips" id="stc"></div></div>
   </div>
  </div>
@@ -174,10 +171,8 @@
   <form class="card question-form" id="nq-form">
    <div class="question-head"><div class="question-icon inset">Q</div><div><h3>New question file</h3><p class="mut">Write questions by hand in KaTeX Markdown. Start from the template below.</p></div></div>
    <div class="question-grid">
-    <div><label for="nq-co">Coaching</label><select id="nq-co"><option value="U">UNMESH / MAP</option><option value="R">RETINA</option></select></div>
-    <div><label for="nq-mode">Mode</label><select id="nq-mode"><option value="OFF">Offline</option><option value="ON">Online</option></select></div>
-    <div><label for="nq-phase">Phase</label><select id="nq-phase"><option value="P">Paper Final (P)</option><option value="S">Subject Final (S)</option><option value="MT">Model Test (MT)</option></select></div>
-    <div id="nq-subject-wrap"><label for="nq-subject">Subject</label><select id="nq-subject"><option value="B">Biology</option><option value="C">Chemistry</option><option value="P">Physics</option><option value="GK">General Knowledge</option><option value="E">English</option></select></div>
+    <div><label for="nq-subject">Subject</label><select id="nq-subject"><option value="B">Biology</option><option value="C">Chemistry</option><option value="P">Physics</option><option value="GK">General Knowledge</option><option value="E">English</option></select></div>
+    <div><label for="nq-part">Part</label><select id="nq-part"><option value="1">Part 1</option><option value="2">Part 2</option></select></div>
     <div><label for="nq-number">File number</label><input id="nq-number" type="number" min="1" max="999999" value="1" required></div>
    </div>
    <p class="mut" style="margin-top:14px">Save as <strong id="nq-name"></strong></p>
