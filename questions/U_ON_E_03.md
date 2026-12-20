@@ -22,6 +22,8 @@ D
 
 ## category
 
+starred
+
 ### Q 2
 
 “Huffing and puffing, we arrived at the classroom door with only seven seconds to spare.” In this sentence the verb ‘arrived’ is-
