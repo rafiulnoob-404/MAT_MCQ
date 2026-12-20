@@ -622,9 +622,37 @@ C
 
 ## explanation
 
-$\overrightarrow{∇}.\overrightarrow{r}=\left(\frac{d}{dx}\widehat {i}+\frac{d}{dy}\widehat {j}+\frac{d}{dz}\widehat {k}\right).\left({x}^{2}\widehat {i}+{y}^{2}\widehat {j}+{z}^{2}\widehat {k}\ \right)=2x+2y+2z$
-$∴$ $(1,\ 1,\ 1)$ বিন্দুতে $\overrightarrow{∇}.\overrightarrow{r}$ = 2 + 2 + 2 = 6
-[ইসহাক স্যার-২০২৬, পৃ-১১২; মেডিকেল মাস্টার প্রশ্নব্যাংক, পৃ-২৮]
+### গাণিতিক ব্যাখ্যা ও সমাধান ধাপসমূহ:
+
+১. **ডাইভারজেন্সের সংজ্ঞা:**
+ভেক্টর ক্যালকুলাসে nabla অপারেটর $\overrightarrow{\nabla}$ (ডেল) এবং একটি ভেক্টর ক্ষেত্র $\overrightarrow{r}$-এর ডট গুণফলকে ডাইভারজেন্স বলা হয়। ডেল অপারেটরটি হলো:
+$$\overrightarrow{\nabla} = \frac{\partial}{\partial x}\widehat{i} + \frac{\partial}{\partial y}\widehat{j} + \frac{\partial}{\partial z}\widehat{k}$$
+
+২. **ডট গুণফল নির্ণয়:**
+$$\overrightarrow{\nabla} \cdot \overrightarrow{r} = \left(\frac{\partial}{\partial x}\widehat{i} + \frac{\partial}{\partial y}\widehat{j} + \frac{\partial}{\partial z}\widehat{k}\right) \cdot (x^2\widehat{i} + y^2\widehat{j} + z^2\widehat{k})$$
+ডট গুণফলের নিয়ম অনুযায়ী সমজাতীয় একক ভেক্টরের গুণফল ১ হয় ($\widehat{i} \cdot \widehat{i} = 1$, ইত্যাদি), তাই আমরা পাই:
+$$\overrightarrow{\nabla} \cdot \overrightarrow{r} = \frac{\partial}{\partial x}(x^2) + \frac{\partial}{\partial y}(y^2) + \frac{\partial}{\partial z}(z^2)$$
+
+৩. **আংশিক ব্যবকলন (Partial Differentiation):**
+প্রতিটি পদের সাপেক্ষে অন্তরীকরণ করি:
+- $x$ এর সাপেক্ষে $x^2$-এর অন্তরীকরণ = <mark>$2x$</mark>
+- $y$ এর সাপেক্ষে $y^2$-এর অন্তরীকরণ = <mark>$2y$</mark>
+- $z$ এর সাপেক্ষে $z^2$-এর অন্তরীকরণ = <mark>$2z$</mark>
+
+সুতরাং, ডাইভারজেন্সের রাশিমালা হলো:
+$$\overrightarrow{\nabla} \cdot \overrightarrow{r} = 2x + 2y + 2z$$
+
+৪. **নির্দিষ্ট বিন্দুতে মান নির্ণয়:**
+এখন $(1, 1, 1)$ বিন্দুতে অর্থাৎ $x = 1, y = 1, z = 1$ বসিয়ে পাই:
+$$\overrightarrow{\nabla} \cdot \overrightarrow{r} \Big|_{(1,1,1)} = 2(1) + 2(1) + 2(1)$$
+2 + 2 + 2 = <mark>6</mark>
+
+অতএব, নির্ণেয় মান হলো <mark>6</mark>।
+
+---
+
+**মনে রাখার কৌশল:** 
+ডাইভারজেন্স ($\overrightarrow{\nabla} \cdot$) বের করার সময় মনে রাখবেন **"Partial Power Product"** — অর্থাৎ আংশিক অন্তরীকরণের সময় চলকের পাওয়ার বা ঘাত সামনে চলে আসে এবং চলক থেকে ১ বিয়োগ হয়। যেমন: $\frac{\partial}{\partial x}(x^n) = nx^{n-1}$। এরপর নির্দিষ্ট স্থানাঙ্কগুলো বসিয়ে দিলেই কাঙ্ক্ষিত মান পাওয়া যায়।
 
 ## status
 
