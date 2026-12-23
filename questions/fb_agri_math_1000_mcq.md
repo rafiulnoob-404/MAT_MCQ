@@ -745,6 +745,8 @@ $\vec{AB}=\hat{i}+2\hat{j}+2\hat{k}, AB=\sqrt{1+4+4}=3$ একক
 
 ## status
 
+correct
+
 ## category
 
 ### Q 31
