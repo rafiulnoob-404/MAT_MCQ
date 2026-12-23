@@ -594,6 +594,8 @@ $\vec{a}$ বরাবর $\vec{b}$ এর অভিক্ষেপ = $\frac{\ve
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 26
