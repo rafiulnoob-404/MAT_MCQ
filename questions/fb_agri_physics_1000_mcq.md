@@ -814,6 +814,8 @@ $AB\cos\theta = AB\sin\theta \implies \tan\theta = 1 \implies \theta = 45^\circ$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 35
