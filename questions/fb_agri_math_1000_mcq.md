@@ -2665,6 +2665,8 @@ $-7<2x-3<7 \Rightarrow -4<2x<10 \Rightarrow -2<x<5$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 524
