@@ -3030,6 +3030,8 @@ $\eta = 1 - T_2/T_1 = 1 - 330/440 = 0.25 = 25\%$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 127
