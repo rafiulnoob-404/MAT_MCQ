@@ -692,7 +692,34 @@ D
 
 ## explanation
 
-Negative Agreement এর ক্ষেত্রে - Subject + auxiliary verb (not) + Ext, and + subject + auxiliary verb (not) + either অথবা neither/nor + auxiliary verb + subject বসে।
+# English Grammar: Negative Agreement and Correlative Structures
+**সঠিক উত্তর: D. his brother doesn't either**
+
+এই প্রশ্নটিতে **negative agreement** বা অস্বীকৃতিমূলক সামঞ্জস্য (agreement in the negative) এর নিয়ম পরীক্ষা করা হয়েছে। যখন কোনো পূর্ববর্তী বাক্যে একটি না-বোধক (negative) বা অস্বীকৃতিমূলক বক্তব্য থাকে এবং একই রকম মনোভাব বা সত্য অন্য কোনো ব্যক্তি বা বস্তুর ক্ষেত্রেও প্রযোজ্য হয়, তখন তা প্রকাশ করার জন্য নির্দিষ্ট কিছু গঠন ব্যবহার করতে হয়। 
+
+এখানে মূল বাক্যটি হলো: "Kamal <mark>does not enjoy</mark> reading science fictions" (কামাল সায়েন্স ফিকশন পড়তে পছন্দ করে না)। এটি একটি Present Indefinite Tense-এর <mark>negative sentence</mark>, যার সাহায্যকারী verb হলো *does* এবং মূল verb হলো *enjoy*। 
+
+এখন আমাদের বলতে হবে যে "তার ভাইও পছন্দ করে না"। এই অর্থ প্রকাশের জন্য সঠিক নিয়মটি হলো:
+1. **Subject + auxiliary verb (negative) + either** (যেমন: *his brother doesn't either*)
+2. **Neither + auxiliary verb + subject** (যেমন: *neither does his brother*)
+
+দত্ত সঠিক উত্তর D-তে **"his brother doesn't either"** গঠনটি ব্যবহার করা হয়েছে, যা সম্পূর্ণ সঠিক ও ব্যাকরণগতভাবে নির্ভুল। এখানে *doesn't* (does not) দিয়ে নেগেটিভ ভাব প্রকাশ করা হয়েছে এবং বাক্যের শেষে **either** ব্যবহার করে অপর ব্যক্তির ক্ষেত্রেও একই না-বোধক সত্য প্রযোজ্য তা বোঝানো হয়েছে।
+
+---
+
+### অন্যান্য অপশনগুলোর বিশ্লেষণ:
+
+- **A. his brother doesn't neither:** এই অপশনটি ভুল কারণ ইংরেজি ব্যাকরণে একই clause বা বাক্যাংশে **double negative** ব্যবহার করা যায় না। *doesn't* (not) এবং *neither* একসাথে বসলে ব্যাকরণগত ত্রুটি (redundancy) ঘটে। সঠিক করতে হলে *either* বসাতে হতো।
+- **B. nor his brother does:** এই অপশনটি ভুল কারণ 'nor' দিয়ে বাক্য শুরু করলে তারপরে inversion বা উলটো নিয়ম অনুসরণ করতে হয় (অর্থাৎ auxiliary verb প্রথমে আসে)। সঠিক গঠনটি হতো: *Nor does his brother*। এখানে বিষদভাবে *nor his brother does* লেখা হয়েছে যা গঠনগতভাবে বেঠিক।
+- **C. neither his brother does:** এই অপশনটি ভুল কারণ 'neither' দিয়ে শুরু হলে এরপরও auxiliary verb-কে Subject-এর আগে বসাতে হয় (inversion)। সঠিক গঠন হতো: *Neither does his brother*। কিন্তু এখানে *his brother does* লিখে সাধারণ বাক্যের মতো সাজানো হয়েছে, যা ভুল।
+
+---
+
+**মনে রাখার কৌশল:** 
+নেগেটিভ এগ্রিমেন্ট (Negative Agreement) মনে রাখার জন্য দুটি চমৎকার কাঠামো আছে:
+১. **End with Either:** <mark>Subject + Verb (negative) + ... + either</mark> 
+২. **Start with Neither:** <mark>Neither + Verb (affirmative) + Subject</mark> 
+*(সংক্ষেপে মনে রাখুন: **Either** বসে শেষে, আর **Neither** বসে প্রথমে—তখন verb চলে আসে সাবজেক্টের আগে!)*
 
 ## status
 
