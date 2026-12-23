@@ -2942,6 +2942,8 @@ $x+2y\le 10$, $x+y\le 6$, $x\le 4$, $x, y\ge 0$ শর্তাধীনে $z=2
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 534
