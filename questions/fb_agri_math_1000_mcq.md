@@ -1397,6 +1397,8 @@ $\frac{2+6+x}{3}=6 \Rightarrow x=10$; $\frac{7+1+y}{3}=4 \Rightarrow y=4$ $\ther
 
 ## status
 
+correct
+
 ## category
 
 ### Q 58
