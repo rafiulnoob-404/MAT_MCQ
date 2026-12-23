@@ -2378,6 +2378,8 @@ $\text{C}/5 = (\text{F}-32)/9$; $\text{C} = \text{F} = x$ হলে $9x = 5x - 1
 
 ## status
 
+correct
+
 ## category
 
 ### Q 100
