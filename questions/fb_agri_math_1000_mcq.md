@@ -1921,6 +1921,8 @@ $AB=5, AC=5, BC=10=AB+AC \therefore$ বিন্দু তিনটি সম�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 80
