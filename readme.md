@@ -64,6 +64,18 @@ Chemistry, Physics, General Knowledge, and English use `C`, `P`, `GK`, and `E`.
 Some older files do not have a part suffix; those remain available but are not
 included when a specific part is selected.
 
+Files collected from Facebook use an `fb_` prefix: **any** `.md` file whose
+name starts with `fb_` (for example `fb_biology_set_1.md` or
+`fb_2025_mcq.md`) is collected under the **Facebook** coaching option on the
+Questions tab — no other part of the name has to follow the pattern above —
+and it also appears in the Files tab like every other question file. A
+free-form `fb_` name carries no mode or subject, so it shows under *All
+coaching* and *Facebook* (with the mode/subject filters left on *All*). If a
+Facebook file does follow the structured layout, such as
+`FB_ON_B_01_P1.md` (also what **New question file** creates when Facebook is
+picked as the coaching), it additionally takes part in the mode, subject and
+part filters like a `U_`/`R_` file.
+
 ### Finding and practising files
 
 The **Files** tab lists every question file with its progress and can narrow a

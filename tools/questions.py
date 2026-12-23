@@ -9,6 +9,13 @@ from flask import Blueprint, jsonify, request
 # Also accept older subject files so existing question sets remain readable.
 FN = re.compile(r"(U|R)_(ON|OFF)_(B|C|P|GK|E)_(\d+)(?:_P([12]))?\.md", re.I)
 LEGACY_FN = re.compile(r"(U|R)_(ON|OFF)_(?:P|S)_(B|C|P|GK|E)_(\d+)\.md", re.I)
+# Facebook-sourced files: any fb_*.md file is collected under the "FB"
+# coaching/source option, whatever follows the prefix (e.g. fb_biology_1.md).
+# A Facebook file that follows the usual structured layout
+# (FB_ON_B_01_P1.md) also carries mode/subject/number/part like U_/R_ files;
+# free-form fb_ names simply have no mode or subject.
+FB_FN = re.compile(r"FB_(ON|OFF)_(B|C|P|GK|E)_(\d+)(?:_P([12]))?\.md", re.I)
+FB_FREE_FN = re.compile(r"fb_([^/\\]+)\.md", re.I)
 ST_CODE = {"correct": "c", "incorrect": "i", "skipped": "s", "": ""}
 # File-view ordering/filtering: status groups sort incorrect -> correct ->
 # skipped -> unattempted, keeping question-number order inside each group.
@@ -116,12 +123,25 @@ def parse_name(name):
         coaching, mode, subject, number = legacy.groups()
         return {"co": coaching.upper(), "mo": mode.upper(), "sb": subject.upper(),
                 "no": int(number), "part": 0}
+    facebook = FB_FN.fullmatch(name or "")
+    if facebook:
+        mode, subject, number, part = facebook.groups()
+        return {"co": "FB", "mo": mode.upper(), "sb": subject.upper(),
+                "no": int(number), "part": int(part) if part else 0}
+    free_facebook = FB_FREE_FN.fullmatch(name or "")
+    if free_facebook and free_facebook.group(1).strip().strip("."):
+        # Any other fb_*.md file (no path separators, something after fb_).
+        return {"co": "FB", "mo": "", "sb": "", "no": 0, "part": 0}
     return None
 
 
 def name_key(name):
     m = parse_name(name)
-    return (m["sb"], m["no"], m["part"])
+    if not m:
+        return ("", 0, 0, (name or "").lower())
+    # The filename is the tiebreaker so free-form fb_ files (no subject or
+    # number to sort by) keep a stable, alphabetical order.
+    return (m["sb"], m["no"], m["part"], (name or "").lower())
 
 
 def parse(text):
@@ -289,7 +309,7 @@ def create_blueprint(service, save_new=None, warm=None):
         name = body.get("name")
         text = body.get("text")
         if not isinstance(name, str) or not parse_name(name.strip()):
-            return jsonify(error="Invalid question filename. Use a name such as U_ON_B_01_P1.md."), 400
+            return jsonify(error="Invalid question filename. Use a name such as U_ON_B_01_P1.md or FB_ON_B_01_P1.md."), 400
         name = name.strip()
         if not isinstance(text, str) or not text.strip():
             return jsonify(error="Question text is empty. Start from the template."), 400
