@@ -692,6 +692,8 @@ $\vec{A}\cdot\vec{B} = 0 \implies 2a^2 - 2a - 4 = 0 \implies a^2 - a - 2 = 0 \im
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 30
