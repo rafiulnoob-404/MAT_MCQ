@@ -2,7 +2,7 @@ const $=s=>document.querySelector(s);
 const SUBJ={B:'Biology',P:'Physics',C:'Chemistry',GK:'General Knowledge',E:'English'};
 const CSUBJ={...SUBJ,general:'General'};
 const SL=SUBJ;
-const CO={U:'UNMESH',R:'RETINA'};
+const CO={U:'UNMESH',R:'RETINA',FB:'Facebook'};
 const MODE={ON:'Online',OFF:'Offline'};
 const P=Object.assign({theme:'light',ui:'neu',gl:'full',accent:'#16315f',font:'Nunito',size:16},JSON.parse(localStorage.ui||'{}'));
 let FONT_LIST=[];
@@ -42,9 +42,14 @@ const one=s=>(s||'').replace(/\s*\n\s*/g,' ').trim();
 
 // Keep the data-branch filename IDs, and show the available coaching/mode/subject/part labels.
 function fileLabel(name){
- const m=(name||'').match(/^(U|R)_(ON|OFF)_((?:B|C|P|GK|E))_(\d+)(?:_P([12]))?\.md$/i)
+ const m=(name||'').match(/^(U|R|FB)_(ON|OFF)_((?:B|C|P|GK|E))_(\d+)(?:_P([12]))?\.md$/i)
   ||(name||'').match(/^(U|R)_(ON|OFF)_(?:P|S)_((?:B|C|P|GK|E))_(\d+)\.md$/i);
- if(!m)return (name||'Question file').replace(/\.md$/i,'');
+ if(!m){
+  // Free-form Facebook files (fb_*.md) have no mode/subject in the name:
+  // show the rest of the filename as the title, e.g. "Facebook · biology 1".
+  const fb=(name||'').match(/^fb_([^/\\]+)\.md$/i);
+  if(fb){const stem=fb[1].replace(/[_-]+/g,' ').trim();return stem?`Facebook · ${stem}`:'Facebook file'}
+  return (name||'Question file').replace(/\.md$/i,'');}
  const [,co,mode,subject,number,part]=m;
  return [CO[co.toUpperCase()],MODE[mode.toUpperCase()],SUBJ[subject.toUpperCase()],`File ${number}`,part?`Part ${part}`:''].filter(Boolean).join(' · ');
 }
@@ -217,7 +222,7 @@ function seg(id,opts,curv,fn){
  $(id).innerHTML=opts.map(([k,v])=>`<button type="button" class="chip${curv===k?' on':''}" data-k="${k}" aria-pressed="${curv===k}">${v}</button>`).join('');
  $(id).querySelectorAll('.chip').forEach(b=>b.onclick=()=>fn(b.dataset.k))}
 function fUI(){
- seg('#f-co',[['all','All coaching'],['U','UNMESH'],['R','RETINA']],F.co,k=>{F.co=k;fUI();build()});
+ seg('#f-co',[['all','All coaching'],['U','UNMESH'],['R','RETINA'],['FB','Facebook']],F.co,k=>{F.co=k;fUI();build()});
  seg('#f-mo',[['all','All modes'],['ON','Online'],['OFF','Offline']],F.mo,k=>{F.mo=k;fUI();build()});
  $('#chips').innerHTML=Object.entries(SUBJ).map(([k,v])=>`<button type="button" class="chip${F.sb.has(k)?' on':''}" data-k="${k}" aria-pressed="${F.sb.has(k)}">${v}</button>`).join('');
  $('#chips').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{F.sb.has(b.dataset.k)?F.sb.delete(b.dataset.k):F.sb.add(b.dataset.k);fUI();build()})}
