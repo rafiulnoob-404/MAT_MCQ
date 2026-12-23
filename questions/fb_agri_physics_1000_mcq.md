@@ -1684,6 +1684,8 @@ $t = x/u = 0.5/1 = 0.5\text{ s}$; $h = (1/2)gt^2 = (1/2) \times 9.8 \times 0.5^2
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 71
