@@ -4054,6 +4054,8 @@ $F = q_1q_2/(4\pi\varepsilon_0 r^2)$ থেকে $\varepsilon_0 = q_1q_2/(4\pi 
 
 ## status
 
+correct
+
 ## category
 
 ### Q 170
