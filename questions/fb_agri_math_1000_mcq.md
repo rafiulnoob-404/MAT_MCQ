@@ -3538,6 +3538,8 @@ $\omega^4=\omega$; প্রথম পদ $(1+\omega-\omega^2)^3=(-2\omega^2)^3=
 
 ## status
 
+correct
+
 ## category
 
 ### Q 559
