@@ -3627,6 +3627,8 @@ $x^3=a\ (a\neq0)$ ত্রিঘাত সমীকরণের তিনটি
 
 ## status
 
+correct
+
 ## category
 
 ### Q 561
