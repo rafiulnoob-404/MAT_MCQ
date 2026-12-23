@@ -932,6 +932,8 @@ $A \cdot B = 20 - 18 - 2 = 0 \Rightarrow AB\cos\theta = 0 \Rightarrow \theta = 9
 
 ## status
 
+correct
+
 ## category
 
 ### Q 40
@@ -3117,6 +3119,8 @@ $\eta = 1 - T_2/T_1 = 1 - 300/503 \approx 0.40 = 40\%$
 $\text{dQ} = \text{dU} + \text{dW} \Rightarrow \text{dW} = 800 - 500 = 300\text{ J}$
 
 ## status
+
+correct
 
 ## category
 
