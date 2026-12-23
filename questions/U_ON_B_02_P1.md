@@ -572,6 +572,8 @@ C
 
 ## status
 
+correct
+
 ## category
 
 ### Q 24
@@ -621,6 +623,8 @@ D
 [আজমল স্যার-২০২৬, পৃ-১৫৩; উন্মেষ মেডিট্রিক্স, পৃ-৭৬]
 
 ## status
+
+correct
 
 ## category
 
