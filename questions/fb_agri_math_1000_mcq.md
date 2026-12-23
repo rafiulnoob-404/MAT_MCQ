@@ -3068,7 +3068,11 @@ $|1+7i|=\sqrt{50}=5\sqrt{2}$, $|(2-i)^2|=|2-i|^2=5$ $\therefore$ মডুলা
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 539
 
