@@ -1028,6 +1028,8 @@ $140^\circ$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 206
@@ -1220,6 +1222,8 @@ $\therefore I_B = 1.5 - 1.47 = 0.03\ \mathrm{mA} = 30\ \mu\mathrm{A}$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 240
@@ -1345,6 +1349,8 @@ $36 \times 10^5\ \mathrm{J}$
 $1\ \mathrm{kWh} = 1000\ \mathrm{W} \times 3600\ \mathrm{s} = 3.6 \times 10^6\ \mathrm{J} = 36 \times 10^5\ \mathrm{J}$।
 
 ## status
+
+incorrect
 
 ## category
 
@@ -1478,6 +1484,8 @@ $\therefore \int_0^{\pi/2} 1\,dx = [x]_0^{\pi/2} = \pi/2$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 257
@@ -1581,6 +1589,8 @@ phrase
 phrase হলো শব্দগুচ্ছ যার subject ও finite verb নেই এবং পূর্ণ অর্থ দেয় না; clause-এ finite verb থাকে।
 
 ## status
+
+skipped
 
 ## category
 
