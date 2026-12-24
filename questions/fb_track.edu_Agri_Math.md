@@ -3395,26 +3395,6 @@ $|(x-3)+iy|=4 \Rightarrow (x-3)^2+y^2=16$, যা কেন্দ্র $(3,0)$ 
 
 ## category
 
-### Q 551
-
-$a, b$ বাস্তব এবং $a+ib=0$ হলে $a$ ও $b$ এর মান কত? (Note: OCR label)
-
-* N/A
-
-* N/A
-
-* N/A
-
-* N/A
-
-## answer
-
-## explanation
-
-## status
-
-## category
-
 ### Q 552
 
 $a, b$ বাস্তব এবং $a+ib=0$ হলে $a$ ও $b$ এর মান কত?
@@ -4058,26 +4038,6 @@ C
 ## explanation
 
 দ্য ময়ভারের উপপাদ্যে $= \cos\pi + i\sin\pi = -1$
-
-## status
-
-## category
-
-### Q 579
-
-$(1-\omega+\omega^2)^2+(1+\omega-\omega^2)^2+5\omega^3 = ?$ (Note: OCR label 517 actually 579)
-
-* N/A
-
-* N/A
-
-* N/A
-
-* N/A
-
-## answer
-
-## explanation
 
 ## status
 
