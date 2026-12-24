@@ -478,7 +478,11 @@ correct
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 113
 
@@ -1134,6 +1138,8 @@ $(GMT^2/4\pi^2)^{1/3} - R$
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 210
@@ -1497,6 +1503,8 @@ $y = x + 1/x$ $\therefore$ ঢাল, $dy/dx = 1 - 1/x^2$
 ঢাল শূন্য হলে, $1 - 1/x^2 = 0 \Rightarrow 1 = 1/x^2 \Rightarrow x^2 = 1$ $\therefore x = \pm 1$
 
 ## status
+
+correct
 
 ## category
 
