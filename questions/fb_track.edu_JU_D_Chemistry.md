@@ -20,6 +20,7 @@
 
 ## status
 
+## category
 
 ### Q 2
 
@@ -43,6 +44,7 @@
 
 ## status
 
+## category
 
 ### Q 3
 
@@ -66,6 +68,9 @@ GHS পিকটোগ্রামে 'মাথার খুলি ও আড�
 
 ## status
 
+correct
+
+## category
 
 ### Q 4
 
@@ -89,6 +94,7 @@ GHS পিকটোগ্রামে 'বৃত্তের উপর অগ্
 
 ## status
 
+## category
 
 ### Q 5
 
@@ -112,6 +118,7 @@ $\mathrm{CO_2}$ অগ্নিনির্বাপক
 
 ## status
 
+## category
 
 ### Q 6
 
@@ -135,6 +142,7 @@ GHS হলো জাতিসংঘ প্রবর্তিত রাসায�
 
 ## status
 
+## category
 
 ### Q 7
 
@@ -158,6 +166,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+## category
 
 ### Q 8
 
@@ -181,6 +190,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+## category
 
 ### Q 9
 
@@ -204,6 +214,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+## category
 
 ### Q 10
 
@@ -227,6 +238,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+## category
 
 ### Q 11
 
@@ -250,6 +262,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+## category
 
 ### Q 12
 
@@ -273,6 +286,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+## category
 
 ### Q 13
 
@@ -296,6 +310,7 @@ $1.0 \times 10^{7}\ \mathrm{ms^{-1}}$ হতে $2.5 \times 10^{7}\ \mathrm{ms^{
 
 ## status
 
+## category
 
 ### Q 14
 
@@ -319,6 +334,7 @@ $1.0 \times 10^{7}\ \mathrm{ms^{-1}}$ হতে $2.5 \times 10^{7}\ \mathrm{ms^{
 
 ## status
 
+## category
 
 ### Q 15
 
@@ -342,6 +358,7 @@ $\Delta x \cdot \Delta p \geq h/4\pi$
 
 ## status
 
+## category
 
 ### Q 16
 
@@ -365,6 +382,7 @@ Far-IR রশ্মির তরঙ্গদৈর্ঘ্য প্রায�
 
 ## status
 
+## category
 
 ### Q 17
 
@@ -388,6 +406,7 @@ $3 \times 10^{8} - 3 \times 10^{11}\ \mathrm{Hz}$
 
 ## status
 
+## category
 
 ### Q 18
 
@@ -411,6 +430,7 @@ $\mathrm{Fe^{2+}}$ আয়নযুক্ত দ্রবণে $\mathrm{NH_4O
 
 ## status
 
+## category
 
 ### Q 19
 
@@ -434,6 +454,7 @@ $2.9979 \times 10^{8}\ \mathrm{m}$
 
 ## status
 
+## category
 
 ### Q 20
 
@@ -457,6 +478,7 @@ $2.9979 \times 10^{8}\ \mathrm{m}$
 
 ## status
 
+## category
 
 ### Q 21
 
@@ -480,6 +502,7 @@ $2.9979 \times 10^{8}\ \mathrm{m}$
 
 ## status
 
+## category
 
 ### Q 22
 
@@ -503,6 +526,7 @@ $\mathrm{Na_2SO_4}$
 
 ## status
 
+## category
 
 ### Q 23
 
@@ -526,6 +550,7 @@ $\mathrm{HCl}$ থেকে আসা $\mathrm{Cl^-}$ আয়ন দ্রব�
 
 ## status
 
+## category
 
 ### Q 24
 
@@ -549,6 +574,7 @@ $< 0.0005$
 
 ## status
 
+## category
 
 ### Q 25
 
@@ -572,6 +598,7 @@ $\lambda = 486.1\ \mathrm{nm}$
 
 ## status
 
+## category
 
 ### Q 26
 
@@ -595,6 +622,7 @@ $\lambda = 486.1\ \mathrm{nm}$
 
 ## status
 
+## category
 
 ### Q 27
 
@@ -618,6 +646,7 @@ $\lambda = 486.1\ \mathrm{nm}$
 
 ## status
 
+## category
 
 ### Q 28
 
@@ -641,6 +670,7 @@ $1s \rightarrow 2s \rightarrow 2p \rightarrow 3s$
 
 ## status
 
+## category
 
 ### Q 29
 
@@ -664,6 +694,7 @@ $6.626 \times 10^{-34}\ \mathrm{J.s}$
 
 ## status
 
+## category
 
 ### Q 30
 
@@ -687,6 +718,7 @@ $6.626 \times 10^{-34}\ \mathrm{J.s}$
 
 ## status
 
+## category
 
 ### Q 31
 
@@ -710,6 +742,7 @@ $32.4^\circ\mathrm{C}$
 
 ## status
 
+## category
 
 ### Q 32
 
@@ -733,6 +766,7 @@ $7$
 
 ## status
 
+## category
 
 ### Q 33
 
@@ -756,6 +790,7 @@ $0.529 \times 10^{-8}$
 
 ## status
 
+## category
 
 ### Q 34
 
@@ -779,6 +814,7 @@ $780\ \mathrm{nm} - 1000\ \mu\mathrm{m}$
 
 ## status
 
+## category
 
 ### Q 35
 
@@ -802,6 +838,7 @@ $\mathrm{Ar}\ (Z = 18)$: $1s^2\,2s^2\,2p^6\,3s^2\,3p^6 = [\mathrm{Ne}]\,3s^2\,3p
 
 ## status
 
+## category
 
 ### Q 36
 
@@ -825,6 +862,7 @@ $\mathrm{Ar}\ (Z = 18)$: $1s^2\,2s^2\,2p^6\,3s^2\,3p^6 = [\mathrm{Ne}]\,3s^2\,3p
 
 ## status
 
+## category
 
 ### Q 37
 
@@ -848,6 +886,7 @@ $s, p, d, f$ অরবিটালের জন্য $l = 0, 1, 2, 3$; তা�
 
 ## status
 
+## category
 
 ### Q 38
 
@@ -871,6 +910,7 @@ $7$
 
 ## status
 
+## category
 
 ### Q 39
 
@@ -894,6 +934,7 @@ $4f$ এর জন্য $n = 4, l = 3$; তাই $n + l = 4 + 3 = 7$।
 
 ## status
 
+## category
 
 ### Q 40
 
@@ -917,6 +958,7 @@ $4p$ অরবিটালে প্রধান কোয়ান্টাম 
 
 ## status
 
+## category
 
 ### Q 41
 
@@ -940,6 +982,7 @@ $\mathrm{AgCl \rightleftharpoons Ag^+ + Cl^-}$; $K_{sp} = s^2 = (1.3 \times 10^{
 
 ## status
 
+## category
 
 ### Q 204
 
@@ -963,6 +1006,7 @@ $\mathrm{NO, CO, N_2O}$ ও $\mathrm{H_2O}$ নিরপেক্ষ অক্�
 
 ## status
 
+## category
 
 ### Q 205
 
@@ -986,6 +1030,7 @@ $\mathrm{NO, CO, N_2O}$ ও $\mathrm{H_2O}$ নিরপেক্ষ অক্�
 
 ## status
 
+## category
 
 ### Q 206
 
@@ -1009,6 +1054,7 @@ $20^\circ\mathrm{C}$ তাপমাত্রায় $\mathrm{F_2}$ এর ভ
 
 ## status
 
+## category
 
 ### Q 207
 
@@ -1032,6 +1078,7 @@ $20^\circ\mathrm{C}$ তাপমাত্রায় $\mathrm{F_2}$ এর ভ
 
 ## status
 
+## category
 
 ### Q 208
 
@@ -1055,6 +1102,7 @@ $\mathrm{BaO_2}$
 
 ## status
 
+## category
 
 ### Q 209
 
@@ -1078,6 +1126,7 @@ $\mathrm{AgI > AgBr > AgCl}$
 
 ## status
 
+## category
 
 ### Q 210
 
@@ -1101,6 +1150,7 @@ $\mathrm{Ce}$ ও $\mathrm{Sm}$ ল্যানথানাইড এবং $\ma
 
 ## status
 
+## category
 
 ### Q 211
 
@@ -1124,6 +1174,7 @@ $\mathrm{CH_4}$-এ $\mathrm{C}$ পরমাণু $sp^3$ সংকরিত �
 
 ## status
 
+## category
 
 ### Q 212
 
@@ -1147,6 +1198,7 @@ $\mathrm{AlCl_3}$
 
 ## status
 
+## category
 
 ### Q 213
 
@@ -1170,6 +1222,7 @@ $\mathrm{Ce}\ (58)$
 
 ## status
 
+## category
 
 ### Q 214
 
@@ -1193,6 +1246,7 @@ $\mathrm{H}$ ও হ্যালোজেনের তড়িৎ ঋণাত�
 
 ## status
 
+## category
 
 ### Q 215
 
@@ -1216,6 +1270,7 @@ $\mathrm{LiCl > NaCl > RbCl}$
 
 ## status
 
+## category
 
 ### Q 216
 
@@ -1239,6 +1294,7 @@ $\mathrm{LiCl > NaCl > RbCl}$
 
 ## status
 
+## category
 
 ### Q 217
 
@@ -1262,6 +1318,7 @@ $[\mathrm{H^+}] = \sqrt{K_a \times C} = \sqrt{1.8 \times 10^{-5} \times 0.1} = 1
 
 ## status
 
+## category
 
 ### Q 218
 
@@ -1285,6 +1342,7 @@ $K_b$-এর মান যত বেশি ($\mathrm{p}K_b$ যত কম) ক�
 
 ## status
 
+## category
 
 ### Q 219
 
@@ -1308,6 +1366,7 @@ $25^\circ\mathrm{C}$ বা $298\ \mathrm{K}$ তাপমাত্রায় 
 
 ## status
 
+## category
 
 ### Q 220
 
@@ -1331,6 +1390,7 @@ $25^\circ\mathrm{C}$ বা $298\ \mathrm{K}$ তাপমাত্রায় 
 
 ## status
 
+## category
 
 ### Q 221
 
@@ -1354,6 +1414,7 @@ $25^\circ\mathrm{C}$-এ $K_w = 1.0 \times 10^{-14}$। তাপমাত্র
 
 ## status
 
+## category
 
 ### Q 222
 
@@ -1377,6 +1438,7 @@ $\mathrm{pH} = -\log(3.7 \times 10^{-9}) \approx 8.43$; $\mathrm{pH} > 7$ হও
 
 ## status
 
+## category
 
 ### Q 223
 
@@ -1400,6 +1462,7 @@ $\mathrm{NH_3}$
 
 ## status
 
+## category
 
 ### Q 224
 
@@ -1423,6 +1486,7 @@ $\mathrm{HI > HBr > HCl}$
 
 ## status
 
+## category
 
 ### Q 225
 
@@ -1446,6 +1510,7 @@ $\mathrm{NH_3}$
 
 ## status
 
+## category
 
 ### Q 226
 
@@ -1469,6 +1534,7 @@ $\mathrm{NH_3}$
 
 ## status
 
+## category
 
 ### Q 227
 
@@ -1492,6 +1558,7 @@ $\Delta n$ হলো গ্যাসীয় উৎপাদ ও বিক্�
 
 ## status
 
+## category
 
 ### Q 228
 
@@ -1515,6 +1582,7 @@ $\mathrm{NH_4^+}$
 
 ## status
 
+## category
 
 ### Q 229
 
@@ -1538,6 +1606,7 @@ $\mathrm{NH_4^+}$
 
 ## status
 
+## category
 
 ### Q 230
 
@@ -1561,6 +1630,7 @@ $\mathrm{KClO_3}$-এর তাপীয় বিয়োজনে $\mathrm{Mn
 
 ## status
 
+## category
 
 ### Q 231
 
@@ -1584,6 +1654,7 @@ $K_c = [\mathrm{HI}]^2/([\mathrm{H_2}][\mathrm{I_2}]) = (1.6)^2/(0.2 \times 0.2)
 
 ## status
 
+## category
 
 ### Q 232
 
@@ -1607,6 +1678,7 @@ $K_c = [\mathrm{HI}]^2/([\mathrm{H_2}][\mathrm{I_2}]) = (1.6)^2/(0.2 \times 0.2)
 
 ## status
 
+## category
 
 ### Q 233
 
@@ -1630,6 +1702,7 @@ $\mathrm{HCl + H_2O \rightarrow H_3O^+ + Cl^-}$; $\mathrm{HCl}$ প্রোট�
 
 ## status
 
+## category
 
 ### Q 234
 
@@ -1653,6 +1726,7 @@ $\mathrm{NO_3^-}$ আয়ন $\mathrm{H^+}$ গ্রহণ করে $\mathrm
 
 ## status
 
+## category
 
 ### Q 235
 
@@ -1676,6 +1750,7 @@ $\mathrm{pH} < 7$
 
 ## status
 
+## category
 
 ### Q 236
 
@@ -1699,6 +1774,7 @@ $Q_p = \Delta E + P\Delta V$
 
 ## status
 
+## category
 
 ### Q 237
 
@@ -1722,6 +1798,7 @@ $\alpha = 0.185$, $P = 1\ \mathrm{atm}$; $K_p = 4\alpha^2 P/(1 - \alpha^2) = 4 \
 
 ## status
 
+## category
 
 ### Q 238
 
@@ -1745,6 +1822,7 @@ $\mathrm{pOH} = -\log(3.4 \times 10^{-5}) = 4.47$; $\mathrm{pH} = 14 - 4.47 = 9.
 
 ## status
 
+## category
 
 ### Q 239
 
@@ -1768,6 +1846,7 @@ $[\mathrm{H^+}] = 10^{-\mathrm{pH}}$, তাই pH যত বেশি $[\mathrm
 
 ## status
 
+## category
 
 ### Q 240
 
@@ -1791,6 +1870,7 @@ $\Delta H = \Delta E + \Delta nRT$
 
 ## status
 
+## category
 
 ### Q 241
 
@@ -1814,6 +1894,7 @@ $K_p = (P_{\mathrm{NO_2}})^2/P_{\mathrm{N_2O_4}} = (0.31)^2/0.69 = 0.0961/0.69 =
 
 ## status
 
+## category
 
 ### Q 242
 
@@ -1837,6 +1918,7 @@ $[\mathrm{H_3O^+}] = 10^{-\mathrm{pH}} = 10^{-3.6} = 2.51 \times 10^{-4}\ \mathr
 
 ## status
 
+## category
 
 ### Q 243
 
@@ -1860,6 +1942,7 @@ $[\mathrm{H_3O^+}] = 10^{-\mathrm{pH}} = 10^{-3.6} = 2.51 \times 10^{-4}\ \mathr
 
 ## status
 
+## category
 
 ### Q 244
 
@@ -1883,6 +1966,7 @@ $K_c = [\mathrm{SO_3}]^2/([\mathrm{SO_2}]^2[\mathrm{O_2}]) = (0.33)^2/((0.27)^2 
 
 ## status
 
+## category
 
 ### Q 245
 
@@ -1906,6 +1990,7 @@ $\mathrm{N_2 + 3H_2 \rightleftharpoons 2NH_3}$ তাপোৎপাদী $(\De
 
 ## status
 
+## category
 
 ### Q 246
 
@@ -1929,6 +2014,7 @@ $\mathrm{mol\,L^{-1}\,s^{-1}}$
 
 ## status
 
+## category
 
 ### Q 247
 
@@ -1952,6 +2038,7 @@ $\mathrm{HCl}$ তীব্র এসিড, সম্পূর্ণ বিয�
 
 ## status
 
+## category
 
 ### Q 248
 
@@ -1975,6 +2062,7 @@ $\mathrm{HCl}$ তীব্র এসিড, সম্পূর্ণ বিয�
 
 ## status
 
+## category
 
 ### Q 249
 
@@ -1998,6 +2086,7 @@ $\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}$ তাপোৎপাদী $(\D
 
 ## status
 
+## category
 
 ### Q 250
 
@@ -2021,6 +2110,7 @@ $\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}$ তাপোৎপাদী $(\D
 
 ## status
 
+## category
 
 ### Q 361
 
@@ -2044,6 +2134,7 @@ $\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}$ তাপোৎপাদী $(\D
 
 ## status
 
+## category
 
 ### Q 362
 
@@ -2067,6 +2158,7 @@ $\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}$ তাপোৎপাদী $(\D
 
 ## status
 
+## category
 
 ### Q 363
 
@@ -2090,6 +2182,7 @@ $\mathrm{CO_2, CH_4, N_2O, CFC}$ ও জলীয় বাষ্প অবল�
 
 ## status
 
+## category
 
 ### Q 364
 
@@ -2113,6 +2206,7 @@ $n = PV/RT = (98.66 \times 10^{3} \times 0.0011) \div (8.314 \times 300) \approx
 
 ## status
 
+## category
 
 ### Q 365
 
@@ -2136,6 +2230,7 @@ $546\ \mathrm{mL}$
 
 ## status
 
+## category
 
 ### Q 366
 
@@ -2159,6 +2254,7 @@ LPG প্রধানত প্রোপেন ও বিউটেনের ম
 
 ## status
 
+## category
 
 ### Q 367
 
@@ -2182,6 +2278,7 @@ $\mathrm{Ca}$ ও $\mathrm{Mg}$ এর বাইকার্বনেট অস�
 
 ## status
 
+## category
 
 ### Q 368
 
@@ -2205,6 +2302,7 @@ $0.93$
 
 ## status
 
+## category
 
 ### Q 377
 
@@ -2228,6 +2326,7 @@ $\mathrm{Ar}$
 
 ## status
 
+## category
 
 ### Q 378
 
@@ -2251,6 +2350,7 @@ $0\ \mathrm{K}$
 
 ## status
 
+## category
 
 ### Q 379
 
@@ -2274,6 +2374,7 @@ $1\ \mathrm{atm} = 760\ \mathrm{mm\ Hg} = 76\ \mathrm{cm\ Hg} = 101.325\ \mathrm
 
 ## status
 
+## category
 
 ### Q 380
 
@@ -2297,6 +2398,7 @@ $1\ \mathrm{atm} = 760\ \mathrm{mm\ Hg} = 76\ \mathrm{cm\ Hg} = 101.325\ \mathrm
 
 ## status
 
+## category
 
 ### Q 381
 
@@ -2320,6 +2422,7 @@ $\mathrm{CO_2}$ পানিতে দ্রবীভূত হয়ে কা�
 
 ## status
 
+## category
 
 ### Q 382
 
@@ -2343,6 +2446,7 @@ $5.6$
 
 ## status
 
+## category
 
 ### Q 383
 
@@ -2366,6 +2470,7 @@ $PV = (1/3)mNc^2$
 
 ## status
 
+## category
 
 ### Q 384
 
@@ -2389,6 +2494,7 @@ $P \propto T$ ($V, n$ স্থির)
 
 ## status
 
+## category
 
 ### Q 385
 
@@ -2412,6 +2518,7 @@ SATP ($298.15\ \mathrm{K}$ ও $1\ \mathrm{bar}$) এ এক মোল আদর
 
 ## status
 
+## category
 
 ### Q 386
 
@@ -2435,6 +2542,7 @@ $>10$
 
 ## status
 
+## category
 
 ### Q 387
 
@@ -2458,6 +2566,7 @@ $0^\circ\mathrm{C}, 2\ \mathrm{atm}$
 
 ## status
 
+## category
 
 ### Q 388
 
@@ -2481,6 +2590,7 @@ $\mathrm{F_2ClC{-}CClF_2}$
 
 ## status
 
+## category
 
 ### Q 389
 
@@ -2504,6 +2614,7 @@ WHO এর মতে নদী, হ্রদ ও পুকুরের পান
 
 ## status
 
+## category
 
 ### Q 390
 
@@ -2527,6 +2638,7 @@ WHO এর মতে নদী, হ্রদ ও পুকুরের পান
 
 ## status
 
+## category
 
 ### Q 391
 
@@ -2550,6 +2662,7 @@ WHO এর মতে নদী, হ্রদ ও পুকুরের পান
 
 ## status
 
+## category
 
 ### Q 392
 
@@ -2573,6 +2686,7 @@ WHO এর মতে নদী, হ্রদ ও পুকুরের পান
 
 ## status
 
+## category
 
 ### Q 393
 
@@ -2596,6 +2710,7 @@ WHO এর মতে নদী, হ্রদ ও পুকুরের পান
 
 ## status
 
+## category
 
 ### Q 394
 
@@ -2619,6 +2734,7 @@ $\mathrm{SO_2}$
 
 ## status
 
+## category
 
 ### Q 395
 
@@ -2642,6 +2758,7 @@ $\mathrm{SO_2}$
 
 ## status
 
+## category
 
 ### Q 396
 
@@ -2665,6 +2782,7 @@ $\mathrm{SO_2}$
 
 ## status
 
+## category
 
 ### Q 397
 
@@ -2688,6 +2806,7 @@ COD (রাসায়নিক অক্সিজেন চাহিদা) �
 
 ## status
 
+## category
 
 ### Q 398
 
@@ -2711,6 +2830,7 @@ $\mathrm{SO_2}$ বৃষ্টির পানির সাথে বিক্�
 
 ## status
 
+## category
 
 ### Q 399
 
@@ -2734,6 +2854,7 @@ BOD (Biochemical Oxygen Demand) হলো পানির জৈব পদার
 
 ## status
 
+## category
 
 ### Q 400
 
@@ -2757,6 +2878,7 @@ BOD (Biochemical Oxygen Demand) হলো পানির জৈব পদার
 
 ## status
 
+## category
 
 ### Q 401
 
@@ -2780,6 +2902,7 @@ BOD (Biochemical Oxygen Demand) হলো পানির জৈব পদার
 
 ## status
 
+## category
 
 ### Q 402
 
@@ -2803,6 +2926,7 @@ n-বিউটেন $(\mathrm{CH_3{-}CH_2{-}CH_2{-}CH_3})$ ও iso-বিউট
 
 ## status
 
+## category
 
 ### Q 403
 
@@ -2826,6 +2950,7 @@ $\mathrm{Mg}$
 
 ## status
 
+## category
 
 ### Q 404
 
@@ -2849,6 +2974,7 @@ $\mathrm{C_nH_{2n+1}COOH}$ কোন ধরনের যৌগ?
 
 ## status
 
+## category
 
 ### Q 405
 
@@ -2872,6 +2998,7 @@ d-ল্যাকটিক এসিড এবং l-ল্যাকটিক এ
 
 ## status
 
+## category
 
 ### Q 490
 
@@ -2895,6 +3022,7 @@ d-ল্যাকটিক এসিড এবং l-ল্যাকটিক এ
 
 ## status
 
+## category
 
 ### Q 491
 
@@ -2918,6 +3046,7 @@ $\mathrm{(CH_3)_3C^+}$
 
 ## status
 
+## category
 
 ### Q 492
 
@@ -2941,6 +3070,7 @@ $\mathrm{(CH_3)_3C^+}$
 
 ## status
 
+## category
 
 ### Q 493
 
@@ -2964,6 +3094,7 @@ $\alpha$- অ্যামাইনো এসিড
 
 ## status
 
+## category
 
 ### Q 494
 
@@ -2987,6 +3118,7 @@ $(4n + 2)$
 
 ## status
 
+## category
 
 ### Q 495
 
@@ -3010,6 +3142,7 @@ $(4n + 2)$
 
 ## status
 
+## category
 
 ### Q 496
 
@@ -3033,6 +3166,7 @@ $\mathrm{C_2H_6O}$ সংকেতের ইথানল (অ্যালকো�
 
 ## status
 
+## category
 
 ### Q 497
 
@@ -3056,6 +3190,7 @@ $\mathrm{CH_2{=}CHCl}$
 
 ## status
 
+## category
 
 ### Q 498
 
@@ -3079,6 +3214,7 @@ $\mathrm{CH_2{=}CHCl}$
 
 ## status
 
+## category
 
 ### Q 499
 
@@ -3102,6 +3238,7 @@ $\mathrm{CCl_3{-}NO_2}$
 
 ## status
 
+## category
 
 ### Q 500
 
@@ -3125,6 +3262,7 @@ $\mathrm{CCl_3{-}NO_2}$
 
 ## status
 
+## category
 
 ### Q 501
 
@@ -3148,6 +3286,7 @@ $4$-$7$ বায়ুচাপ ও $125^\circ\mathrm{C}$ তাপমাত্
 
 ## status
 
+## category
 
 ### Q 502
 
@@ -3171,6 +3310,7 @@ $4$-$7$ বায়ুচাপ ও $125^\circ\mathrm{C}$ তাপমাত্
 
 ## status
 
+## category
 
 ### Q 503
 
@@ -3194,6 +3334,7 @@ $4$-$7$ বায়ুচাপ ও $125^\circ\mathrm{C}$ তাপমাত্
 
 ## status
 
+## category
 
 ### Q 504
 
@@ -3216,4 +3357,6 @@ $4$-$7$ বায়ুচাপ ও $125^\circ\mathrm{C}$ তাপমাত্
 অনার্দ্র $\mathrm{AlCl_3}$ এর উপস্থিতিতে ফিনাইল এস্টার উত্তপ্ত করলে অ্যাসাইল মূলক বলয়ে স্থানান্তরিত হয়ে o- ও p-হাইড্রক্সিকিটোন দেয়; একে ফ্রিস পুনর্বিন্যাস বলে।
 
 ## status
+
+## category
 
