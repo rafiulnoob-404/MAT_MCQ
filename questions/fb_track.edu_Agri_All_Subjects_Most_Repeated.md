@@ -734,6 +734,8 @@ $1\ \mathrm{kg}$ দ্রাবকের মধ্যে যত মোল দ�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 150
