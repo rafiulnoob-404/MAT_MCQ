@@ -819,6 +819,8 @@ B
 
 ## status
 
+correct
+
 ## category
 
 ### Q 34
@@ -3848,6 +3850,8 @@ A
 ## explanation
 
 ## status
+
+correct
 
 ## category
 
