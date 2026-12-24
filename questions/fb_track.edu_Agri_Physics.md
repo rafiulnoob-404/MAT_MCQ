@@ -2021,7 +2021,11 @@ $\text{B} \times \text{A} = -(\text{A} \times \text{B})$, তাই $\text{D} = 
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 83
 
