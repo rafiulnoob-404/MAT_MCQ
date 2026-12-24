@@ -20,6 +20,7 @@
 
 ## status
 
+## category
 
 ### Q 2
 
@@ -56,6 +57,7 @@
 
 ## status
 
+## category
 
 ### Q 3
 
@@ -79,6 +81,7 @@
 
 ## status
 
+## category
 
 ### Q 4
 
@@ -107,6 +110,7 @@ AUG
 
 ## status
 
+## category
 
 ### Q 5
 
@@ -130,6 +134,7 @@ AUG
 
 ## status
 
+## category
 
 ### Q 17
 
@@ -153,6 +158,7 @@ AUG
 
 ## status
 
+## category
 
 ### Q 18
 
@@ -176,6 +182,7 @@ RNA এবং প্রোটিন
 
 ## status
 
+## category
 
 ### Q 19
 
@@ -205,6 +212,7 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+## category
 
 ### Q 20
 
@@ -236,6 +244,7 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+## category
 
 ### Q 21
 
@@ -264,6 +273,7 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+## category
 
 ### Q 22
 
@@ -287,6 +297,7 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+## category
 
 ### Q 65
 
@@ -320,6 +331,7 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+## category
 
 ### Q 66
 
@@ -353,6 +365,7 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+## category
 
 ### Q 67
 
@@ -381,6 +394,7 @@ AB
 
 ## status
 
+## category
 
 ### Q 68
 
@@ -404,6 +418,7 @@ AB
 
 ## status
 
+## category
 
 ### Q 69
 
@@ -433,6 +448,7 @@ AB
 
 ## status
 
+## category
 
 ### Q 112
 
@@ -456,6 +472,7 @@ AB
 
 ## status
 
+## category
 
 ### Q 113
 
@@ -481,6 +498,7 @@ $\therefore W = SMV/1000 = (0.1 \times 40 \times 500)/1000 = (0.1 \times 40)/2 =
 
 ## status
 
+## category
 
 ### Q 114
 
@@ -504,6 +522,7 @@ $\mathrm{NH_4^+}$
 
 ## status
 
+## category
 
 ### Q 115
 
@@ -529,6 +548,7 @@ $\mathrm{K}(19) \rightarrow 1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,4s^1$
 
 ## status
 
+## category
 
 ### Q 116
 
@@ -552,6 +572,7 @@ $-57.34$ কিলোজুল
 
 ## status
 
+## category
 
 ### Q 117
 
@@ -575,6 +596,7 @@ $\mathrm{He}$
 
 ## status
 
+## category
 
 ### Q 118
 
@@ -604,6 +626,7 @@ H-বন্ধন আছে এমন যৌগগুলো হলো $\mathrm{N
 
 ## status
 
+## category
 
 ### Q 146
 
@@ -627,6 +650,7 @@ $\alpha$-H বিহীন অ্যালডিহাইড ঘন ক্ষা
 
 ## status
 
+## category
 
 ### Q 147
 
@@ -650,6 +674,7 @@ $\mathrm{SO_2}$
 
 ## status
 
+## category
 
 ### Q 148
 
@@ -677,6 +702,7 @@ $\therefore c_{rms}(\mathrm{H_2}) > c_{rms}(\mathrm{N_2}) > c_{rms}(\mathrm{CO_2
 
 ## status
 
+## category
 
 ### Q 149
 
@@ -700,6 +726,7 @@ $1\ \mathrm{kg}$ দ্রাবকের মধ্যে যত মোল দ�
 
 ## status
 
+## category
 
 ### Q 150
 
@@ -725,6 +752,7 @@ $\Rightarrow (10/151.85) \times 1 = (W_2/294) \times 6$ $\therefore W_2 = 3.23\ 
 
 ## status
 
+## category
 
 ### Q 151
 
@@ -755,6 +783,7 @@ $\mathrm{Cr}$
 
 ## status
 
+## category
 
 ### Q 152
 
@@ -778,6 +807,7 @@ $\mathrm{SnCl_2}$ (স্ট্যানাস ক্লোরাইড) এ $\m
 
 ## status
 
+## category
 
 ### Q 171
 
@@ -803,6 +833,7 @@ $c_{rms} \approx c_{avg} = (25+30+35)/3 = 30$
 
 ## status
 
+## category
 
 ### Q 172
 
@@ -828,6 +859,7 @@ $\therefore$ মহাকর্ষীয় বিভবের একক $= \mat
 
 ## status
 
+## category
 
 ### Q 173
 
@@ -851,6 +883,7 @@ $0$
 
 ## status
 
+## category
 
 ### Q 174
 
@@ -878,6 +911,7 @@ $\therefore$ মিলিত উচ্চতা $= 100 \times 2 - (1/2) \times 9
 
 ## status
 
+## category
 
 ### Q 175
 
@@ -903,6 +937,7 @@ $\Rightarrow \pi/2 = (2\pi/\lambda) \times$ পথ পার্থক্য $\th
 
 ## status
 
+## category
 
 ### Q 176
 
@@ -926,6 +961,7 @@ $\Rightarrow \pi/2 = (2\pi/\lambda) \times$ পথ পার্থক্য $\th
 
 ## status
 
+## category
 
 ### Q 177
 
@@ -949,6 +985,7 @@ $v = dx/dt = 9t^2 - 2t$; $a = dv/dt = 18t - 2 = 18 \times 2 - 2 = 34$ একক�
 
 ## status
 
+## category
 
 ### Q 205
 
@@ -977,6 +1014,7 @@ $140^\circ$
 
 ## status
 
+## category
 
 ### Q 206
 
@@ -1004,6 +1042,7 @@ $\therefore f_2/f_1 = \sqrt{T_2/T_1} \Rightarrow f_2/f_1 = \sqrt{4T_1/T_1} \Righ
 
 ## status
 
+## category
 
 ### Q 207
 
@@ -1033,6 +1072,7 @@ $\therefore f_2/f_1 = \sqrt{T_2/T_1} \Rightarrow f_2/f_1 = \sqrt{4T_1/T_1} \Righ
 
 ## status
 
+## category
 
 ### Q 208
 
@@ -1056,6 +1096,7 @@ $11.2\ \mathrm{km\,s^{-1}}$
 
 ## status
 
+## category
 
 ### Q 209
 
@@ -1083,6 +1124,7 @@ $(GMT^2/4\pi^2)^{1/3} - R$
 
 ## status
 
+## category
 
 ### Q 210
 
@@ -1108,6 +1150,7 @@ $(GMT^2/4\pi^2)^{1/3} - R$
 
 ## status
 
+## category
 
 ### Q 238
 
@@ -1131,6 +1174,7 @@ $E_p/E_s = N_p/N_s \Rightarrow 220/E_s = 100/200$ $\therefore E_s = 440\ \mathrm
 
 ## status
 
+## category
 
 ### Q 239
 
@@ -1160,6 +1204,7 @@ $\therefore I_B = 1.5 - 1.47 = 0.03\ \mathrm{mA} = 30\ \mu\mathrm{A}$
 
 ## status
 
+## category
 
 ### Q 240
 
@@ -1185,6 +1230,7 @@ $\therefore$ অবশিষ্ট অংশ $= 1/2^n = 1/2^2 = 1/4$
 
 ## status
 
+## category
 
 ### Q 241
 
@@ -1208,6 +1254,7 @@ $\Delta S = mL_v/T = (1 \times 2.26 \times 10^6)/373 \approx 6.05 \times 10^3\ \
 
 ## status
 
+## category
 
 ### Q 242
 
@@ -1231,6 +1278,7 @@ $\tau = 1.44\,T_{1/2} = 1.44 \times 4 = 5.77\ \mathrm{d}$
 
 ## status
 
+## category
 
 ### Q 243
 
@@ -1258,6 +1306,7 @@ $= 2 \times 10^{-6}\ \mathrm{Am^2}$
 
 ## status
 
+## category
 
 ### Q 244
 
@@ -1281,6 +1330,7 @@ $1\ \mathrm{kWh} = 1000\ \mathrm{W} \times 3600\ \mathrm{s} = 3.6 \times 10^6\ \
 
 ## status
 
+## category
 
 ### Q 245
 
@@ -1304,6 +1354,7 @@ $-20\ {}^\circ\mathrm{C}$
 
 ## status
 
+## category
 
 ### Q 253
 
@@ -1329,6 +1380,7 @@ $\therefore dy/dx = \sin\theta/(1 - \cos\theta) = (2\sin(\theta/2)\cos(\theta/2)
 
 ## status
 
+## category
 
 ### Q 254
 
@@ -1354,6 +1406,7 @@ $\therefore {}^{12}C_9 = {}^{12}C_3 = (12 \times 11 \times 10)/(3 \times 2 \time
 
 ## status
 
+## category
 
 ### Q 255
 
@@ -1381,6 +1434,7 @@ $\therefore$ রেঞ্জ বা বিস্তার $= \{-1, 1\}$
 
 ## status
 
+## category
 
 ### Q 256
 
@@ -1408,6 +1462,7 @@ $\therefore \int_0^{\pi/2} 1\,dx = [x]_0^{\pi/2} = \pi/2$
 
 ## status
 
+## category
 
 ### Q 257
 
@@ -1433,6 +1488,7 @@ $y = x + 1/x$ $\therefore$ ঢাল, $dy/dx = 1 - 1/x^2$
 
 ## status
 
+## category
 
 ### Q 258
 
@@ -1458,6 +1514,7 @@ $\therefore$ 12টি বাহু বিশিষ্ট সমতল ক্ষ�
 
 ## status
 
+## category
 
 ### Q 259
 
@@ -1483,6 +1540,7 @@ $= {}^{10}C_2 - 10 = 45 - 10 = 35$
 
 ## status
 
+## category
 
 ### Q 297
 
@@ -1506,6 +1564,7 @@ phrase হলো শব্দগুচ্ছ যার subject ও finite verb �
 
 ## status
 
+## category
 
 ### Q 298
 
@@ -1529,6 +1588,7 @@ lest (যাতে না) এর পরে subject + should + V1 বসে, আ
 
 ## status
 
+## category
 
 ### Q 299
 
@@ -1552,6 +1612,9 @@ be/get used to (অভ্যস্ত হওয়া)-এর to preposition, �
 
 ## status
 
+correct
+
+## category
 
 ### Q 300
 
@@ -1575,6 +1638,7 @@ wish দিয়ে অবাস্তব ইচ্ছা প্রকাশে
 
 ## status
 
+## category
 
 ### Q 301
 
@@ -1598,6 +1662,7 @@ look forward to-এর to preposition, তাই পরে gerund (verb + ing)�
 
 ## status
 
+## category
 
 ### Q 302
 
@@ -1621,6 +1686,7 @@ resemble-এর পরে কোনো preposition বসে না: resembles h
 
 ## status
 
+## category
 
 ### Q 303
 
@@ -1644,6 +1710,7 @@ Let us/Let's দিয়ে প্রস্তাব বোঝালে tag হ
 
 ## status
 
+## category
 
 ### Q 304
 
@@ -1667,6 +1734,7 @@ debarred from = কোনো কিছু থেকে বঞ্চিত/নি
 
 ## status
 
+## category
 
 ### Q 342
 
@@ -1690,6 +1758,7 @@ University-র সংক্ষিপ্ত/কথ্য রূপ varsity।
 
 ## status
 
+## category
 
 ### Q 343
 
@@ -1713,6 +1782,7 @@ lucid = স্পষ্ট, সহজবোধ্য; প্রদত্ত অ�
 
 ## status
 
+## category
 
 ### Q 344
 
@@ -1736,6 +1806,7 @@ verb + ing যখন noun-এর কাজ করে (এখানে enjoy-এ�
 
 ## status
 
+## category
 
 ### Q 345
 
@@ -1759,6 +1830,7 @@ fraction-এর পরের noun অনুযায়ী verb হয়; work 
 
 ## status
 
+## category
 
 ### Q 346
 
@@ -1782,6 +1854,7 @@ had done
 
 ## status
 
+## category
 
 ### Q 347
 
@@ -1805,6 +1878,7 @@ Would you mind-এর পরে gerund (verb + ing) বসে।
 
 ## status
 
+## category
 
 ### Q 348
 
@@ -1828,6 +1902,7 @@ The + comparative ..., the + comparative ... কাঠামো: The older ..., 
 
 ## status
 
+## category
 
 ### Q 349
 
@@ -1850,4 +1925,6 @@ How can this be done by you?
 modal-যুক্ত প্রশ্নের passive: Wh-word + modal + object + be + V3 + by + subject।
 
 ## status
+
+## category
 
