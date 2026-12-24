@@ -20,6 +20,7 @@
 
 ## status
 
+## category
 
 ### Q 2
 
@@ -43,6 +44,7 @@
 
 ## status
 
+## category
 
 ### Q 3
 
@@ -66,6 +68,7 @@
 
 ## status
 
+## category
 
 ### Q 4
 
@@ -89,6 +92,7 @@
 
 ## status
 
+## category
 
 ### Q 5
 
@@ -112,6 +116,7 @@
 
 ## status
 
+## category
 
 ### Q 6
 
@@ -135,6 +140,7 @@ B
 
 ## status
 
+## category
 
 ### Q 7
 
@@ -158,6 +164,7 @@ B
 
 ## status
 
+## category
 
 ### Q 8
 
@@ -181,6 +188,7 @@ B
 
 ## status
 
+## category
 
 ### Q 9
 
@@ -204,6 +212,7 @@ BMI 18.5–24.99 স্বাভাবিক; 25–29.99 অতিরিক্�
 
 ## status
 
+## category
 
 ### Q 10
 
@@ -227,6 +236,7 @@ $1:2:1$
 
 ## status
 
+## category
 
 ### Q 11
 
@@ -250,6 +260,7 @@ $1:2:1$
 
 ## status
 
+## category
 
 ### Q 12
 
@@ -273,6 +284,7 @@ $1:2:1$
 
 ## status
 
+## category
 
 ### Q 13
 
@@ -296,6 +308,7 @@ Ctenophora পর্বের প্রাণী (যেমন *Ctenoplana*) দ
 
 ## status
 
+## category
 
 ### Q 14
 
@@ -319,6 +332,7 @@ Ctenophora পর্বের প্রাণী (যেমন *Ctenoplana*) দ
 
 ## status
 
+## category
 
 ### Q 15
 
@@ -342,6 +356,7 @@ Ctenophora পর্বের প্রাণী (যেমন *Ctenoplana*) দ
 
 ## status
 
+## category
 
 ### Q 16
 
@@ -365,6 +380,7 @@ Ctenophora পর্বের প্রাণী (যেমন *Ctenoplana*) দ
 
 ## status
 
+## category
 
 ### Q 17
 
@@ -388,6 +404,7 @@ Ctenophora পর্বের প্রাণী (যেমন *Ctenoplana*) দ
 
 ## status
 
+## category
 
 ### Q 18
 
@@ -411,6 +428,7 @@ IgE মাস্ট কোষ ও বেসোফিলে যুক্ত হ�
 
 ## status
 
+## category
 
 ### Q 19
 
@@ -434,6 +452,7 @@ IgE মাস্ট কোষ ও বেসোফিলে যুক্ত হ�
 
 ## status
 
+## category
 
 ### Q 20
 
@@ -457,6 +476,7 @@ IgE মাস্ট কোষ ও বেসোফিলে যুক্ত হ�
 
 ## status
 
+## category
 
 ### Q 21
 
@@ -480,6 +500,7 @@ Orthoptera
 
 ## status
 
+## category
 
 ### Q 22
 
@@ -503,6 +524,7 @@ $\mathrm{Ca^{2+}}$
 
 ## status
 
+## category
 
 ### Q 23
 
@@ -526,6 +548,7 @@ $\mathrm{Ca^{2+}}$
 
 ## status
 
+## category
 
 ### Q 24
 
@@ -549,6 +572,7 @@ $\mathrm{Ca^{2+}}$
 
 ## status
 
+## category
 
 ### Q 25
 
@@ -572,6 +596,7 @@ $\mathrm{Ca^{2+}}$
 
 ## status
 
+## category
 
 ### Q 26
 
@@ -595,6 +620,7 @@ $\mathrm{Ca^{2+}}$
 
 ## status
 
+## category
 
 ### Q 27
 
@@ -618,6 +644,7 @@ $\mathrm{Ca^{2+}}$
 
 ## status
 
+## category
 
 ### Q 28
 
@@ -641,6 +668,7 @@ MMR একসাথে হাম (Measles), মাম্পস ও রুবে�
 
 ## status
 
+## category
 
 ### Q 29
 
@@ -664,6 +692,7 @@ MMR একসাথে হাম (Measles), মাম্পস ও রুবে�
 
 ## status
 
+## category
 
 ### Q 30
 
@@ -687,6 +716,7 @@ MMR একসাথে হাম (Measles), মাম্পস ও রুবে�
 
 ## status
 
+## category
 
 ### Q 31
 
@@ -710,6 +740,7 @@ MMR একসাথে হাম (Measles), মাম্পস ও রুবে�
 
 ## status
 
+## category
 
 ### Q 32
 
@@ -733,6 +764,9 @@ HCl জীবাণু ধ্বংস করে, পেপসিনোজেন
 
 ## status
 
+correct
+
+## category
 
 ### Q 33
 
@@ -756,6 +790,7 @@ HCl জীবাণু ধ্বংস করে, পেপসিনোজেন
 
 ## status
 
+## category
 
 ### Q 34
 
@@ -779,6 +814,7 @@ HCl জীবাণু ধ্বংস করে, পেপসিনোজেন
 
 ## status
 
+## category
 
 ### Q 35
 
@@ -802,6 +838,7 @@ HCl জীবাণু ধ্বংস করে, পেপসিনোজেন
 
 ## status
 
+## category
 
 ### Q 36
 
@@ -825,6 +862,7 @@ HCl জীবাণু ধ্বংস করে, পেপসিনোজেন
 
 ## status
 
+## category
 
 ### Q 37
 
@@ -848,6 +886,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 38
 
@@ -871,6 +910,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 39
 
@@ -894,6 +934,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 40
 
@@ -917,6 +958,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 41
 
@@ -940,6 +982,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 42
 
@@ -963,6 +1006,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 43
 
@@ -986,6 +1030,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 44
 
@@ -1009,6 +1054,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 45
 
@@ -1032,6 +1078,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 46
 
@@ -1055,6 +1102,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 47
 
@@ -1078,6 +1126,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 48
 
@@ -1101,6 +1150,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 49
 
@@ -1124,6 +1174,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 50
 
@@ -1147,6 +1198,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 51
 
@@ -1170,6 +1222,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 52
 
@@ -1193,6 +1246,7 @@ ZZ–ZW
 
 ## status
 
+## category
 
 ### Q 53
 
@@ -1216,6 +1270,7 @@ LH-এর প্রভাবে শুক্রাশয়ের লেডি�
 
 ## status
 
+## category
 
 ### Q 54
 
@@ -1239,6 +1294,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 55
 
@@ -1262,6 +1318,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 56
 
@@ -1285,6 +1342,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 57
 
@@ -1308,6 +1366,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 58
 
@@ -1331,6 +1390,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 59
 
@@ -1354,6 +1414,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 60
 
@@ -1377,6 +1438,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 61
 
@@ -1400,6 +1462,7 @@ Arthropoda পর্বে কয়টি শ্রেণি রয়েছে
 
 ## status
 
+## category
 
 ### Q 62
 
@@ -1423,6 +1486,7 @@ AB রক্তগ্রুপে $I^A$ ও $I^B$ দুটি অ্যাল�
 
 ## status
 
+## category
 
 ### Q 63
 
@@ -1446,6 +1510,7 @@ AB রক্তগ্রুপে $I^A$ ও $I^B$ দুটি অ্যাল�
 
 ## status
 
+## category
 
 ### Q 64
 
@@ -1469,6 +1534,7 @@ AB রক্তগ্রুপে $I^A$ ও $I^B$ দুটি অ্যাল�
 
 ## status
 
+## category
 
 ### Q 65
 
@@ -1492,6 +1558,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 66
 
@@ -1515,6 +1582,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 67
 
@@ -1538,6 +1606,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 68
 
@@ -1561,6 +1630,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 69
 
@@ -1584,6 +1654,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 70
 
@@ -1607,6 +1678,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 71
 
@@ -1630,6 +1702,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 72
 
@@ -1653,6 +1726,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 73
 
@@ -1676,6 +1750,7 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+## category
 
 ### Q 74
 
@@ -1699,6 +1774,7 @@ Sinoatrial node
 
 ## status
 
+## category
 
 ### Q 75
 
@@ -1722,6 +1798,7 @@ Sinoatrial node
 
 ## status
 
+## category
 
 ### Q 76
 
@@ -1745,6 +1822,7 @@ Pituitary gland
 
 ## status
 
+## category
 
 ### Q 77
 
@@ -1768,6 +1846,7 @@ Pituitary gland
 
 ## status
 
+## category
 
 ### Q 78
 
@@ -1791,6 +1870,9 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+correct
+
+## category
 
 ### Q 79
 
@@ -1814,6 +1896,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 80
 
@@ -1837,6 +1920,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 81
 
@@ -1860,6 +1944,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 82
 
@@ -1883,6 +1968,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 83
 
@@ -1906,6 +1992,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 84
 
@@ -1929,6 +2016,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 85
 
@@ -1952,6 +2040,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 86
 
@@ -1975,6 +2064,7 @@ Porifera-তে কোষীয়, Cnidaria-তে কোষ-টিস্যু
 
 ## status
 
+## category
 
 ### Q 87
 
@@ -1998,6 +2088,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 88
 
@@ -2021,6 +2112,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 89
 
@@ -2044,6 +2136,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 90
 
@@ -2067,6 +2160,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 91
 
@@ -2090,6 +2184,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 92
 
@@ -2113,6 +2208,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 93
 
@@ -2136,6 +2232,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 94
 
@@ -2159,6 +2256,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 95
 
@@ -2182,6 +2280,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 96
 
@@ -2205,6 +2304,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 97
 
@@ -2228,6 +2328,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 98
 
@@ -2251,6 +2352,7 @@ Fossil শব্দটি ল্যাটিন fossilis (মাটি খুঁ
 
 ## status
 
+## category
 
 ### Q 99
 
@@ -2274,6 +2376,7 @@ Fossil শব্দটি ল্যাটিন fossilis (মাটি খুঁ
 
 ## status
 
+## category
 
 ### Q 100
 
@@ -2297,6 +2400,7 @@ GH-এর অভাবে বামনত্ব এবং আধিক্যে 
 
 ## status
 
+## category
 
 ### Q 101
 
@@ -2320,6 +2424,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+## category
 
 ### Q 102
 
@@ -2343,6 +2448,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+## category
 
 ### Q 103
 
@@ -2366,6 +2472,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+## category
 
 ### Q 104
 
@@ -2389,6 +2496,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+## category
 
 ### Q 105
 
@@ -2412,6 +2520,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+## category
 
 ### Q 106
 
@@ -2435,6 +2544,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+## category
 
 ### Q 107
 
@@ -2457,4 +2567,6 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 অস্ট্রিয়ান ধর্মযাজক গ্রেগর জোহান মেন্ডেলকে জিনতত্ত্বের জনক বলা হয়।
 
 ## status
+
+## category
 
