@@ -2254,6 +2254,8 @@ $n$ বাড়ার সাথে $1-\frac{1}{n}$ ক্রমে $1$ এর দ�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 505
