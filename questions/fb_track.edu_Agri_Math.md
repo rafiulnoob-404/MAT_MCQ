@@ -116,6 +116,8 @@ $A^T$ এর মাত্রা $5 \times 4$, তাই $A^T+B$ এর মাত
 
 ## status
 
+correct
+
 ## category
 
 ### Q 6
