@@ -1277,6 +1277,8 @@ $\mathrm{LiCl > NaCl > RbCl}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 216
