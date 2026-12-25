@@ -675,6 +675,8 @@ $1s \rightarrow 2s \rightarrow 2p \rightarrow 3s$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 29
