@@ -411,6 +411,8 @@ $3 \times 10^{8} - 3 \times 10^{11}\ \mathrm{Hz}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 18
