@@ -1495,6 +1495,8 @@ $\therefore$ রেঞ্জ বা বিস্তার $= \{-1, 1\}$
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 256
