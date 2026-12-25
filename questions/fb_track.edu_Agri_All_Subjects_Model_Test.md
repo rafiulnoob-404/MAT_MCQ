@@ -1998,6 +1998,8 @@ $z^2 = \frac{1 - 2i + i^2}{2} = -i$ $\therefore z^6 = (-i)^3 = -i^3 = i$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 84
