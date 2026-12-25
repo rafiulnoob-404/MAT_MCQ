@@ -1280,6 +1280,8 @@ $B$ বরাবর $A$ এর অভিক্ষেপ $= A\cdot B/|B| = (2 + 6
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 54
