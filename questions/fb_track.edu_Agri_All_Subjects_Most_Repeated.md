@@ -1060,6 +1060,8 @@ $\therefore f_2/f_1 = \sqrt{T_2/T_1} \Rightarrow f_2/f_1 = \sqrt{4T_1/T_1} \Righ
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 207
