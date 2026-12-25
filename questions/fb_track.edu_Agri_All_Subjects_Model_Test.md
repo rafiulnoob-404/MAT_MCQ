@@ -20,6 +20,7 @@
 
 ## status
 
+## category
 
 ### Q 2
 
@@ -43,6 +44,7 @@
 
 ## status
 
+## category
 
 ### Q 3
 
@@ -66,6 +68,7 @@
 
 ## status
 
+## category
 
 ### Q 4
 
@@ -89,6 +92,7 @@
 
 ## status
 
+## category
 
 ### Q 5
 
@@ -112,6 +116,7 @@
 
 ## status
 
+## category
 
 ### Q 6
 
@@ -135,6 +140,7 @@ B
 
 ## status
 
+## category
 
 ### Q 7
 
@@ -158,6 +164,7 @@ ATP তৈরী হয় কোন ফটোফসফোরাইলেশন?
 
 ## status
 
+## category
 
 ### Q 8
 
@@ -181,6 +188,7 @@ ATP তৈরী হয় কোন ফটোফসফোরাইলেশন?
 
 ## status
 
+## category
 
 ### Q 9
 
@@ -204,6 +212,7 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+## category
 
 ### Q 10
 
@@ -227,6 +236,7 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+## category
 
 ### Q 11
 
@@ -250,6 +260,7 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+## category
 
 ### Q 12
 
@@ -273,6 +284,7 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+## category
 
 ### Q 13
 
@@ -296,6 +308,7 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+## category
 
 ### Q 14
 
@@ -319,6 +332,7 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+## category
 
 ### Q 15
 
@@ -342,6 +356,7 @@ PCR পদ্ধতির উদ্ভাবক কে?
 
 ## status
 
+## category
 
 ### Q 16
 
@@ -365,6 +380,7 @@ PCR পদ্ধতির উদ্ভাবক কে?
 
 ## status
 
+## category
 
 ### Q 17
 
@@ -388,6 +404,7 @@ PCR পদ্ধতির উদ্ভাবক কে?
 
 ## status
 
+## category
 
 ### Q 18
 
@@ -411,6 +428,7 @@ PCR পদ্ধতির উদ্ভাবক কে?
 
 ## status
 
+## category
 
 ### Q 19
 
@@ -434,6 +452,7 @@ Rh ফ্যাক্টর ৩ জোড়া অ্যান্টিজে�
 
 ## status
 
+## category
 
 ### Q 20
 
@@ -457,6 +476,7 @@ SAN 70–80, AVN 40–60, হিজ বান্ডল প্রায় 36 এ
 
 ## status
 
+## category
 
 ### Q 21
 
@@ -480,6 +500,7 @@ SAN 70–80, AVN 40–60, হিজ বান্ডল প্রায় 36 এ
 
 ## status
 
+## category
 
 ### Q 22
 
@@ -503,6 +524,7 @@ III, VII, IX ও X নম্বর করোটিক স্নায়ুত�
 
 ## status
 
+## category
 
 ### Q 23
 
@@ -526,6 +548,7 @@ III, VII, IX ও X নম্বর করোটিক স্নায়ুত�
 
 ## status
 
+## category
 
 ### Q 24
 
@@ -549,6 +572,7 @@ III, VII, IX ও X নম্বর করোটিক স্নায়ুত�
 
 ## status
 
+## category
 
 ### Q 25
 
@@ -572,6 +596,7 @@ III, VII, IX ও X নম্বর করোটিক স্নায়ুত�
 
 ## status
 
+## category
 
 ### Q 26
 
@@ -595,6 +620,7 @@ III, VII, IX ও X নম্বর করোটিক স্নায়ুত�
 
 ## status
 
+## category
 
 ### Q 27
 
@@ -618,6 +644,7 @@ LH-এর প্রভাবে শুক্রাশয়ের লেডি�
 
 ## status
 
+## category
 
 ### Q 28
 
@@ -641,6 +668,7 @@ AB গ্রুপের প্লাজমায় কোনো অ্যা�
 
 ## status
 
+## category
 
 ### Q 29
 
@@ -664,6 +692,7 @@ IgE মাস্ট কোষ ও বেসোফিলে যুক্ত হ�
 
 ## status
 
+## category
 
 ### Q 30
 
@@ -687,6 +716,7 @@ B-লিম্ফোসাইট সক্রিয় হয়ে প্লা
 
 ## status
 
+## category
 
 ### Q 31
 
@@ -710,6 +740,7 @@ $\mathrm{Mn^{2+}}$ $(3d^5)$ আয়নের জলীয় দ্রবণ �
 
 ## status
 
+## category
 
 ### Q 32
 
@@ -733,6 +764,7 @@ $\mathrm{Mn^{2+}}$ $(3d^5)$ আয়নের জলীয় দ্রবণ �
 
 ## status
 
+## category
 
 ### Q 33
 
@@ -756,6 +788,7 @@ $\mathrm{Mn^{2+}}$ $(3d^5)$ আয়নের জলীয় দ্রবণ �
 
 ## status
 
+## category
 
 ### Q 34
 
@@ -779,6 +812,7 @@ $\mathrm{Mn^{2+}}$ $(3d^5)$ আয়নের জলীয় দ্রবণ �
 
 ## status
 
+## category
 
 ### Q 35
 
@@ -802,6 +836,7 @@ $\mathrm{AlCl_3}$ এর $\mathrm{Al}$ এর অষ্টক অপূর্ণ
 
 ## status
 
+## category
 
 ### Q 36
 
@@ -825,6 +860,7 @@ $\mathrm{AlCl_3}$ এর $\mathrm{Al}$ এর অষ্টক অপূর্ণ
 
 ## status
 
+## category
 
 ### Q 37
 
@@ -848,6 +884,7 @@ $\mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O}$; $\m
 
 ## status
 
+## category
 
 ### Q 38
 
@@ -871,6 +908,7 @@ $K_c = [\mathrm{NH_3}]^2/([\mathrm{N_2}][\mathrm{H_2}]^3) = (\mathrm{mol\,L^{-1}
 
 ## status
 
+## category
 
 ### Q 39
 
@@ -894,6 +932,7 @@ $M = mRT/PV = (0.54 \times 0.0821 \times 300)/(1 \times 0.300) \approx 44.3\ \ma
 
 ## status
 
+## category
 
 ### Q 40
 
@@ -917,6 +956,7 @@ $\mathrm{Cs > Rb > K > Na > Li}$
 
 ## status
 
+## category
 
 ### Q 41
 
@@ -940,6 +980,7 @@ $\mathrm{Cs > Rb > K > Na > Li}$
 
 ## status
 
+## category
 
 ### Q 42
 
@@ -963,6 +1004,7 @@ $95 - 99\%$
 
 ## status
 
+## category
 
 ### Q 43
 
@@ -986,6 +1028,7 @@ $\mathrm{Cl}\% = (35.5/143.5) \times (0.475/0.186) \times 100 = 63.17\%$
 
 ## status
 
+## category
 
 ### Q 44
 
@@ -1009,6 +1052,7 @@ $25^\circ\mathrm{C}$ তাপমাত্রায় $K_w = [\mathrm{H^+}][\ma
 
 ## status
 
+## category
 
 ### Q 45
 
@@ -1032,6 +1076,7 @@ $S = (\% \times 10)/M = (1 \times 10)/40 = 0.25\ \mathrm{M}$।
 
 ## status
 
+## category
 
 ### Q 46
 
@@ -1055,6 +1100,7 @@ $250^\circ\mathrm{C}$
 
 ## status
 
+## category
 
 ### Q 47
 
@@ -1078,6 +1124,7 @@ $250^\circ\mathrm{C}$
 
 ## status
 
+## category
 
 ### Q 48
 
@@ -1101,6 +1148,7 @@ STP-তে ($0^\circ\mathrm{C}$, 1 atm) যেকোনো আদর্শ গ�
 
 ## status
 
+## category
 
 ### Q 49
 
@@ -1124,6 +1172,7 @@ STP-তে ($0^\circ\mathrm{C}$, 1 atm) যেকোনো আদর্শ গ�
 
 ## status
 
+## category
 
 ### Q 50
 
@@ -1147,6 +1196,9 @@ $C = \sqrt{3RT/M} = \sqrt{3 \times 8.314 \times 300 / 0.032} = \sqrt{233844} \ap
 
 ## status
 
+correct
+
+## category
 
 ### Q 51
 
@@ -1170,6 +1222,7 @@ $A + B = 14$, $A - B = 2 \Rightarrow A = 8, B = 6$; $90^\circ$ কোণে $R =
 
 ## status
 
+## category
 
 ### Q 52
 
@@ -1193,6 +1246,7 @@ $A + B = 14$, $A - B = 2 \Rightarrow A = 8, B = 6$; $90^\circ$ কোণে $R =
 
 ## status
 
+## category
 
 ### Q 53
 
@@ -1216,6 +1270,7 @@ $T = 2\pi\sqrt{R/g} = 2\pi\sqrt{6.4 \times 10^6/9.8} \approx 5077\ \mathrm{s} \a
 
 ## status
 
+## category
 
 ### Q 54
 
@@ -1239,6 +1294,7 @@ $I_0/4$
 
 ## status
 
+## category
 
 ### Q 55
 
@@ -1262,6 +1318,7 @@ $u = v/m = 60\ \mathrm{cm}$; $1/f = 1/60 + 1/120 = 3/120 \Rightarrow f = 40\ \ma
 
 ## status
 
+## category
 
 ### Q 56
 
@@ -1285,6 +1342,7 @@ $t = 100\ \mathrm{s}$; $P = mgh/t = 1000 \times 9.8 \times 10/100 = 980\ \mathrm
 
 ## status
 
+## category
 
 ### Q 57
 
@@ -1308,6 +1366,7 @@ $0.02\ \mathrm{kg\,m^2}$
 
 ## status
 
+## category
 
 ### Q 58
 
@@ -1331,6 +1390,7 @@ p-n জাংশন
 
 ## status
 
+## category
 
 ### Q 59
 
@@ -1354,6 +1414,7 @@ $f = 1/P = 1\ \mathrm{m}$; বিম্ব $0.5\ \mathrm{m}$-এ অবাস্
 
 ## status
 
+## category
 
 ### Q 60
 
@@ -1377,6 +1438,7 @@ $f = 1/P = 1\ \mathrm{m}$; বিম্ব $0.5\ \mathrm{m}$-এ অবাস্
 
 ## status
 
+## category
 
 ### Q 61
 
@@ -1400,6 +1462,7 @@ $490\ \mathrm{m}$
 
 ## status
 
+## category
 
 ### Q 62
 
@@ -1423,6 +1486,7 @@ $v = dx/dt = \omega A\cos(\omega t + \delta)$; cos-এর সর্বোচ্�
 
 ## status
 
+## category
 
 ### Q 63
 
@@ -1446,6 +1510,7 @@ $\lambda/8$
 
 ## status
 
+## category
 
 ### Q 64
 
@@ -1469,6 +1534,7 @@ $\lambda/8$
 
 ## status
 
+## category
 
 ### Q 65
 
@@ -1492,6 +1558,7 @@ $1\ \mathrm{V}$ বিভব পার্থক্যের মধ্য দি�
 
 ## status
 
+## category
 
 ### Q 66
 
@@ -1515,6 +1582,7 @@ $W = Pt = 1.2\ \mathrm{kW} \times 0.5\ \mathrm{h} = 0.6\ \mathrm{kWh}$।
 
 ## status
 
+## category
 
 ### Q 67
 
@@ -1538,6 +1606,7 @@ $4\ \mathrm{kg\,m^2}$
 
 ## status
 
+## category
 
 ### Q 68
 
@@ -1561,6 +1630,7 @@ $29.7$
 
 ## status
 
+## category
 
 ### Q 69
 
@@ -1584,6 +1654,7 @@ $M = NI\pi r^2 = 6 \times 2 \times 3.14 \times (0.02)^2 = 1.5 \times 10^{-2}\ \m
 
 ## status
 
+## category
 
 ### Q 70
 
@@ -1607,6 +1678,7 @@ $M = NI\pi r^2 = 6 \times 2 \times 3.14 \times (0.02)^2 = 1.5 \times 10^{-2}\ \m
 
 ## status
 
+## category
 
 ### Q 71
 
@@ -1630,6 +1702,7 @@ $\sec^2(\tan^{-1}2) = 1 + \tan^2(\tan^{-1}2) = 1 + 4 = 5$
 
 ## status
 
+## category
 
 ### Q 72
 
@@ -1653,6 +1726,7 @@ $\tan\theta = \tan\frac{\pi}{3} \Rightarrow \theta = n\pi + \frac{\pi}{3}$
 
 ## status
 
+## category
 
 ### Q 73
 
@@ -1676,6 +1750,7 @@ $r = \sqrt{(\sqrt{3})^2 + 1^2} = 2$, $\theta = \tan^{-1}\frac{1}{\sqrt{3}} = \fr
 
 ## status
 
+## category
 
 ### Q 74
 
@@ -1699,6 +1774,7 @@ $y^2 = 4 \cdot \frac{5}{16}x$; $a = \frac{5}{16}$; শীর্ষ $(0,0)$ ও �
 
 ## status
 
+## category
 
 ### Q 75
 
@@ -1722,6 +1798,7 @@ $a^2 > 4b$
 
 ## status
 
+## category
 
 ### Q 76
 
@@ -1745,6 +1822,7 @@ $7x + y = 25$
 
 ## status
 
+## category
 
 ### Q 77
 
@@ -1768,6 +1846,7 @@ $\int_0^{\pi/4} \sec^2 x\,dx = [\tan x]_0^{\pi/4} = 1 - 0 = 1$
 
 ## status
 
+## category
 
 ### Q 78
 
@@ -1791,6 +1870,7 @@ $\frac{u^2\sin^2\alpha}{2g}$
 
 ## status
 
+## category
 
 ### Q 79
 
@@ -1814,6 +1894,7 @@ $1:\sqrt{3}:2$
 
 ## status
 
+## category
 
 ### Q 80
 
@@ -1837,6 +1918,7 @@ $DE \parallel BC$ $\therefore$ $DE$ এর ঢাল $=$ $BC$ এর ঢাল $
 
 ## status
 
+## category
 
 ### Q 81
 
@@ -1860,6 +1942,7 @@ $(-2)^4 \times (-2)^4 = 16 \times 16 = 256$
 
 ## status
 
+## category
 
 ### Q 82
 
@@ -1883,6 +1966,7 @@ $\ln\sqrt{x} = \frac{1}{2}\ln x$; $\frac{d}{dx} = \frac{1}{2x}$
 
 ## status
 
+## category
 
 ### Q 83
 
@@ -1906,6 +1990,7 @@ $z^2 = \frac{1 - 2i + i^2}{2} = -i$ $\therefore z^6 = (-i)^3 = -i^3 = i$
 
 ## status
 
+## category
 
 ### Q 84
 
@@ -1929,6 +2014,7 @@ $R = \sqrt{P^2 + P^2} = \sqrt{2}P$
 
 ## status
 
+## category
 
 ### Q 85
 
@@ -1952,6 +2038,7 @@ $x = 1$ বসিয়ে $(1+2)^5 = 3^5 = 243$
 
 ## status
 
+## category
 
 ### Q 86
 
@@ -1975,6 +2062,7 @@ $1:12$
 
 ## status
 
+## category
 
 ### Q 87
 
@@ -1998,6 +2086,7 @@ $1 - \cos x = 2\sin^2\frac{x}{2}$ $\therefore \lim_{x \to 0} \frac{2\sin^2\frac{
 
 ## status
 
+## category
 
 ### Q 88
 
@@ -2021,6 +2110,7 @@ $\vec{A}+\vec{B} = 4\hat{i}+\hat{j}-\hat{k}$, $\vec{A}-\vec{B} = -2\hat{i}+3\hat
 
 ## status
 
+## category
 
 ### Q 89
 
@@ -2044,6 +2134,7 @@ $e^{ix} = \cos x + i\sin x$
 
 ## status
 
+## category
 
 ### Q 90
 
@@ -2067,6 +2158,7 @@ $F^2 = X^2 + Y^2 \Rightarrow Y = \sqrt{100 - 36} = 8$ নিউটন
 
 ## status
 
+## category
 
 ### Q 91
 
@@ -2090,6 +2182,7 @@ threaten, worsen, flatten -en যুক্ত verb; bounden (bounden duty = অ�
 
 ## status
 
+## category
 
 ### Q 92
 
@@ -2113,6 +2206,7 @@ studied
 
 ## status
 
+## category
 
 ### Q 93
 
@@ -2136,6 +2230,7 @@ prefer-এর পরে তুলনায় than নয়, to বসে: pref
 
 ## status
 
+## category
 
 ### Q 94
 
@@ -2159,6 +2254,7 @@ Assertive-এ inverted comma → that; বাধ্যবাধকতা বো�
 
 ## status
 
+## category
 
 ### Q 95
 
@@ -2182,6 +2278,7 @@ has
 
 ## status
 
+## category
 
 ### Q 96
 
@@ -2205,6 +2302,7 @@ is এখানে writing (main verb)-কে continuous tense গঠনে স�
 
 ## status
 
+## category
 
 ### Q 97
 
@@ -2228,6 +2326,7 @@ brittle = ভঙ্গুর = fragile।
 
 ## status
 
+## category
 
 ### Q 98
 
@@ -2251,6 +2350,7 @@ Despite the rain, the match continued.
 
 ## status
 
+## category
 
 ### Q 99
 
@@ -2274,6 +2374,7 @@ a bird's eye view = উপর থেকে সামগ্রিক দৃষ্
 
 ## status
 
+## category
 
 ### Q 100
 
@@ -2296,4 +2397,6 @@ on
 road, street, avenue এর নামের আগে on বসে।
 
 ## status
+
+## category
 
