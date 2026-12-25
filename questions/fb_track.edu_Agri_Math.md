@@ -4186,6 +4186,8 @@ $|-1-i|=\sqrt{(-1)^2+(-1)^2}=\sqrt{2}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 170
