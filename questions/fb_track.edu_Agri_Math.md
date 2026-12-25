@@ -3604,6 +3604,8 @@ $\frac{1}{(i+1)^2}=\frac{1}{2i}=-\frac{i}{2}$, যা ঋণাত্মক ক�
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 146
