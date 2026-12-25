@@ -646,6 +646,8 @@ B
 
 ## status
 
+correct
+
 ## category
 
 ### Q 28
@@ -3841,6 +3843,8 @@ B
 C = √(3RT/M), অর্থাৎ C ∝ 1/√M; H2 এর মোলার ভর সবচেয়ে কম (2), তাই এর r.m.s. বেগ সবচেয়ে বেশি।
 
 ## status
+
+correct
 
 ## category
 
