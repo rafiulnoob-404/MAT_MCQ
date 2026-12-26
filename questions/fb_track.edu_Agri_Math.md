@@ -4374,6 +4374,8 @@ $\alpha+\beta=4$, $\alpha\beta=4 \therefore \alpha^3+\beta^3=4^3-3\cdot 4\cdot 4
 
 ## status
 
+correct
+
 ## category
 
 ### Q 174
