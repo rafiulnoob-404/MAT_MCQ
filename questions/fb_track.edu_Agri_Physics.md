@@ -2738,6 +2738,8 @@ $\theta = (\text{P}_\theta - \text{P}_0)/(\text{P}_{100} - \text{P}_0) \times 10
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 108
