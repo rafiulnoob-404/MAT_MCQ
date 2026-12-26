@@ -1615,6 +1615,8 @@ $(1,1)$ বসিয়ে: $1-P+1=0\Rightarrow P=2$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 65
@@ -3441,6 +3443,8 @@ C
 $\frac{(5+2i)(4+3i)}{16+9}=\frac{20+23i-6}{25}=\frac{14}{25}+\frac{23}{25}i \therefore A=\frac{23}{25}$
 
 ## status
+
+correct
 
 ## category
 
