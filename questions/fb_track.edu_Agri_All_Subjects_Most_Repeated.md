@@ -784,6 +784,8 @@ $\Rightarrow (10/151.85) \times 1 = (W_2/294) \times 6$ $\therefore W_2 = 3.23\ 
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 151
