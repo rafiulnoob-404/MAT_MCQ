@@ -648,7 +648,7 @@ $$1 \text{ F} \approx 96485 \text{ C mol}^{-1} \simeq \text{96500 C}$$
 
 ## status
 
-incorrect
+correct
 
 ## category
 
