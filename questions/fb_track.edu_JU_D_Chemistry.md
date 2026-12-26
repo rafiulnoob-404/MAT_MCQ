@@ -2305,6 +2305,8 @@ $n = PV/RT = (98.66 \times 10^{3} \times 0.0011) \div (8.314 \times 300) \approx
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 365
@@ -2933,7 +2935,11 @@ $\mathrm{SO_2}$ বৃষ্টির পানির সাথে বিক্�
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 399
 
@@ -3294,6 +3300,8 @@ $\mathrm{CH_2{=}CHCl}$
 ভিনাইল ক্লোরাইড $(\mathrm{CH_2{=}CHCl})$ এর যুত পলিমারকরণে PVC (পলিভিনাইল ক্লোরাইড) তৈরি হয়।
 
 ## status
+
+correct
 
 ## category
 
