@@ -1947,6 +1947,8 @@ $1:\sqrt{3}:2$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 80
