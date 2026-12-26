@@ -4056,6 +4056,8 @@ $a = \omega^2$ $\therefore a^{50} = \omega^{100} = \omega$; $a^{50}+a = \omega+\
 
 ## status
 
+correct
+
 ## category
 
 ### Q 161
