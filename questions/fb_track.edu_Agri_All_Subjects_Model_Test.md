@@ -560,6 +560,8 @@ III, VII, IX ও X নম্বর করোটিক স্নায়ুত�
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 24
