@@ -2373,7 +2373,7 @@ $\Delta S = mLv/T = (1 \times 2.26 \times 10^6) / 373 \approx 6.05 \times 10^3\t
 
 ## status
 
-incorrect
+skipped
 
 ## category
 
