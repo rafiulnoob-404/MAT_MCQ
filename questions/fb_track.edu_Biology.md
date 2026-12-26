@@ -1580,6 +1580,8 @@ WBC 4–11 হাজার/$\mathrm{mm^3}$, RBC 45–50 লক্ষ/$\mathrm{mm
 
 ## status
 
+correct
+
 ## category
 
 ### Q 66
