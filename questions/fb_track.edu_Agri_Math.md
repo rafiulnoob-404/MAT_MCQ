@@ -710,6 +710,8 @@ $\vec{a} \cdot \vec{b}=2-1+1=2$, $\vec{b} \cdot \vec{c}=1-1-1=-1$, $\vec{c} \cdo
 
 ## status
 
+correct
+
 ## category
 
 ### Q 29
