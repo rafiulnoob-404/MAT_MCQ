@@ -44,6 +44,8 @@ $A$ এর ক্রম $3 \times 1, B$ এর ক্রম $1 \times 3$; $\ther
 
 ## status
 
+correct
+
 ## category
 
 ### Q 3
