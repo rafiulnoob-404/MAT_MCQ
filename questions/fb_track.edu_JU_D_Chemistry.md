@@ -2965,6 +2965,8 @@ BOD (Biochemical Oxygen Demand) হলো পানির জৈব পদার
 
 ## status
 
+correct
+
 ## category
 
 ### Q 400
@@ -3354,6 +3356,8 @@ $\mathrm{CCl_3{-}NO_2}$
 ক্লোরোপিক্রিন হলো $\mathrm{CCl_3NO_2}$ (ট্রাইক্লোরোনাইট্রোমিথেন), যা কাঁদুনে গ্যাস ও কীটনাশক হিসেবে ব্যবহৃত হয়।
 
 ## status
+
+correct
 
 ## category
 
