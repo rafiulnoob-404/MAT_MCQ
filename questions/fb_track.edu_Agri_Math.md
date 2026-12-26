@@ -144,6 +144,8 @@ C
 
 ## status
 
+correct
+
 ## category
 
 ### Q 7
@@ -527,6 +529,8 @@ D
 $b_3$ আছে ৩য় সারি ও ২য় কলামে; সহগুণক $=(-1)^{3+2}\begin{vmatrix} a_1 & c_1 \\ a_2 & c_2 \end{vmatrix}=-(a_1c_2-a_2c_1)=a_2c_1-a_1c_2$
 
 ## status
+
+incorrect
 
 ## category
 
