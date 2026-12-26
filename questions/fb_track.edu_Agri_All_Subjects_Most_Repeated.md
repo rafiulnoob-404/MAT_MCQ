@@ -432,6 +432,8 @@ AB
 
 ## status
 
+correct
+
 ## category
 
 ### Q 69
@@ -1149,7 +1151,11 @@ starred
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 208
 
@@ -1172,6 +1178,8 @@ $11.2\ \mathrm{km\,s^{-1}}$
 এই ন্যূনতম বেগই মুক্তিবেগ; পৃথিবীর জন্য $v_e = \sqrt{2gR} \approx 11.2\ \mathrm{km\,s^{-1}}$।
 
 ## status
+
+correct
 
 ## category
 
@@ -1313,6 +1321,8 @@ $\therefore$ অবশিষ্ট অংশ $= 1/2^n = 1/2^2 = 1/4$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 241
@@ -1392,6 +1402,8 @@ $= 1 \times 0.01 \times 2 \times 10^{-4}$
 $= 2 \times 10^{-6}\ \mathrm{Am^2}$
 
 ## status
+
+correct
 
 ## category
 
@@ -1608,6 +1620,8 @@ $n$ বাহু বিশিষ্ট ক্ষেত্রের কর্ণ�
 $\therefore$ 12টি বাহু বিশিষ্ট সমতল ক্ষেত্রের কর্ণ সংখ্যা $= {}^{12}C_2 - 12 = (12 \times 11)/(2 \times 1) - 12 = 6 \times 11 - 12 = 66 - 12 = 54$
 
 ## status
+
+correct
 
 ## category
 
@@ -1998,11 +2012,39 @@ had done
 
 ## explanation
 
-লজ্জিত হওয়ার আগেই কাজটি হয়েছিল; reporting verb past হওয়ায় আগের কাজটি past perfect (had done) হবে।
+# Sequence of Tenses in Indirect Speech
+**সঠিক উত্তর: C. had done**
+
+এই প্রশ্নটিতে **Sequence of Tenses** (কালসমূহের সামঞ্জস্য) এবং <mark>Indirect Speech</mark> বা পরোক্ষ উক্তির একটি গুরুত্বপূর্ণ নিয়ম পরীক্ষা করা হয়েছে। 
+
+**ব্যাখ্যা:**
+বাক্যটির মূল গঠন লক্ষ্য করলে দেখা যায়, প্রধান ক্লজটি (Principal Clause) হলো: "The thief <mark>said</mark> that..."। এখানে *said* শব্দটি **Past Tense**-এ রয়েছে। নিয়ম অনুযায়ী, Principal Clause-এর ভার্বটি Past Tense-এ থাকলে অধীনস্থ ক্লজ বা Subordinate Clause-এর ভার্বটিও সাধারণত Past Tense-এ পরিবর্তিত হয়। 
+
+যদি রিপোর্টিং ভার্ব (Reporting Verb) Past Tense-এ থাকে এবং রিপোর্টেড স্পিচটি (Reported Speech) সাধারণ অতীত কাল বা Simple Past Tense-এ থাকে, তবে পরোক্ষ উক্তিতে তা পরিবর্তিত হয়ে **Past Perfect Tense**-এ রূপ নেয়। 
+
+এখানে চোরটি অপরাধটি তার কথা বলার সময়েরও আগে ঘটিয়েছিল (অর্থাৎ অতীতের চেয়েও অতীত বা **Past before Past**)। তাই সঠিক কাল হবে Past Perfect Tense, যার গঠন হলো: **Subject + had + Past Participle (V3)**। এই নিয়ম অনুযায়ী blank-এ সঠিক উত্তর হবে `had done`।
+
+**অন্যান্য অপشنগুলোর বিশ্লেষণ:**
+- **A. has done:** এটি Present Perfect Tense। প্রধান ক্লজটি Past Tense-এ থাকায় এখানে Present Tense ব্যবহার করা ভুল। তবে প্রধান ক্লজটি Present বা Future Tense হলে এটি সঠিক হতে পারত।
+- **B. did:** এটি Simple Past Tense। সাধারণত সরাসরি উক্তি (Direct Speech)-এ Past Tense থাকলে পরোক্ষ উক্তিতে তা Past Perfect-এ পরিবর্তিত হয়। তাই এখানে কেবল *did* ব্যবহার করলে Sequence of Tenses-এর নিয়ম অমান্য হয়।
+- **D. done:** এটি কেবল Past Participle ফর্ম, যার আগে কোনো সাহায্যকারী ভার্ব (Auxiliary Verb) নেই। ব্যাকরণগতভাবে এটি সম্পূর্ণ ভুল ও অসম্পূর্ণ।
+
+**মনে রাখার কৌশল:**
+পরীক্ষার হলে সহজে মনে রাখার জন্য এই ছড়াটি বা সূত্রটি মাথায় রাখতে পারো:
+> **"Past বলে দেয়, অতীতেও সে ছিল আগে (Past Perfect-এ চোরা ভাগে!)।"** 
+
+अर्थাত্, রিপোর্টিং ভার্ব Past Tense হলে ভিতরের Past Indefinite বদলে **Past Perfect (had + V3)** হয়ে যায়। 
+
+**পরীক্ষার টিপস:** 
+বাংলাদেশী ভর্তি পরীক্ষায় (যেমন: বিশ্ববিদ্যালয় ভর্তি বা মেডিকেল ভর্তি ইংরেজি অংশ) *said that* বা *told that* দেখলে সাবর্ডিনেট ক্লজে সাধারণত *had + V3* (Past Perfect) অথবা *would/could* (Past form) খুঁজতে হবে যদি আগের অংশটি Past Tense-এ থাকে।
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 347
 
@@ -2025,6 +2067,8 @@ lending
 Would you mind-এর পরে gerund (verb + ing) বসে।
 
 ## status
+
+correct
 
 ## category
 
