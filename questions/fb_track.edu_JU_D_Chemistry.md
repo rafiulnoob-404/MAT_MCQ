@@ -1181,6 +1181,8 @@ $\mathrm{Ce}$ ও $\mathrm{Sm}$ ল্যানথানাইড এবং $\ma
 
 ## status
 
+correct
+
 ## category
 
 ### Q 211
