@@ -364,7 +364,11 @@ PH₄⁺ এ ইলেকট্রন = 15 + (1 × 4) – 1 = 18টি।
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 16
 
