@@ -49,3 +49,15 @@ $$-2 < x < 5$$
 <!-- color: #fff3a3 -->
 
 $1\ \mathrm{kWh} = 1000\ \mathrm{W} \times 3600\ \mathrm{s} = 3.6 \times 10^6\ \mathrm{J} = 36 \times 10^5\ \mathrm{J}$।
+
+### Card 8
+<!-- color: #fff3a3 -->
+
+$\sqrt{i}=\frac{1+i}{\sqrt{2}}, \sqrt{-i}=\frac{1-i}{\sqrt{2}} \therefore$ যোগফল $\frac{2}{\sqrt{2}}=\sqrt{2}$
+
+### Card 9
+<!-- color: #ffd6e0 -->
+
+ক্লিভেজের ফলে সৃষ্ট কোষগুলোকে কী বলা হয়? — ব্লাস্টোমিয়ার
+
+জাইগোটের ক্লিভেজ বিভাজনে সৃষ্ট প্রতিটি কোষকে ব্লাস্টোমিয়ার বলে।
