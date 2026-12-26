@@ -1086,6 +1086,8 @@ correct
 
 ## status
 
+correct
+
 ## category
 
 ### Q 46
@@ -1449,6 +1451,8 @@ starred
 উরুর অস্থি ফিমার দেহের সবচেয়ে বড় ও লম্বা অস্থি।
 
 ## status
+
+correct
 
 ## category
 
