@@ -1560,6 +1560,8 @@ HCl জীবাণু ধ্বংস করে, পেপসিনোজেন
 
 ## status
 
+correct
+
 ## category
 
 ### Q 66
