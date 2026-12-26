@@ -1093,7 +1093,7 @@ $$f_2 = 2f_1$$
 
 ## status
 
-incorrect
+correct
 
 ## category
 
