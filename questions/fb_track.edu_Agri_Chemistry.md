@@ -2378,6 +2378,8 @@ AlCl₃ এর Al পরমাণুর অষ্টক অসম্পূর্
 
 ## status
 
+correct
+
 ## category
 
 ### Q 97
