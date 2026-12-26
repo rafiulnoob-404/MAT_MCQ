@@ -195,7 +195,7 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
-incorrect
+correct
 
 ## category
 
