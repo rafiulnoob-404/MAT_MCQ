@@ -186,6 +186,8 @@ RNA এবং প্রোটিন
 
 ## status
 
+correct
+
 ## category
 
 ### Q 19
@@ -637,6 +639,8 @@ $\mathrm{NH_3}$
 H-বন্ধন আছে এমন যৌগগুলো হলো $\mathrm{NH_3, H_2O, HF, CH_3COOH, C_6H_5OH}$, অর্থোনাইট্রোফেনল ও প্যারানাইট্রোফেনল ইত্যাদি।
 
 ## status
+
+correct
 
 ## category
 
