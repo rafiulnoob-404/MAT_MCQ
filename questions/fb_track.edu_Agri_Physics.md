@@ -3141,6 +3141,8 @@ $Q = mL_f = 1 \times 3.36 \times 10^5 = 336000\text{ J}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 129
