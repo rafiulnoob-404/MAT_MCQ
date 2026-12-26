@@ -794,6 +794,8 @@ $\mathrm{Mn^{2+}}$ $(3d^5)$ আয়নের জলীয় দ্রবণ �
 
 ## status
 
+correct
+
 ## category
 
 ### Q 34
