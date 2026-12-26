@@ -2157,6 +2157,8 @@ $(T - 5)/(95 - 5) = T/100 \Rightarrow 100T - 500 = 90T \Rightarrow T = 50^\circ\
 
 ## status
 
+correct
+
 ## category
 
 ### Q 86
