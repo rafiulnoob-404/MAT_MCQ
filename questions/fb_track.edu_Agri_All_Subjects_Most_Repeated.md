@@ -114,6 +114,8 @@ AUG
 
 ## status
 
+correct
+
 ## category
 
 ### Q 5
@@ -250,6 +252,8 @@ $\mathrm{C_{12}H_{22}O_{11}}$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 21
@@ -304,6 +308,8 @@ correct
 সালোকসংশ্লেষণ সবচেয়ে বেশি হয় লাল এবং নীল আলোতে। এই দুটি আলোর মধ্যে, সালোকসংশ্লেষণের হার সাধারণত লাল আলোতে সবচেয়ে বেশি হয়।
 
 ## status
+
+correct
 
 ## category
 
@@ -562,6 +568,8 @@ $\mathrm{K}(19) \rightarrow 1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,4s^1$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 116
@@ -803,6 +811,8 @@ $\mathrm{Cr}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 152
@@ -1006,6 +1016,8 @@ $x$ অক্ষ বরাবর গতিশীল একটি বস্তু
 $v = dx/dt = 9t^2 - 2t$; $a = dv/dt = 18t - 2 = 18 \times 2 - 2 = 34$ একক।
 
 ## status
+
+correct
 
 ## category
 
@@ -1345,7 +1357,11 @@ $\tau = 1.44\,T_{1/2} = 1.44 \times 4 = 5.77\ \mathrm{d}$
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 243
 
@@ -1804,7 +1820,11 @@ resemble-এর পরে কোনো preposition বসে না: resembles h
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 303
 
@@ -2023,6 +2043,8 @@ the more
 The + comparative ..., the + comparative ... কাঠামো: The older ..., the more difficult ...
 
 ## status
+
+correct
 
 ## category
 
