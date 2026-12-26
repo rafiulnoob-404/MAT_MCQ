@@ -2321,7 +2321,11 @@ $\Delta S = mLv/T = (1 \times 2.26 \times 10^6) / 373 \approx 6.05 \times 10^3\t
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 95
 
@@ -2754,6 +2758,8 @@ D
 $E \propto T^4 \Rightarrow 16 = (2000/T_B)^4 \Rightarrow 2000/T_B = 2 \Rightarrow T_B = 1000\text{ K}$
 
 ## status
+
+correct
 
 ## category
 
