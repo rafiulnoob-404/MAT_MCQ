@@ -3354,6 +3354,8 @@ $(1-3i)^2=1-6i+9i^2=-8-6i \therefore$ বর্গমূল $\pm(1-3i)$
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 133
