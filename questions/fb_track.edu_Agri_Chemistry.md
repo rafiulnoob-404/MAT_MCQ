@@ -3486,7 +3486,11 @@ $\text{P} = (\text{P}_1\text{V}_1 + \text{P}_2\text{V}_2)/\text{V} = (700 \times
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 143
 
@@ -3631,6 +3635,8 @@ D
 জৈব বস্তু পচাতে অণুজীব পানির দ্রবীভূত অক্সিজেন খরচ করে; ফলে BOD বাড়ে ও DO কমে যায়, যা মাছের জন্য ক্ষতিকর।
 
 ## status
+
+correct
 
 ## category
 
