@@ -2463,6 +2463,8 @@ a bird's eye view = উপর থেকে সামগ্রিক দৃষ্
 
 ## status
 
+correct
+
 ## category
 
 ### Q 100
