@@ -310,6 +310,8 @@ Ctenophora পর্বের প্রাণী (যেমন *Ctenoplana*) দ
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 14
@@ -1017,6 +1019,8 @@ correct
 অগ্ন্যাশয়ের আলফা কোষ গ্লুকাগন এবং বিটা কোষ ইনসুলিন নিঃসরণ করে।
 
 ## status
+
+correct
 
 ## category
 
