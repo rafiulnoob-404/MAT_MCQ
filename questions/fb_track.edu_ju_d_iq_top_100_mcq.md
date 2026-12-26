@@ -2088,6 +2088,8 @@ A painter used one-fifth of her paint on one room and one-third of her paint on 
 
 ## status
 
+correct
+
 ## category
 
 ### Q 88
