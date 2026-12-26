@@ -41,6 +41,19 @@ def clean_body(body):
     return re.sub(r"^(### Card )", r"\\\1", body, flags=re.M)
 
 
+def merge_text(local, remote):
+    """Union two versions of one flashcard file.
+
+    Used when a commit is rejected because the file changed on GitHub after we
+    loaded it.  Every card either side has is kept: a card we edited wins over
+    the stored copy of the same id, and cards only the stored copy has survive.
+    """
+    merged = {card["id"]: card for card in parse_cards(remote)}
+    for card in parse_cards(local):
+        merged[card["id"]] = card
+    return serialize_cards([merged[number] for number in sorted(merged)])
+
+
 class CardService:
     def __init__(self, load, save, lock, subjects=None, default_subject=DEFAULT_SUBJECT,
                  legacy_filename="card.md"):
@@ -84,19 +97,23 @@ class CardService:
         if legacy_cards:
             self.write_subject(self.default_subject, legacy_cards)
 
-    def read_subject(self, subject):
+    def read_subject(self, subject, fresh=False):
         subj = self.normalize_subject(subject, strict=True)
-        return parse_cards(self.load_text(self.subjects[subj]), subject=subj)
+        # ``fresh`` re-reads the stored file first when it is older than the
+        # revalidation window, so a card is not written over a newer copy.
+        text = (self.load_text(self.subjects[subj], fresh=True) if fresh
+                else self.load_text(self.subjects[subj]))
+        return parse_cards(text, subject=subj)
 
     def write_subject(self, subject, cards):
         subj = self.normalize_subject(subject, strict=True)
         self.save_text(self.subjects[subj], serialize_cards(cards))
 
-    def _read_all_unlocked(self):
+    def _read_all_unlocked(self, fresh=False):
         self._migrate_legacy_unlocked()
         by_subject = {}
         for subj in self.subjects:
-            by_subject[subj] = self.read_subject(subj)
+            by_subject[subj] = self.read_subject(subj, fresh=fresh)
         return by_subject
 
     def list(self, subject=None):
@@ -115,7 +132,7 @@ class CardService:
         color = color if COLOR.match(color or "") else DEFAULT_COLOR
         subj = self.normalize_subject(subject, strict=True)
         with self.lock:
-            by_subject = self._read_all_unlocked()
+            by_subject = self._read_all_unlocked(fresh=True)
             max_id = max((item["id"] for items in by_subject.values() for item in items), default=0)
             card = {"id": max_id + 1, "color": color, "body": body, "subject": subj}
             target_cards = by_subject[subj]
@@ -128,7 +145,7 @@ class CardService:
         new_subject = self.normalize_subject(subject, strict=True) if subject is not None else None
         src_hint = self.normalize_subject(source_subject, strict=True) if source_subject else None
         with self.lock:
-            by_subject = self._read_all_unlocked()
+            by_subject = self._read_all_unlocked(fresh=True)
             order = ([src_hint] + [s for s in self.subjects if s != src_hint]) if src_hint else list(self.subjects)
             found_subj = None
             found_card = None
@@ -164,7 +181,7 @@ class CardService:
     def delete(self, card_id, subject=None):
         subj_hint = self.normalize_subject(subject, strict=True) if subject else None
         with self.lock:
-            by_subject = self._read_all_unlocked()
+            by_subject = self._read_all_unlocked(fresh=True)
             if subj_hint:
                 targets = [subj_hint]
             else:

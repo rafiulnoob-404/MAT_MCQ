@@ -29,6 +29,21 @@ try:
     SYNC_SECS = max(10, int(os.environ.get("SYNC_SECS", "60")))
 except ValueError:
     SYNC_SECS = 60
+# Push a change to GitHub this many seconds after it happens instead of waiting
+# for the next SYNC_SECS tick, so a restart/redeploy cannot lose the last
+# answers.  SYNC_SECS still runs as a backstop.
+try:
+    FLUSH_DELAY = max(0, int(os.environ.get("FLUSH_DELAY", "5")))
+except ValueError:
+    FLUSH_DELAY = 5
+# A cached file is revalidated (conditional GET) once it is older than this, so
+# a long-lived process notices changes made by another worker, another device
+# or a merged pull request instead of serving — and later overwriting — a stale
+# copy.  Set to 0 to disable background revalidation.
+try:
+    REVALIDATE_SECS = max(0, int(os.environ.get("REVALIDATE_SECS", "45")))
+except ValueError:
+    REVALIDATE_SECS = 45
 GH = bool(GH_TOKEN and GH_REPO)
 
 # Gemini.
