@@ -1097,6 +1097,8 @@ $20^\circ\mathrm{C}$ তাপমাত্রায় $\mathrm{F_2}$ এর ভ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 208
