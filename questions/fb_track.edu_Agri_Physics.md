@@ -1830,6 +1830,8 @@ C
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 73
@@ -2689,6 +2691,8 @@ C
 তাপের যান্ত্রিক সমতা $\text{J} = 4.2\text{ J cal}^{-1}$, অর্থাৎ $1\text{ cal} = 4.2\text{ J}$
 
 ## status
+
+correct
 
 ## category
 
