@@ -34,42 +34,39 @@
 ### Card 16
 <!-- color: #fff3a3 -->
 
-## জারণ-বিজারণ টাইট্রেশন: $\mathrm{KMnO_4}$ ও $\mathrm{Fe^{2+}}$ বিক্রিয়া
+## অম্লীয় মাধ্যমে $\mathrm{KMnO_4}$ ও $\mathrm{Fe^{2+}}$ জারণ-বিজারণ টাইট্রেশন
 
-### ১. মূল সমস্যা ও সমাধান
-* **প্রশ্ন:** অম্লীয় মাধ্যমে <mark>$0.02\ \mathrm{M}\ \mathrm{KMnO_4}$</mark> দ্রবণের <mark>$20\ \mathrm{mL}$</mark> দ্বারা কত মোল <mark>$\mathrm{Fe^{2+}}$</mark> আয়ন জারিত হয়?
-* **সঠিক উত্তর:** <mark>$2.0 \times 10^{-3}\ \mathrm{mol}$</mark> (অপশন C)
+### সমস্যার বিবরণ ও সঠিক উত্তর
 
----
+- **মূল সমস্যা:** অম্লীয় মাধ্যমে <mark>$0.02\ \mathrm{M}\ \mathrm{KMnO_4}$</mark> দ্রবণের <mark>$20\ \mathrm{mL}$</mark> দ্বারা কত মোল <mark>$\mathrm{Fe^{2+}}$</mark> আয়ন জারিত হয়?
+- **নির্ণীত ফলাফল:** <mark>$2.0 \times 10^{-3}\ \mathrm{mol}$</mark> (অপশন C)
 
-### ২. রাসায়নিক বিক্রিয়া ও স্টয়কিওমেট্রি
-* **জারক পদার্থ:** $\mathrm{KMnO_4}$ ($\mathrm{MnO_4^-}$)
-* **বিজারক পদার্থ:** $\mathrm{Fe^{2+}}$ (অক্সিজেশনের মাধ্যমে $\mathrm{Fe^{3+}}$ এ পরিণত হয়)
-* **সম্পূর্ণ আয়নিক সমীকরণ:**
-  $$ \mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O} $$
-* **মোল অনুপাত:** বিক্রিয়া অনুসারে, <mark>$1\ \mathrm{mol\ KMnO_4} \equiv 5\ \mathrm{mol\ Fe^{2+}}$</mark> (অনুপাত $1 : 5$)
+### বিক্রিয়ার বিবরণ ও স্টয়কিওমেট্রি
 
----
+- **জারক পদার্থ:** $\mathrm{KMnO_4}$ ($\mathrm{MnO_4^-}$)
+- **বিজারক পদার্থ:** <mark>$\mathrm{Fe^{2+}}$</mark> (অক্সিজেশনের মাধ্যমে $\mathrm{Fe^{3+}}$ এ পরিণত হয়)
+- **সম্পূর্ণ আয়নিক সমীকরণ:**
+   $$\mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O}$$
+- **মোল অনুপাত:** বিক্রিয়া অনুসারে, <mark>$1\ \mathrm{mol\ KMnO_4} \equiv 5\ \mathrm{mol\ Fe^{2+}}$</mark> (অনুপাত $1 : 5$)
 
-### ৩. গাণিতিক ধাপসমূহ
+### গাণিতিক ধাপসমূহ (ধারাবাহিক প্রক্রিয়া)
 
-| ধাপ | সূত্র / হিসাব | মান |
-| :--- | :--- | :--- |
-| **১. $\mathrm{KMnO_4}$ এর আয়তন ($V$)** | $20\ \mathrm{mL} = \frac{20}{1000}\ \mathrm{L}$ | <mark>$0.02\ \mathrm{L}$</mark> |
-| **২. $\mathrm{KMnO_4}$ এর মোলারিটি ($S$)** | প্রদত্ব | <mark>$0.02\ \mathrm{M}$</mark> |
-| **৩. $\mathrm{KMnO_4}$ এর মোল সংখ্যা ($n_1$)** | $S \times V = 0.02 \times 0.02$ | <mark>$4 \times 10^{-4}\ \mathrm{mol}$</mark> |
-| **৪. $\mathrm{Fe^{2+}}$ এর মোল সংখ্যা ($n_2$)** | $5 \times n_1 = 5 \times (4 \times 10^{-4})$ | <mark>$2.0 \times 10^{-3}\ \mathrm{mol}$</mark> |
+$$\text{Step 1: } V_{\mathrm{KMnO_4}} = 20\ \mathrm{mL} = 0.02\ \mathrm{L}$$
 
----
+$$\downarrow$$
 
-### ৪. ভুল অপশনগুলোর বিশ্লেষণ
-* **A. $4.0 \times 10^{-4}\ \mathrm{mol}$:** এটি কেবল $\mathrm{KMnO_4}$-এর মোল সংখ্যা (৫ দিয়ে গুণ করতে ভুলে গেলে এই ভুল হয়)।
-* **B. $8.0 \times 10^{-5}\ \mathrm{mol}$:** আয়তন লিটারে রূপান্তরকালে ভুল হিসাবের ফলে প্রাপ্ত ভুল মান।
-* **D. $1.0 \times 10^{-2}\ \mathrm{mol}$:** ভুল স্টয়কিওমেট্রিক অনুপাতের কারণে সঠিক মানের চেয়ে ৫ গুণ বেশি আসে।
+$$\text{Step 2: } S_{\mathrm{KMnO_4}} = 0.02\ \mathrm{M}$$
 
----
+$$\downarrow$$
+
+$$\text{Step 3: } n_1\ (\mathrm{KMnO_4}\text{ এর মোল}) = S \times V = 0.02 \times 0.02 = \mathbf{4 \times 10^{-4}\ \mathrm{mol}}$$
+
+$$\downarrow$$
+
+$$\text{Step 4: } n_2\ (\mathrm{Fe^{2+}}\text{ এর মোল}) = 5 \times n_1 = 5 \times (4 \times 10^{-4}) = \mathbf{2.0 \times 10^{-3}\ \mathrm{mol}}$$
 
 > **পরীক্ষার শর্টকাট ও টিপস:**
-> * **স্মরণীয় অনুপাত:** **"পার-পাচ ফেরাস"** অর্থাৎ <mark>১ মোল $\mathrm{KMnO_4}$ এর জন্য ৫ মোল $\mathrm{Fe^{2+}}$</mark> প্রয়োজন।
-> * **শর্টকাট সূত্র:**
->   $$ n_{\mathrm{Fe^{2+}}} = 5 \times (\text{Molarity} \times \text{Volume in Litre}) $$
+>
+> - **স্মরণীয় অনুপাত:** **"পার-পাচ ফেরাস"** অর্থাৎ <mark>১ মোল $\mathrm{KMnO_4}$ এর জন্য ৫ মোল $\mathrm{Fe^{2+}}$</mark> প্রয়োজন।
+> - **শর্টকাট সূত্র:**
+>    $$n_{\mathrm{Fe^{2+}}} = 5 \times (\text{Molarity} \times \text{Volume in Litre})$$
