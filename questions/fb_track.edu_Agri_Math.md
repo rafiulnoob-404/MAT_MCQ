@@ -3810,6 +3810,8 @@ $i^{4n+3}=(i^4)^n\cdot i^3=-i$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 151
