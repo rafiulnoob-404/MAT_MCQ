@@ -339,6 +339,8 @@ $1.0 \times 10^{7}\ \mathrm{ms^{-1}}$ হতে $2.5 \times 10^{7}\ \mathrm{ms^{
 
 ## status
 
+correct
+
 ## category
 
 ### Q 15
@@ -1259,6 +1261,8 @@ $\mathrm{H}$ ও হ্যালোজেনের তড়িৎ ঋণাত�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 215
@@ -1934,6 +1938,8 @@ $2.51 \times 10^{-4}\ \mathrm{mol\,dm^{-3}}$
 $[\mathrm{H_3O^+}] = 10^{-\mathrm{pH}} = 10^{-3.6} = 2.51 \times 10^{-4}\ \mathrm{mol\,dm^{-3}}$।
 
 ## status
+
+correct
 
 ## category
 
