@@ -894,6 +894,8 @@ $P = Q$ এবং $\alpha = 90^\circ$ হলে $R = \sqrt{(P^2 + P^2)} = \sqrt{
 
 ## status
 
+correct
+
 ## category
 
 ### Q 38
