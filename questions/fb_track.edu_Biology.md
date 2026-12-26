@@ -2608,5 +2608,7 @@ O গ্রুপের RBC-তে A বা B অ্যান্টিজেন 
 
 ## status
 
+correct
+
 ## category
 
