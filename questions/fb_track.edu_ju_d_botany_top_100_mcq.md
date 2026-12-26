@@ -908,7 +908,11 @@ Vaccinia একটি DNA ভাইরাস; TMV, Rabies ও Measles ভাই�
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 39
 
@@ -1291,6 +1295,8 @@ ICBN স্বীকৃত একটি উদ্ভিদ শ্রেণির
 ICBN অনুযায়ী শ্রেণির নামের শেষে -opsida, বিভাগে -phyta, উপশ্রেণিতে -idae, বর্গে -ales এবং গোত্রে -aceae যুক্ত হয়।
 
 ## status
+
+incorrect
 
 ## category
 
