@@ -2201,6 +2201,8 @@ $$\text{ক্ষেত্রফল} = 4 \times 4 = 16 \text{ বর্গ এ�
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 87
