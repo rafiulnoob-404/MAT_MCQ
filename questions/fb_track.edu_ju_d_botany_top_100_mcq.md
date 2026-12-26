@@ -212,6 +212,8 @@ Prokaryotic cell এর রাইবোজোম-
 
 ## status
 
+correct
+
 ## category
 
 ### Q 10
