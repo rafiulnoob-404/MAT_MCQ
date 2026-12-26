@@ -1589,6 +1589,8 @@ $|x|=\sqrt{(x-1)^2+y^2}\Rightarrow x^2=x^2-2x+1+y^2\Rightarrow y^2+1=2x$
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 64
@@ -4195,6 +4197,8 @@ A
 $r=\sqrt{1+1}=\sqrt{2}$, $\theta=\tan^{-1}1=\frac{\pi}{4}$. $\therefore 1+i=\sqrt{2}\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)$
 
 ## status
+
+correct
 
 ## category
 
