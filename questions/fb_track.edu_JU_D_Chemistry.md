@@ -267,6 +267,8 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 12
@@ -314,6 +316,8 @@ $1.0 \times 10^{7}\ \mathrm{ms^{-1}}$ হতে $2.5 \times 10^{7}\ \mathrm{ms^{
 আলফা কণা ($\mathrm{He^{2+}}$ নিউক্লিয়াস) প্রায় $1.0 \times 10^{7}$ থেকে $2.5 \times 10^{7}\ \mathrm{ms^{-1}}$ বেগে নির্গত হয়, যা আলোর বেগের প্রায় এক-দশমাংশ।
 
 ## status
+
+incorrect
 
 ## category
 
