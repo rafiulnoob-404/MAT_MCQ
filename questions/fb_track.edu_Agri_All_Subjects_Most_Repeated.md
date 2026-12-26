@@ -879,6 +879,8 @@ $\therefore$ মহাকর্ষীয় বিভবের একক $= \mat
 
 ## status
 
+correct
+
 ## category
 
 ### Q 173
