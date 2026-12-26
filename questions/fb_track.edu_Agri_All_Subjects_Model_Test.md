@@ -1228,6 +1228,8 @@ $A + B = 14$, $A - B = 2 \Rightarrow A = 8, B = 6$; $90^\circ$ কোণে $R =
 
 ## status
 
+correct
+
 ## category
 
 ### Q 52
