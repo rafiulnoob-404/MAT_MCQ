@@ -1929,6 +1929,8 @@ $\int_0^{\pi/4} \sec^2 x\,dx = [\tan x]_0^{\pi/4} = 1 - 0 = 1$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 78
