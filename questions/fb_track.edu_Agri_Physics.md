@@ -3239,6 +3239,8 @@ $F = (9/5)C + 32 = (9/5) \times 25 + 32 = 77^\circ\text{F}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 133
