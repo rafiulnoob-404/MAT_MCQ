@@ -1667,6 +1667,8 @@ $\mathrm{KClO_3}$-এর তাপীয় বিয়োজনে $\mathrm{Mn
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 231
