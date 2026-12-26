@@ -1593,6 +1593,8 @@ $\text{u}^2 - (\text{u}/2)^2 = 2\text{a} \times 3$ থেকে $\text{a} = \tex
 
 ## status
 
+correct
+
 ## category
 
 ### Q 65
