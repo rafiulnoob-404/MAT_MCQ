@@ -3512,7 +3512,7 @@ $\sqrt{i}=\frac{1+i}{\sqrt{2}}, \sqrt{-i}=\frac{1-i}{\sqrt{2}} \therefore$ à¦¯à§
 
 ## status
 
-incorrect
+skipped
 
 ## category
 
