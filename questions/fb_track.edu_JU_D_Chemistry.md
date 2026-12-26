@@ -629,6 +629,8 @@ $\lambda = 486.1\ \mathrm{nm}$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 27
