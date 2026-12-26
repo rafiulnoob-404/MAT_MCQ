@@ -863,6 +863,8 @@ $c_{rms} \approx c_{avg} = (25+30+35)/3 = 30$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 172
