@@ -982,6 +982,8 @@ Niche - যথাযথ স্থান।
 
 ## status
 
+correct
+
 ## category
 
 ### Q 42
