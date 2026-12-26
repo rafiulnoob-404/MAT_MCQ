@@ -334,6 +334,8 @@ D
 
 ## status
 
+correct
+
 ## category
 
 ### Q 15
@@ -453,6 +455,8 @@ C
 Na: 3s¹ (1টি), Si: 3p² (2টি), S: 3p⁴ (2টি) অযুগ্ম ইলেকট্রন; অন্য সেটগুলোর Ca, Xe, Zn, Mg এ কোনো অযুগ্ম ইলেকট্রন নেই।
 
 ## status
+
+correct
 
 ## category
 
@@ -1374,6 +1378,8 @@ $Na^+$ ($1s^22s^22p^6$) এর সর্বশেষ স্তরে 8টি ই
 
 ## status
 
+correct
+
 ## category
 
 ### Q 58
@@ -1690,7 +1696,11 @@ Cl⁻ এর দ্রবণে AgNO₃ যোগ করলে দধির ম�
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 71
 
@@ -3549,6 +3559,8 @@ A
 $\text{N}_2\text{O}_5$ পানির সাথে বিক্রিয়া করে $\text{HNO}_3$ দেয় ($\text{N}_2\text{O}_5 + \text{H}_2\text{O} \to 2\text{HNO}_3$), তাই একে নাইট্রিক অ্যানহাইড্রাইড বলে।
 
 ## status
+
+correct
 
 ## category
 
