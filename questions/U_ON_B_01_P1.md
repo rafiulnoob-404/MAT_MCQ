@@ -21,6 +21,8 @@ B
 
 ## status
 
+correct
+
 ## category
 
 ### Q 2
@@ -46,6 +48,8 @@ C
 ## status
 
 ## category
+
+starred
 
 ### Q 3
 
