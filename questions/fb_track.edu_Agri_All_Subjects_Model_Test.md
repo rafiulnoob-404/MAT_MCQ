@@ -240,6 +240,8 @@ DNA-র এক প্যাঁচের দৈর্ঘ্য ৩৪ Å এব�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 11
