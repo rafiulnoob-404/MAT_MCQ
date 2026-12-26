@@ -2273,6 +2273,8 @@ $(5x-1)(x-3)\le0 \implies \frac{1}{5}\le x\le3$ $\therefore$ লঘিষ্ঠ 
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 90
