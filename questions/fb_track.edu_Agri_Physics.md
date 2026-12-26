@@ -4171,6 +4171,8 @@ $C = \varepsilon_0 A / d = (8.854\times 10^{-12} \times 2) / 0.02 = 8.85\times 1
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 169
