@@ -3478,6 +3478,8 @@ A
 
 ## status
 
+correct
+
 ## category
 
 ### Q 138
@@ -3721,6 +3723,8 @@ B
 $\eta = 1 - 323/473 = 0.3171 = 31.71\%$
 
 ## status
+
+skipped
 
 ## category
 
