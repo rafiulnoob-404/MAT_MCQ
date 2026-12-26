@@ -1342,7 +1342,11 @@ Man : Biography :: Nation : ........
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 57
 
