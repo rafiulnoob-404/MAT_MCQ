@@ -879,6 +879,8 @@ $\mathrm{Ar}\ (Z = 18)$: $1s^2\,2s^2\,2p^6\,3s^2\,3p^6 = [\mathrm{Ne}]\,3s^2\,3p
 
 ## status
 
+correct
+
 ## category
 
 ### Q 37
