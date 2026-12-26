@@ -478,6 +478,8 @@ IgE মাস্ট কোষ ও বেসোফিলে যুক্ত হ�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 21
