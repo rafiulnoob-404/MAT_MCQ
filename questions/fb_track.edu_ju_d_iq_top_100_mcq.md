@@ -1894,6 +1894,8 @@ BD, FH, JL, NP, ........ - পরের পদ কোনটি?
 
 ## status
 
+correct
+
 ## category
 
 ### Q 80
