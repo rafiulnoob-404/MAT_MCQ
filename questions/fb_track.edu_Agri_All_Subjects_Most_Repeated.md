@@ -164,7 +164,11 @@ correct
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 18
 
@@ -976,6 +980,8 @@ $\lambda/4$
 $\Rightarrow \pi/2 = (2\pi/\lambda) \times$ পথ পার্থক্য $\therefore$ পথ পার্থক্য $= \lambda/4$
 
 ## status
+
+correct
 
 ## category
 
