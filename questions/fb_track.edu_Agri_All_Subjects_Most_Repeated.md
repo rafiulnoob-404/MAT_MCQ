@@ -349,6 +349,8 @@ correct
 
 ## status
 
+correct
+
 ## category
 
 ### Q 66
@@ -623,6 +625,8 @@ $\mathrm{He}$
 রক্তে কম দ্রবণীয় হওয়ায় ডুবুরিদের শ্বাসের জন্য অক্সিজেনের সাথে হিলিয়াম মেশানো হয়।
 
 ## status
+
+correct
 
 ## category
 
