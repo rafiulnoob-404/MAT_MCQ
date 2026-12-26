@@ -2599,6 +2599,8 @@ A
 
 ## status
 
+correct
+
 ## category
 
 ### Q 104
@@ -3508,7 +3510,11 @@ $\sqrt{i}=\frac{1+i}{\sqrt{2}}, \sqrt{-i}=\frac{1-i}{\sqrt{2}} \therefore$ à¦¯à§
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 140
 
