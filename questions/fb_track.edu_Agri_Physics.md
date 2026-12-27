@@ -3886,6 +3886,8 @@ $T_1 = 300/0.5 = 600\text{ K}$; নতুন $T_1 = 300/0.4 = 750\text{ K}$; ব
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 154
