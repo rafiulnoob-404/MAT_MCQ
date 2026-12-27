@@ -214,6 +214,8 @@ $1 \text{ আলোকবর্ষ} = c \times 1 \text{ বছর} = 3 \times 10
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 10
