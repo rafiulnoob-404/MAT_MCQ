@@ -1908,6 +1908,8 @@ debarred from = কোনো কিছু থেকে বঞ্চিত/নি
 
 ## status
 
+correct
+
 ## category
 
 ### Q 342
