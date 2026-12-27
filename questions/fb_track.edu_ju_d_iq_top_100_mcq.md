@@ -548,6 +548,8 @@ Tk 1,950 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. What is A's s
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 24
