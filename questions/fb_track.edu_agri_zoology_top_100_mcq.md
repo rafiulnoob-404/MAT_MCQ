@@ -940,6 +940,8 @@ Ctenophora পর্বের প্রাণী (যেমন Ctenoplana) দ�
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 40
