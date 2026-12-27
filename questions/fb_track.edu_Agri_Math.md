@@ -1777,6 +1777,8 @@ $x=0$ বসিয়ে $5y=-10\Rightarrow y=-2$ $\therefore$ ছেদবিন�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 71
