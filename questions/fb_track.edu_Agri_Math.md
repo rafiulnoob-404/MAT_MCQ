@@ -4136,6 +4136,8 @@ $999 = 4 \times 249 + 3$ $\therefore i^{999} = i^3 = -i$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 164
