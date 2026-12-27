@@ -3053,6 +3053,8 @@ n-বিউটেন $(\mathrm{CH_3{-}CH_2{-}CH_2{-}CH_3})$ ও iso-বিউট
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 403
