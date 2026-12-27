@@ -809,6 +809,8 @@ $(\vec{A} + \vec{B}) + \vec{C} = \vec{A} + (\vec{B} + \vec{C})$ হলো ভে
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 33
