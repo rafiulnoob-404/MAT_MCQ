@@ -756,6 +756,8 @@ Ctenophora পর্বের প্রাণী (যেমন Ctenoplana) দ�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 32
@@ -2157,6 +2159,8 @@ Porifera-তে কোষীয়, Cnidaria-তে কোশ-টিস্যু, P
 নেফ্রনের শুরুতে পেয়ালার মতো দুই স্তরী গঠন বোম্যানস ক্যাপসুল, যার ভেতরে গ্লোমেরুলাস থাকে।
 
 ## status
+
+correct
 
 ## category
 
