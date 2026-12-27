@@ -2312,6 +2312,8 @@ $(52 - 5)/(99 - 5) = (F - 32)/180 \Rightarrow 1/2 = (F - 32)/180 \Rightarrow F =
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 90
