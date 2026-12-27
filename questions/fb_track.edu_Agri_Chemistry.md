@@ -786,6 +786,8 @@ $\text{Fe}^{2+} + \text{K}_3[\text{Fe}(\text{CN})_6] \rightarrow \text{KFe}[\tex
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 33
