@@ -412,6 +412,8 @@ $A^T$ এর ক্রম $3\times 4$; $(3\times 4)(4\times 2) \Rightarrow 3\tim
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 18
