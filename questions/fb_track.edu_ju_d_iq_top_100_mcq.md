@@ -1568,6 +1568,8 @@ Which letter is the 7th to the right of the 9th letter from the left in the Engl
 
 ## status
 
+correct
+
 ## category
 
 ### Q 66
