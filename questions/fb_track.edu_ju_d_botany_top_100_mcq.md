@@ -406,6 +406,8 @@ Escherichia (ব্যাকটেরিয়া) আদিকোষী; এর
 
 ## status
 
+correct
+
 ## category
 
 ### Q 18
