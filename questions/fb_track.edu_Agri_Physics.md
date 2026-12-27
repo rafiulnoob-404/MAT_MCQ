@@ -218,6 +218,8 @@ incorrect
 
 ## category
 
+starred
+
 ### Q 10
 
 1 পারমাণবিক ভর একক (amu) সমান কত কিলোগ্রাম?
