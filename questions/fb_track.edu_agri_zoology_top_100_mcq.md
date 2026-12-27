@@ -2384,6 +2384,8 @@ MMR একসাথে হাম (Measles), মাম্পস ও রুবে�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 100
