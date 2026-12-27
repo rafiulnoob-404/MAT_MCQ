@@ -19,10 +19,12 @@ from werkzeug.exceptions import HTTPException
 
 from tools import settings
 from tools.cards import CardService, create_blueprint as cards_blueprint
+from tools.cards import merge_text as merge_cards
 from tools.health import create_blueprint as health_blueprint
 from tools.ai import AIError, create_blueprint as ai_blueprint
 from tools.web import bp as web_blueprint
 from tools.questions import QuestionService, create_blueprint as questions_blueprint
+from tools.questions import merge_text as merge_questions
 
 app = Flask(__name__)
 # Limit request bodies so an accidental/hostile huge payload cannot
@@ -37,10 +39,16 @@ if bool(settings.GH_TOKEN) != bool(settings.GH_REPO):
 
 LOC = {"q": settings.QDIR, "f": settings.FDIR}
 GHP = {"q": settings.GH_PATH, "f": settings.GH_FC}
-cache = {}        # (kind, name) -> [text, sha]
+# (kind, name) -> [text, sha, etag, fetched_at]; fetched_at is a monotonic
+# timestamp used to decide when a cached copy must be revalidated.
+cache = {}
 dirty = set()     # keys changed but not yet committed to GitHub
+stale = set()     # keys whose cached copy is older than REVALIDATE_SECS
 lock = threading.RLock()
 fetch_lock = threading.Lock()  # guards cache reads/writes during parallel prefetch
+stale_lock = threading.Lock()
+flush_timer = None
+flush_timer_lock = threading.Lock()
 
 
 # ---------------- storage ----------------
@@ -53,22 +61,30 @@ def _retry_delay(header, attempt):
     return min(30, (attempt + 1) * 2)
 
 
-def gh_req(method, path, body=None, query=""):
+def gh_req(method, path, body=None, query="", headers=None, collect_headers=False):
     url = f"https://api.github.com/repos/{settings.GH_REPO}/contents/{path}{query}"
     data = json.dumps(body).encode() if body is not None else None
-    headers = {"Authorization": f"Bearer {settings.GH_TOKEN}",
-               "Accept": "application/vnd.github+json",
-               "User-Agent": "practice-hub", "Content-Type": "application/json"}
+    request_headers = {"Authorization": f"Bearer {settings.GH_TOKEN}",
+                       "Accept": "application/vnd.github+json",
+                       "User-Agent": "practice-hub", "Content-Type": "application/json"}
+    if headers:
+        request_headers.update(headers)
     # Only reads are retried: retrying a write after an ambiguous failure
     # could create a duplicate commit.  403 is retried only when GitHub
     # explicitly asks us to back off (secondary rate limit).
     attempts = 3 if method == "GET" else 1
     for attempt in range(attempts):
-        req = urllib.request.Request(url, method=method, data=data, headers=headers)
+        req = urllib.request.Request(url, method=method, data=data, headers=request_headers)
         try:
             with urllib.request.urlopen(req, timeout=30) as response:
-                return json.load(response)
+                payload = json.load(response)
+                return (payload, {key.lower(): value for key, value in response.headers.items()}) \
+                    if collect_headers else payload
         except urllib.error.HTTPError as error:
+            # 304 (conditional GET) is an answer, not a failure: hand it back
+            # so the caller can keep its cached copy.
+            if error.code == 304:
+                raise
             retryable = error.code in (429, 500, 502, 503, 504) or (
                 error.code == 403 and error.headers.get("Retry-After"))
             if not retryable or attempt == attempts - 1:
@@ -85,40 +101,101 @@ def gh_req(method, path, body=None, query=""):
 
 
 def gh_fetch(kind, name):
+    """Download one stored file, using a conditional GET when we already have it.
+
+    An unchanged file answers 304 and keeps its cached body, so revalidation is
+    cheap.  A key with unsaved local edits is never replaced: those edits are
+    the newest thing the user did and must reach GitHub first.
+    """
+    key = (kind, name)
+    with fetch_lock:
+        entry = cache.get(key)
+    headers = {}
+    if entry is not None and entry[2]:
+        headers["If-None-Match"] = entry[2]
     try:
-        result = gh_req("GET", f"{GHP[kind]}/{name}", query=f"?ref={settings.GH_BRANCH}")
-        value = [base64.b64decode(result["content"]).decode("utf-8"), result["sha"]]
+        payload, response_headers = gh_req("GET", f"{GHP[kind]}/{name}",
+                                           query=f"?ref={settings.GH_BRANCH}",
+                                           headers=headers, collect_headers=True)
+        fresh = [base64.b64decode(payload["content"]).decode("utf-8"), payload["sha"],
+                 response_headers.get("etag"), time.monotonic()]
     except urllib.error.HTTPError as error:
+        if error.code == 304 and entry is not None:
+            with fetch_lock:
+                entry[3] = time.monotonic()
+            return entry
         if error.code != 404 or kind != "f":
             raise
-        value = ["", None]
+        fresh = ["", None, None, time.monotonic()]
     with fetch_lock:
-        cache[(kind, name)] = value
-    return value
+        current = cache.get(key)
+        if current is not None and key in dirty:
+            current[2], current[3] = fresh[2], time.monotonic()
+            return current
+        cache[key] = fresh
+    return fresh
+
+
+def gh_remote(key):
+    """(text, sha) of a file exactly as GitHub has it now, ignoring the cache."""
+    kind, name = key
+    try:
+        payload = gh_req("GET", f"{GHP[kind]}/{name}", query=f"?ref={settings.GH_BRANCH}")
+    except urllib.error.HTTPError as error:
+        if error.code == 404 and kind == "f":
+            return "", None
+        raise
+    return base64.b64decode(payload["content"]).decode("utf-8"), payload["sha"]
+
+
+def merge_text(kind, name, local, remote):
+    """Combine our copy with a newer stored copy.
+
+    Used when a commit is rejected because someone else wrote the file first.
+    Writing our copy over theirs silently deletes their work (this is how a
+    stale cache once reverted a merged pull request), so every value that is
+    set on either side is kept: our own non-empty value wins, and an empty
+    field of ours takes the stored one.
+    """
+    try:
+        if kind == "q":
+            return merge_questions(local, remote)
+        return merge_cards(local, remote)
+    except Exception as error:            # never lose the commit over a merge
+        print(f"[merge] {name} failed: {error}", flush=True)
+        return local
 
 
 def gh_commit(key):
     kind, name = key
     path = f"{GHP[kind]}/{name}"
-    for attempt in range(2):
-        text, sha = cache[key]
+    for attempt in range(3):
+        entry = cache[key]
+        text, sha = entry[0], entry[1]
         body = {"message": f"update {name}",
                 "content": base64.b64encode(text.encode("utf-8")).decode(),
                 "branch": settings.GH_BRANCH}
         if sha:
             body["sha"] = sha
         try:
-            result = gh_req("PUT", path, body)
-            cache[key][1] = result["content"]["sha"]
+            result, response_headers = gh_req("PUT", path, body, collect_headers=True)
+            entry[1] = result["content"]["sha"]
+            entry[2] = response_headers.get("etag")
+            entry[3] = time.monotonic()
             return
         except urllib.error.HTTPError as error:
-            if error.code in (409, 422) and attempt == 0:
+            if error.code in (409, 422) and attempt < 2:
+                # Someone committed the file after we loaded it.  Take their
+                # sha and merge their content into ours before retrying.
                 try:
-                    cache[key][1] = gh_req("GET", path, query=f"?ref={settings.GH_BRANCH}")["sha"]
+                    remote_text, remote_sha = gh_remote(key)
                 except urllib.error.HTTPError as fetch_error:
                     if fetch_error.code != 404:
                         raise
-                    cache[key][1] = None
+                    remote_text, remote_sha = "", None
+                entry[1] = remote_sha
+                if remote_text and remote_text != entry[0]:
+                    entry[0] = merge_text(kind, name, entry[0], remote_text)
                 continue
             raise
 
@@ -135,20 +212,91 @@ def flush():
         return len(dirty)
 
 
+def flush_soon(delay=None):
+    """Push pending files shortly after a change.
+
+    Waiting for the next SYNC_SECS tick leaves the last answers only in memory:
+    a restart, redeploy or host spin-down in that window loses them for good.
+    Bursts of answers coalesce into one commit.
+    """
+    if not settings.GH:
+        return
+    global flush_timer
+    delay = settings.FLUSH_DELAY if delay is None else delay
+    with flush_timer_lock:
+        if flush_timer is not None:
+            return
+        timer = threading.Timer(delay, _flush_background)
+        timer.daemon = True
+        flush_timer = timer
+    timer.start()
+
+
+def _flush_background():
+    global flush_timer
+    with flush_timer_lock:
+        flush_timer = None
+    try:
+        flush()
+    except Exception as error:
+        print(f"[sync] background flush failed: {error}", flush=True)
+
+
+def mark_stale(key):
+    """Remember that a cached copy should be revalidated in the background."""
+    if not settings.REVALIDATE_SECS:
+        return
+    with stale_lock:
+        if len(stale) < 1000:
+            stale.add(key)
+
+
+def revalidate_loop():
+    """Keep long-lived processes from serving (and then overwriting) old files.
+
+    Reads stay fast: a stale entry is refreshed by this thread after it has
+    been handed out, so the next read sees the current data.  Keys with
+    unsaved edits are skipped by gh_fetch itself.
+    """
+    while True:
+        time.sleep(10)
+        with stale_lock:
+            batch = list(stale)[:8]
+            for key in batch:
+                stale.discard(key)
+        for kind, name in batch:
+            try:
+                gh_fetch(kind, name)
+            except Exception as error:
+                print(f"[revalidate] {kind}/{name} failed: {error}", flush=True)
+
+
 def sync_loop():
     while True:
         time.sleep(settings.SYNC_SECS)
         flush()
 
 
-def load(kind, name):
+def load(kind, name, fresh=False):
+    """Return the stored text for one file.
+
+    ``fresh`` re-reads GitHub first, but only when this process has no unsaved
+    edit for the file and the cached copy is older than REVALIDATE_SECS.  It is
+    used before a write so a change is applied on top of the current file
+    rather than on top of whatever this process happened to download earlier.
+    """
     if settings.GH:
+        key = (kind, name)
         with fetch_lock:
-            value = cache.get((kind, name))
-        if value is None:
+            value = cache.get(key)
+        age = None if value is None else time.monotonic() - value[3]
+        stale_now = settings.REVALIDATE_SECS and age is not None and age > settings.REVALIDATE_SECS
+        if value is None or (fresh and stale_now and key not in dirty):
             gh_fetch(kind, name)
             with fetch_lock:
-                value = cache.get((kind, name))
+                value = cache.get(key)
+        elif stale_now:
+            mark_stale(key)
         return value[0] if value else ""
     try:
         with open(os.path.join(LOC[kind], name), encoding="utf-8") as source:
@@ -181,10 +329,14 @@ def prefetch(kind, names, workers=8):
 
 def save(kind, name, text):
     if settings.GH:
-        if (kind, name) not in cache:
+        key = (kind, name)
+        if key not in cache:
             gh_fetch(kind, name)
-        cache[(kind, name)][0] = text
-        dirty.add((kind, name))
+        cache[key][0] = text
+        dirty.add(key)
+        # Commit now rather than on the next SYNC_SECS tick: anything still
+        # only in memory is lost if the process stops before then.
+        flush_soon()
         return
     os.makedirs(LOC[kind], exist_ok=True)
     path = os.path.join(LOC[kind], name)
@@ -206,23 +358,26 @@ def reload_storage():
         for key in list(cache):
             if key not in dirty:
                 del cache[key]
+    with stale_lock:
+        stale.clear()
 
 
 if settings.GH:
     threading.Thread(target=sync_loop, daemon=True).start()
+    threading.Thread(target=revalidate_loop, daemon=True).start()
     atexit.register(flush)
 
 
 # ---------------- services ----------------
 questions = QuestionService(
-    load=lambda name: load("q", name),
+    load=lambda name, fresh=False: load("q", name, fresh=fresh),
     save=lambda name, text: save("q", name, text),
     list_names=list_question_names,
     lock=lock,
     cache_names=settings.GH,
 )
 cards = CardService(
-    load=lambda name: load("f", name),
+    load=lambda name, fresh=False: load("f", name, fresh=fresh),
     save=lambda name, text: save("f", name, text),
     lock=lock,
     subjects=settings.FC_SUBJECTS,

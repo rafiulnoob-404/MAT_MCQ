@@ -198,6 +198,30 @@ def serialize(head, questions):
     return head + re.sub(r"\n{3,}", "\n\n", "\n".join(out))
 
 
+def merge_text(local, remote):
+    """Union two versions of one question file.
+
+    Used when a commit is rejected because the file changed on GitHub after we
+    loaded it.  Overwriting the stored copy with ours would delete whatever the
+    other writer recorded, so per question every value that is set on either
+    side survives: a value we just recorded wins, and an empty one of ours
+    takes the stored value.  Questions only one side has are kept.
+    """
+    local_head, local_questions = parse(local)
+    remote_head, remote_questions = parse(remote)
+    merged = {question["n"]: dict(question) for question in local_questions}
+    for question in remote_questions:
+        other = merged.get(question["n"])
+        if other is None:
+            merged[question["n"]] = question
+            continue
+        for field in ("stem", "opts", "ans", "exp", "st", "cat"):
+            if not other.get(field) and question.get(field):
+                other[field] = question[field]
+    head = local_head if local_head.strip() else remote_head
+    return serialize(head, [merged[number] for number in sorted(merged)])
+
+
 def ans_index(question):
     answer = re.sub(r"[*`]", "", question["ans"]).strip()
     match = re.match(r"^\(?([A-Da-d1-4ক-ঘ১-৪])\)?(?:[\s.):]|$)", answer)
@@ -238,10 +262,13 @@ class QuestionService:
         self.legacy_names[:] = [name for name in markdown if not parse_name(name)]
         return self.names_cache
 
-    def read(self, name):
+    def read(self, name, fresh=False):
         if not parse_name(name):
             raise ValueError("bad file name")
-        text = self.load_text(name)
+        # ``fresh`` asks the storage layer to re-read the file first, so a
+        # change is applied on top of what GitHub currently has.  It is a no-op
+        # while this file still has unsaved edits of its own.
+        text = self.load_text(name, fresh=True) if fresh else self.load_text(name)
         signature = self.signature(text)
         cached = self.pcache.get(name)
         if cached and cached[0] == signature:
@@ -273,7 +300,9 @@ class QuestionService:
 
     def update(self, name, number, **fields):
         with self.lock:
-            head, questions = self.read(name)
+            # Re-read the stored file first: another worker, device or tab may
+            # have answered other questions in it since we last loaded it.
+            head, questions = self.read(name, fresh=True)
             question = next((item for item in questions if item["n"] == number), None)
             if not question:
                 raise ValueError("question not found")

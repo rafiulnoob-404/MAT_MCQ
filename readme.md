@@ -14,9 +14,13 @@ python app.py
 
 Open <http://127.0.0.1:5000>. Marked, KaTeX, and built-in Google fonts load
 from CDNs, so the browser needs internet access for those resources. The app
-has no built-in authentication; protect it before public deployment. Use one
-Gunicorn worker with GitHub-backed storage because cache and sync state are
-process-local.
+has no built-in authentication; protect it before public deployment.
+
+With GitHub-backed storage a single Gunicorn worker is still the simplest
+setup, but several workers (or a second instance) no longer lose practice
+progress: each change is re-read from GitHub before it is applied, pushed a few
+seconds later, and merged with the stored file if someone else committed it
+first. See "Practice progress and syncing" below.
 
 ## Questions and files
 
@@ -256,11 +260,40 @@ Existing edits sync in the background; question creation never overwrites a file
 | `DATA_BRANCH` | `data` | GitHub data branch |
 | `DATA_PATH` | `questions` | Question directory in repository |
 | `DATA_FC_PATH` | `flashcard` | Flashcard directory in repository |
-| `SYNC_SECS` | `60` | Background sync interval |
+| `SYNC_SECS` | `60` | Background sync interval (backstop) |
+| `FLUSH_DELAY` | `5` | Seconds after a change before it is pushed |
+| `REVALIDATE_SECS` | `45` | Age at which a cached file is re-checked (`0` disables) |
 | `GEMINI_API_KEY` | empty | Server-side Gemini API key |
 | `GEMINI_MODEL` | `gemini-flash-lite-latest` | Gemini model |
 | `MAX_UPLOAD_MB` | `32` | Maximum API request size |
 | `PORT` | `5000` | Flask server port |
+
+### Practice progress and syncing
+
+An answer is stored in the server's memory first and committed to the data
+branch a moment later, so the three things that used to lose progress are
+handled explicitly:
+
+- **A change is pushed `FLUSH_DELAY` seconds after it happens**, not on the next
+  `SYNC_SECS` tick, and the browser also asks for a commit when the tab is
+  hidden or closed. A restart, redeploy or host spin-down therefore has a
+  window of seconds rather than minutes in which to lose an answer.
+- **A file is re-read before it is changed.** Once a cached copy is older than
+  `REVALIDATE_SECS` it is refreshed with a conditional GET (an unchanged file
+  answers `304` and is not downloaded again), and a write re-reads it first, so
+  a change is applied on top of what the data branch currently holds. Without
+  this a long-lived process keeps serving — and then re-saving — the copy it
+  downloaded at startup, which is how an old cache once reverted a merged pull
+  request.
+- **A rejected commit is merged, not overwritten.** If the file changed on
+  GitHub after it was loaded, the stored copy is fetched, both versions are
+  combined per question (a value recorded on either side is kept, and an empty
+  field of ours takes the stored one), and the commit is retried. Before, only
+  the file's `sha` was refreshed and our whole copy was written over the other
+  writer's, silently deleting their answers.
+
+`/api/health` reports `pending`, the number of files that have not reached
+GitHub yet; it should be `0` a few seconds after an answer.
 
 The app exposes question/index/status, flashcard, template, AI, health, sync,
 GitHub pull-request count, font, and legacy image endpoints. PDF conversion and
