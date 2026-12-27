@@ -742,6 +742,8 @@ $Fe^{2+}$ (ফেরাস) লবণ হালকা সবুজ এবং $Fe
 
 ## status
 
+correct
+
 ## category
 
 ### Q 31
