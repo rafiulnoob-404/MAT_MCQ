@@ -1890,6 +1890,8 @@ Pituitary gland
 
 ## status
 
+correct
+
 ## category
 
 ### Q 78
