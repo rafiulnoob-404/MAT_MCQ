@@ -1821,6 +1821,8 @@ $m_1=\frac{1}{2}, m_2=-2; m_1m_2=-1$ $\therefore$ রেখাদ্বয় প�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 73
