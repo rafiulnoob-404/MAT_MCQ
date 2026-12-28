@@ -1266,6 +1266,8 @@ NaCl-এর জলীয় দ্রবণের তড়িৎ-বিশ্লে�
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 53
