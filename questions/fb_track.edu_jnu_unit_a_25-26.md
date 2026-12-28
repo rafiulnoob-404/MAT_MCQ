@@ -236,6 +236,8 @@ F = qvB sin$\theta$ | বেগ ক্ষেত্রের সমান্ত�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 11
