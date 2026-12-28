@@ -332,6 +332,8 @@ $F = GMm/r^2 \Rightarrow G = Fr^2/(Mm)$; একক $\text{N} \cdot \text{m}^2 \c
 
 ## status
 
+correct
+
 ## category
 
 ### Q 15
