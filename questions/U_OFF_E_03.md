@@ -1143,6 +1143,8 @@ merge with অর্থ মিলিত করা বা একত্রীক�
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 49
