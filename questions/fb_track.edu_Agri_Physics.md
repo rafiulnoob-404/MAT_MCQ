@@ -1894,6 +1894,8 @@ $R = u^2\sin 2\theta/g = 49^2 \times \sin 90^\circ/9.8 = 245\text{ m}$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 75
