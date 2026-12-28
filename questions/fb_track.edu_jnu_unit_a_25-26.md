@@ -678,6 +678,8 @@ W = Fs cosθ; θ = 0° হলে cosθ = 1 (সর্বোচ্চ), তাই
 
 ## status
 
+correct
+
 ## category
 
 ### Q 29
@@ -845,6 +847,8 @@ $\Delta\text{H} = \Delta\text{E} + \Delta n\text{RT}$। গ্যাসীয�
 বায়ুমণ্ডলে বিক্রিয়ার ফলে সৃষ্ট দূষক সেকেন্ডারি দূষক; $\text{PAN}$ (পার-অক্সি অ্যাসিটাইল নাইট্রেট) সেকেন্ডারি দূষক। $\text{CO}$, $\text{NO}$, হাইড্রোকার্বন প্রাইমারি দূষক। Follow: Track Education
 
 ## status
+
+correct
 
 ## category
 
