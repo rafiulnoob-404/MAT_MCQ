@@ -2060,6 +2060,8 @@ mRNA টেমপ্লেট DNA-র পরিপূরক: A⇒U, T⇒A, G⇒C
 
 ## status
 
+correct
+
 ## category
 
 ### Q 86
