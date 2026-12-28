@@ -791,6 +791,8 @@ Uncountable noun 'time' এর পূর্বে বসে এর অর্থ�
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 34
