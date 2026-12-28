@@ -1750,6 +1750,8 @@ ADH (ভাসোপ্রেসিন) রক্তনালী সংকুচ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 73
