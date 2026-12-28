@@ -768,6 +768,8 @@ DNA ডাবল হেলিক্সের প্রতিটি প্যা�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 33
