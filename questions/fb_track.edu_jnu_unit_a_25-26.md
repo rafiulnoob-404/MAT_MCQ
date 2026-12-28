@@ -1182,6 +1182,8 @@ WHO নির্দেশিকা অনুযায়ী পানিতে আ�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 50
