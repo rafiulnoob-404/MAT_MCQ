@@ -440,6 +440,8 @@ $27^\circ\text{C}$ তাপমাত্রায় কোন গ্যাসে�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 19
