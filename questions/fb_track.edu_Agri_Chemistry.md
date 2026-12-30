@@ -1498,6 +1498,8 @@ $Ca(OH)_2$ এর দ্রবীভবন তাপোৎপাদী, তা�
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 62
