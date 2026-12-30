@@ -292,6 +292,8 @@ $A^2=\begin{bmatrix} 1 & 0 \\ 0 & 4 \end{bmatrix}, A^3=\begin{bmatrix} -1 & 0 \\
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 13
