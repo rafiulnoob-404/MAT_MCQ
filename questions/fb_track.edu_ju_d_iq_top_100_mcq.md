@@ -1166,6 +1166,8 @@ Plot (কাহিনী) ছাড়া নাটক রচনা সম্ভ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 49
