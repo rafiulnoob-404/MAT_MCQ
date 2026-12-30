@@ -1290,6 +1290,8 @@ incorrect
 
 ## category
 
+starred
+
 ### Q 53
 
 নিচের কোনটি সঠিক?
