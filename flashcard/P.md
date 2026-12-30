@@ -37,3 +37,59 @@ $$m_{\text{true}} \times l_2 = m_2 \times l_1$$
 $$m_{\text{true}} = \sqrt{m_1 \times m_2}$$
 
 $$\text{প্রকৃত ভর} = \sqrt{\text{বাম ভর} \times \text{ডান ভর}}$$
+
+### Card 27
+<!-- color: #ffd6e0 -->
+
+### সমতলীয় ভেক্টর (Coplanar Vectors) এর শর্ত ও গাণিতিক রূপ
+
+**মূল ধারণা:**
+তিনটি ভেক্টর একই সমতলে (Coplanar) অবস্থান করার শর্ত হলো তাদের <mark>স্কেলার ত্রিগুণ ফল (Scalar Triple Product)</mark> শূন্য হওয়া বা সমান্তরাল ষটপদী (Parallelopiped)-এর আয়তন শূন্য হওয়া।
+
+ধরি, তিনটি ভেক্টর:
+$$\mathbf{A} = A_1\hat{\mathbf{i}} + A_2\hat{\mathbf{j}} + A_3\hat{\mathbf{k}}$$
+$$\mathbf{B} = B_1\hat{\mathbf{i}} + B_2\hat{\mathbf{j}} + B_3\hat{\mathbf{k}}$$
+$$\mathbf{C} = C_1\hat{\mathbf{i}} + C_2\hat{\mathbf{j}} + C_3\hat{\mathbf{k}}$$
+
+**শর্তের সমীকরণ:**
+$$\mathbf{A} \cdot (\mathbf{B} \times \mathbf{C}) = 0$$
+
+কার্টেসীয় স্থানাঙ্কে সহগগুলোর নির্ণায়ক:
+$$\begin{vmatrix}
+A_1 & A_2 & A_3 \\
+B_1 & B_2 & B_3 \\
+C_1 & C_2 & C_3
+\end{vmatrix} = 0$$
+
+---
+
+### গাণিতিক সমস্যা ও সমাধান
+
+**প্রদত্ত ভেক্টরত্রয়:**
+- $\mathbf{A} = 2\hat{\mathbf{i}} + \hat{\mathbf{j}} - \hat{\mathbf{k}}$
+- $\mathbf{B} = 3\hat{\mathbf{i}} - 2\hat{\mathbf{j}} + 4\hat{\mathbf{k}}$
+- $\mathbf{C} = \hat{\mathbf{i}} - 3\hat{\mathbf{j}} + a\hat{\mathbf{k}}$
+
+**নির্ণায়ক গঠন ও বিস্তার:**
+$$\begin{vmatrix}
+2 & 1 & -1 \\
+3 & -2 & 4 \\
+1 & -3 & a
+\end{vmatrix} = 0$$
+
+$$2 \begin{vmatrix} -2 & 4 \\ -3 & a \end{vmatrix} - 1 \begin{vmatrix} 3 & 4 \\ 1 & a \end{vmatrix} + (-1) \begin{vmatrix} 3 & -2 \\ 1 & -3 \end{vmatrix} = 0$$
+
+**সমীকরণ সমাধান:**
+$$2 \big[(-2)(a) - (4)(-3)\big] - 1 \big[(3)(a) - (4)(1)\big] - 1 \big[(3)(-3) - (-2)(1)\big] = 0$$
+
+$$2(-2a + 12) - 1(3a - 4) - 1(-9 + 2) = 0$$
+
+$$-4a + 24 - 3a + 4 + 7 = 0$$
+
+$$-7a + 35 = 0$$
+
+$$-7a = -35$$
+
+$$a = \frac{-35}{-7}$$
+
+$$a = <mark>5</mark>$$
