@@ -2050,6 +2050,8 @@ Bombyx mori হলো তঁুত রেশম পোকা, যার গু�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 85
