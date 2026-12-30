@@ -1701,6 +1701,8 @@ C₄ উদ্ভিদে RuBisCO এনজাইম মেসোফিলে �
 
 ## status
 
+correct
+
 ## category
 
 ### Q 69
