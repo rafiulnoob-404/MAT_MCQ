@@ -4494,6 +4494,8 @@ $\sum \alpha\beta = \frac{c}{a}$ ($x$ এর সহগ / $x^3$ এর সহগ)
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 178
