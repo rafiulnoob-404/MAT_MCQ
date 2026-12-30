@@ -2254,6 +2254,8 @@ $1 - \cos x = 2\sin^2\frac{x}{2}$ $\therefore \lim_{x \to 0} \frac{2\sin^2\frac{
 
 ## status
 
+correct
+
 ## category
 
 ### Q 88
