@@ -2178,6 +2178,8 @@ Pseudomonas গণের ব্যাকটেরিয়া হাইড্র
 
 ## status
 
+correct
+
 ## category
 
 ### Q 90
