@@ -1775,6 +1775,8 @@ Abscisic acid (ABA) পানির অভাবে রক্ষীকোষ থ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 72
