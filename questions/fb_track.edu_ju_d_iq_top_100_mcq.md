@@ -2304,6 +2304,8 @@ Diligent অর্থ পরিশ্রমী; এর বিপরীত Lazy (
 
 ## status
 
+correct
+
 ## category
 
 ### Q 96
