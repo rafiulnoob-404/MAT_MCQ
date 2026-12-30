@@ -498,6 +498,8 @@ E = hc/λ; তরঙ্গদৈর্ঘ্য যত কম শক্তি �
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 21
