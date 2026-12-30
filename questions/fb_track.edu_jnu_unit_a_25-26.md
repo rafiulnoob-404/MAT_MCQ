@@ -416,7 +416,11 @@ $\vec{r} \cdot \hat{f} = \vec{r} \cdot (\vec{r}/|\vec{r}|) = |\vec{r}| = \sqrt{(
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 18
 
