@@ -2335,6 +2335,8 @@ $\mathrm{CO_2, CH_4, N_2O, CFC}$ ও জলীয় বাষ্প অবল�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 364
