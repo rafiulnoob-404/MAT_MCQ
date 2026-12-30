@@ -2277,6 +2277,8 @@ $\mathrm{2SO_2 + O_2 \rightleftharpoons 2SO_3}$ তাপোৎপাদী $(\D
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 363
