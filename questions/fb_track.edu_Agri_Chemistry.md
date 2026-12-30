@@ -940,6 +940,8 @@ $E = h\nu$ প্ল্যাংকের কোয়ান্টাম সম�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 39
