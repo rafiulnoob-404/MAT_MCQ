@@ -3525,6 +3525,8 @@ $\left|\frac{5-i}{2-3i}\right|=\frac{\sqrt{25+1}}{\sqrt{4+9}}=\frac{\sqrt{26}}{\
 
 ## status
 
+correct
+
 ## category
 
 ### Q 135
