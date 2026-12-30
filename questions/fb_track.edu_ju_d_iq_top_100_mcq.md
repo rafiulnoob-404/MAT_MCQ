@@ -1488,6 +1488,8 @@ Ancient অর্থ প্রাচীন; এর বিপরীত Modern (�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 62
