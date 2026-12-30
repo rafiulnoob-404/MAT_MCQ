@@ -92,6 +92,8 @@ P > Q, R > P এবং R > S > P; সুতরাং ক্রম R > S > P > Q�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 5
