@@ -2307,6 +2307,8 @@ DNA এর সুনির্দিষ্ট স্থানে কর্তন�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 94
