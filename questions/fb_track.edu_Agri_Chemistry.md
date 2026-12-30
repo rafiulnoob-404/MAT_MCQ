@@ -2242,6 +2242,8 @@ NH₄OH পানিতে দ্রবণীয় দুর্বল ক্ষ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 90
