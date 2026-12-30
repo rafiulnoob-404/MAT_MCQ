@@ -1194,6 +1194,8 @@ Mollusca পর্বের প্রাণীর (যেমন শামুক)
 
 ## status
 
+correct
+
 ## category
 
 ### Q 50
