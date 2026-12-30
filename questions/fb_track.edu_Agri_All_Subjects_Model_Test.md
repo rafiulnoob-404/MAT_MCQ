@@ -2282,6 +2282,8 @@ $\vec{A}+\vec{B} = 4\hat{i}+\hat{j}-\hat{k}$, $\vec{A}-\vec{B} = -2\hat{i}+3\hat
 
 ## status
 
+correct
+
 ## category
 
 ### Q 89
