@@ -3333,6 +3333,8 @@ $\mathrm{C_2H_6O}$ সংকেতের ইথানল (অ্যালকো�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 497
