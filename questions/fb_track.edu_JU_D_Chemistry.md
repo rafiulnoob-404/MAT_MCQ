@@ -1395,6 +1395,8 @@ $K_b$-এর মান যত বেশি ($\mathrm{p}K_b$ যত কম) ক�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 219
