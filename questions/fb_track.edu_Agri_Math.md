@@ -1289,6 +1289,8 @@ $x-y+4=0$ ও $x-y=0$ সমান্তরাল; দূরত্ব = $\frac{|
 
 ## status
 
+correct
+
 ## category
 
 ### Q 51
