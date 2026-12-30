@@ -1523,6 +1523,8 @@ $\therefore {}^{12}C_9 = {}^{12}C_3 = (12 \times 11 \times 10)/(3 \times 2 \time
 
 ## status
 
+correct
+
 ## category
 
 ### Q 255
