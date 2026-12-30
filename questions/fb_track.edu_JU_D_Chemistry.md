@@ -175,6 +175,8 @@ $\mathrm{NaHCO_3}$ দ্রবণ
 
 ## status
 
+correct
+
 ## category
 
 ### Q 8
