@@ -344,6 +344,8 @@ A
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 15
