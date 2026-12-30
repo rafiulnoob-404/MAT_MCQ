@@ -1260,6 +1260,8 @@ $\nabla \cdot \vec{A} = 0$ হলে ভেক্টর ক্ষেত্রট
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 48
