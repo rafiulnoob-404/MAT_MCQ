@@ -2084,6 +2084,8 @@ $DE \parallel BC$ $\therefore$ $DE$ এর ঢাল $=$ $BC$ এর ঢাল $
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 81
