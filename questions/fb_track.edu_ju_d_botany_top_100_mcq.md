@@ -970,6 +970,8 @@ Plasmodium malariae কোয়ারটান ম্যালেরিয়�
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 40
