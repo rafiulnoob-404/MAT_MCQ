@@ -3413,6 +3413,8 @@ $\eta = 1 - T_2/T_1 = 1 - 300/503 \approx 0.40 = 40\%$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 130
