@@ -794,6 +794,8 @@ A
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 32
