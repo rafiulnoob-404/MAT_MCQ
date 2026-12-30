@@ -1143,6 +1143,8 @@ $25^\circ\mathrm{C}$ তাপমাত্রায় $K_w = [\mathrm{H^+}][\ma
 
 ## status
 
+correct
+
 ## category
 
 ### Q 45
