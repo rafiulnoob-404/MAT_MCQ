@@ -1478,7 +1478,11 @@ $r = \sqrt{1+3}=2$; বিন্দুটি ২য় চতুর্ভাগে,
 
 ## status
 
+incorrect
+
 ## category
+
+starred
 
 ### Q 55
 
