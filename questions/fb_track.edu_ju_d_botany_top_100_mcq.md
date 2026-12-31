@@ -1230,6 +1230,8 @@ Saprolegnia parasitica মাছ ও মাছের ডিমে রোগ স�
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 50
