@@ -1600,6 +1600,8 @@ $f = 1/P = 1\ \mathrm{m}$; বিম্ব $0.5\ \mathrm{m}$-এ অবাস্
 
 ## status
 
+correct
+
 ## category
 
 ### Q 61
