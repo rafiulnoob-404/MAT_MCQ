@@ -3367,6 +3367,8 @@ $\frac{(2+3i)(2+i)}{(2-i)(2+i)}=\frac{4+8i-3}{5}=\frac{1}{5}+\frac{8}{5}i \there
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 127
