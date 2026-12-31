@@ -818,6 +818,8 @@ $\text{Cr}^{3+} = [\text{Ar}]3\text{d}^3$ (৩টি), $\text{Co}^{3+} = [\text{
 
 ## status
 
+skipped
+
 ## category
 
 ### Q 34
