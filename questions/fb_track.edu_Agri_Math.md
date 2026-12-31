@@ -3719,6 +3719,8 @@ $i^{4n-4}=(i^4)^{n-1}=1$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 141
