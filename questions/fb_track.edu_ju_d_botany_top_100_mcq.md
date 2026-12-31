@@ -1472,6 +1472,8 @@ Malvaceae গোত্রে উপবৃত্তি থাকে, পুংক
 
 ## status
 
+correct
+
 ## category
 
 ### Q 60
