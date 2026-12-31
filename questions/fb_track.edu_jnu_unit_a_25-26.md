@@ -1604,6 +1604,8 @@ O2-এর আণবিক অরবিটাল চিত্রে π*2p-তে 
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 66
