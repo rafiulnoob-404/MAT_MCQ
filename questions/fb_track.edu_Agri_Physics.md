@@ -4333,6 +4333,8 @@ $C_p = 3C$ et $C_s = C/3 \Rightarrow C_p/C_s = 9$
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 167
