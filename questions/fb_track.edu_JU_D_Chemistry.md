@@ -3321,7 +3321,7 @@ $(4n + 2)$
 
 ## status
 
-incorrect
+correct
 
 ## category
 
