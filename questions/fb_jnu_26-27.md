@@ -2057,6 +2057,8 @@ $$\implies \frac{3u^2}{8} \cdot s_2 = \frac{u^2}{4} \implies s_2 = \frac{2}{3} \
 
 ## status
 
+correct
+
 ## category
 
 ### Q 76
