@@ -1336,6 +1336,8 @@ CaSO4-এর মোলার ভর 136 | দ্রাব্যতা s = 0.68/1
 
 ## status
 
+incorrect
+
 ## category
 
 ### Q 55
