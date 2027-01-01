@@ -1210,6 +1210,8 @@ $⇒{E}_{3}=-1.5eV$
 
 ## status
 
+correct
+
 ## category
 
 ### Q 49
