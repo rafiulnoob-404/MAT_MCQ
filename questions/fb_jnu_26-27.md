@@ -641,6 +641,8 @@ $\text{BHT}$ (Butylated hydroxytoluene) একটি বহুল ব্যব�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 26
