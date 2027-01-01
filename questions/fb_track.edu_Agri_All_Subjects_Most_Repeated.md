@@ -1391,7 +1391,7 @@ $\tau = 1.44\,T_{1/2} = 1.44 \times 4 = 5.77\ \mathrm{d}$
 
 ## status
 
-incorrect
+correct
 
 ## category
 
