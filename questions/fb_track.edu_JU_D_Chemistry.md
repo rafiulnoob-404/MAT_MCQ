@@ -407,6 +407,8 @@ Far-IR রশ্মির তরঙ্গদৈর্ঘ্য প্রায�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 17
