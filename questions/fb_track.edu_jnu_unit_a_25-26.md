@@ -1362,6 +1362,8 @@ HCl + NaOH → NaCl + H2O একটি প্রশমন (এসিড-ক্�
 
 ## status
 
+correct
+
 ## category
 
 ### Q 56
