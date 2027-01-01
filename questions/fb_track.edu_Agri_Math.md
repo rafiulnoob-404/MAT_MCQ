@@ -3493,6 +3493,8 @@ $x=\omega^2$ (এককের জটিল ঘনমূল) $\therefore x^{18}=(
 
 ## status
 
+correct
+
 ## category
 
 ### Q 132
