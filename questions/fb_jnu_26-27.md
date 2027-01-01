@@ -1591,6 +1591,8 @@ $$\beta = \frac{600 \times 10^{-9} \times 1.5}{10^{-3}} = 900 \times 10^{-6}\tex
 
 ## status
 
+correct
+
 ## category
 
 ### Q 61
